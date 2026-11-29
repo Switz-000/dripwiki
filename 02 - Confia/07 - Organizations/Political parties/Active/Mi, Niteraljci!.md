@@ -16,6 +16,7 @@ merger_of:
   - "[[Progressive Republican Party]]"
   - "[[Confian Liberal Party]]"
 merged_into:
+  - "[[Moderate Confia]]"
 headquarters:
 newspaper:
 think_tank:
