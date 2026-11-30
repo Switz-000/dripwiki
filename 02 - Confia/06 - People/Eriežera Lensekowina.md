@@ -124,6 +124,9 @@ meta:
 
 Darmaja Kunsekowina Kasselja was born on 02/08/1900 in [[St Eriogala]], a suburb of [[Imgospalje]]. She completed her basic education in the Secondary Institution 13 in the aforementioned town. Kasselja moved to [[Carlotopolis]] in 1920 for the entry exams to the [[Carlotopolis State University for the Humanities]], where she would graduate in Philosophy in 1924. She later pursued a degree in the recently-founded Institute of Journalism of the same university, graduating in 1930.
 
+## Electoral history
+
+
 ## Quotes
 
 >The path of the [[Paulowić regime|New Confia]] is forged by a double-edged sword: blind faith in [[Ganzer Kieron|Kieron]]'s words for the economic and blind faith in [[Lorelaj Paulowić|Roždawoenni's]] words for the political. What matters today for policymaking is not the strife of the worker, but a word in a piece of paper, whether written by a philosopher long ago or by a general last week.
