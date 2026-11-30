@@ -110,4 +110,7 @@ Karnej focused his research on the search for a path for Confian development, em
 Ideologically an [[Armotist democracy (disambiguation)|Armotist democrat]], Karnej developed a great liking for [[Alfrin Žobran]]'s government in [[Pierej]], to where he fled following the 1955 [[Resolution On Bourgeois Ideology]]. Duringhis tenure as Commissar of Planning, he was one of the chief designers of the [[Sturdy Industry]] program.
 Towards the end of his life, Karnej took interest in the early [[Modernism|Modernist]] movement and commended [[Yário Kolkov]]'s writing in [[Evolution of Governance]].
 
+## Quotes
+
+>I asked [[Boris Serec|Serec]] for an administered exchange rate, he gave me a peg with a backchannel for his cronies. I asked for industrial policy, 
 >
