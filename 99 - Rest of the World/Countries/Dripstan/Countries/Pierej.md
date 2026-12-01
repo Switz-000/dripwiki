@@ -29,5 +29,5 @@ borders_south:
   - "[[Kamino]]"
 flag: "![[pierej3republica.png]]"
 ---
-**Pierej**, officially the **Armotist Republic of Pierej** is a country in the eastern shore of the [[Dripstanian Continent]]. It was ruled by the dictator [[Sarže Saron]] between 1969 and 1986
+**Pierej**, officially the **Armotist Republic of Pierej** is a country in the eastern shore of the [[Dripstanian Continent]]. It was ruled by the dictator [[Sarže Saron]] between 1969 and 1986,.
 
