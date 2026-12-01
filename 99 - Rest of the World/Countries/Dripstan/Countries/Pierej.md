@@ -35,6 +35,6 @@ non tekur native people dominated the coast (???-1849 or so)
 one of jartes's four conquests (jartes 1, duh), ie empire 1849-1937
 first to fight in the [[Confian Secession War]] 1937-1950
 ruled by junta 1950-55
-apartheid democracy 1955-1969 until saron coup
-saron 1969-1986
-democracy 1986-
+apartheid democracy (I armotist republic) 1955-1969 until saron coup
+saron (piereji republic) 1969-1986
+democracy (II armotist republic) 1986-
