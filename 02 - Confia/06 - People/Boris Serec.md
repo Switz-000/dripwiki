@@ -218,7 +218,7 @@ ganhou o premio "mico ladrão safado - o animal mais protegido de confia"
 >― Boris Serec, press conference (1983)
 
 >"My name is now [[Pierej]]."
->― Boris Serec, after the recognition of the [[Armotist Republic of Pierej|Pierej]] (1986)
+>― Boris Serec, after the normalization of relations with [[Pierej]] (1986)
 
 >"[[Grawolja Lasmanna|She]]'s [[Central Bank Subjugation ACCN|my favourite commissar]], what can I tell you?"
 >― Boris Serec, signaling support for an end to the independence of the [[Central Bank of the Confian Nation]] (1988)
