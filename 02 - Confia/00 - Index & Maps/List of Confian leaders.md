@@ -26,7 +26,7 @@ President of the Nation (President)
 |  4  |  [[Pawlăn Listewi]]   | 2024-2028 |          *Independent*           |                    |                                                               |                 Right-of-centre                 |
 |  5  |  [[Pismon Goltanni]]  | 2029-2031 |       [[The Confian Home]]       | [[Kunsek Aljerni]] |                           Impeached                           |                 Populist right                  |
 |  6  |  [[Kunsek Aljerni]]   | 2031-2032 | [[Liberty! with Kunsek Aljerni]] |  *Office vacant*   |            Took office as vice-president; resigned            |           Libertarian (Neo-Versijian)           |
-|  7  |   [[Japlen Razol]]    | 2032-2033 |   [[Confian Democratic Party]]   |                    |        Took office as speaker of the National Assembly        |                  Centre-right                   |
+|  7  |   [[Japlen Razol]]    | 2032-2033 |   [[Confian Democratic Party]]   |                    |  Took office as pro tempore speaker of the National Assembly  |                  Centre-right                   |
 |  8  | [[Kalsaper Jasretej]] | 2033-2037 |          [[Atom Party]]          |                    |                                                               |            [[Modernism\|Modernist]]             |
 |  9  |                       | 2038-2042 |                                  |                    |                                                               |                                                 |
 | 10  | [[Kalsaper Jasretej]] | 2043-2047 |          [[Atom Party]]          |                    |                                                               |            [[Modernism\|Modernist]]             |
