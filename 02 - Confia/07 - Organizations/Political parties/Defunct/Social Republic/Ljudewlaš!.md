@@ -35,4 +35,4 @@ regional_affiliation:
 tags:
   - politics/elections
 ---
-**Democracy!**, known until 1999 as the **Democratic Right**, was a Confian right-wing political party led by former governor of [[Ewenogia]] and National Representative [[Laus Darizel]].
+**Democracy!** (Confian: Ljudewlaš!), known until 1994 as the **Democratic Right Consolidation** (Confian: Ljudewlašša ), was a Confian right-wing political party led by former governor of [[Ewenogia]] and National Representative [[Laus Darizel]].

@@ -137,10 +137,10 @@ Standard election. It was won by [[Boris Serec]].
 | :-------------------------------------: | :-------------------------------------: | :-------: | :-------: |
 | [[Katerina Armoljubca Nožeslawna\|KAN]] |         [[Syndicalist League]]          |   34.1%   | 2nd round |
 |             [[Boris Serec]]             |      [[Armotist Democratic Party]]      |   30.4%   | 2nd round |
-|          [[Saserna Kašdunna]]           |           [[Mi, Niteraljci!]]           |   5.2%    | Defeated  |
+|            [[Laus Darizel]]             |             [[Ljudewlaš!]]              |   15.2%   |           |
 |          [[Saserna Kašdunna]]           |           [[Mi, Niteraljci!]]           |   5.2%    | Defeated  |
 |          [[Genrih Maskernie]]           | [[Movement for Syndicalist Renovation]] |   0.5%    | Defeated  |
-|                                         |                                         |           |           |
+
 2nd round
 
 |                Candidate                |             Party             | Votes (%) |  Status  |
