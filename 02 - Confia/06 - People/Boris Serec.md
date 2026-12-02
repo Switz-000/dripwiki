@@ -209,7 +209,7 @@ portrait:
 %%
 ganhou o premio "mico ladrão safado - o animal mais protegido de confia"
 %%
-**Boris Rodočewić Serec** (Racpalian Alphabet: Борис Родочевіч Серец) was a Confian labour rights lawyer and politician who served as the 6th Prime Minister and 2nd President of the [[Confia|United Syndicates of Confia]]. His term as prime minister advanced in [[Confia#Foreign relations|Confia-ODDN normalization]], including the recognition of [[Pierej]], but stopped short of Confian ODDN accession―a core campaign promise―and refused a . 
+**Boris Rodočewić Serec** (Racpalian Alphabet: Борис Родочевіч Серец) was a Confian labour rights lawyer and politician who served as the 6th Prime Minister and 2nd President of the [[Confia|United Syndicates of Confia]]. His term as prime minister oversaw the post[[Continental War|war]] reconstruction of Confia, but accompanied the growth in influence and power of [[. His term as president advanced in [[Confia#Foreign relations|Confia-ODDN normalization]], including the recognition of [[Pierej]], but stopped short of Confian ODDN accession―a core 1986 campaign promise―and refused a customs union. 
 
 
 Serec had previously served as Commissar of Education under [[Senjap Kunsekowić]]. 
