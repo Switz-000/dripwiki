@@ -1,4 +1,4 @@
-Today, the sun decided to scrape my scales. It left my limbs numb, my back bright red and my eyes swollen. It stares at me so harshly I do not dare to eye it back. And worst of all, my socks are wet.
+Today, the sun decided to scrape my scales. It left my limbs numb, my back bright red and my eyes swollen. It stares at me so harshly I do not dare to even eye it. And worst of all, my socks are wet.
 
 There is sand all over my face, sand in every pocket, in every fold; it even crawls under my nails, under my tongue and under each and every one of my thoughts.
 
