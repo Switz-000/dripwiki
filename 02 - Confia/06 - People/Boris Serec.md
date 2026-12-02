@@ -209,7 +209,10 @@ portrait:
 %%
 ganhou o premio "mico ladrão safado - o animal mais protegido de confia"
 %%
-**Boris Rodočewić Serec** (Racpalian Alphabet: Борис Родочевіч Серец) is a Confian labour rights lawyer and politician who served as the 6th Prime Minister and 2nd President of the [[Confia|United Syndicates of Confia]]. Serec had previously served as Commissar of Education under [[Senjap Kunsekowić]].
+**Boris Rodočewić Serec** (Racpalian Alphabet: Борис Родочевіч Серец) was a Confian labour rights lawyer and politician who served as the 6th Prime Minister and 2nd President of the [[Confia|United Syndicates of Confia]]. His term as prime minister advanced in [[Confia]]
+
+
+Serec had previously served as Commissar of Education under [[Senjap Kunsekowić]]. 
 
 ## Quotes
 
