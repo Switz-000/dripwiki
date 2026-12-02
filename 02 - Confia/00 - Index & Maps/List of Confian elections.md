@@ -135,21 +135,22 @@ Standard election. It was won by [[Boris Serec]].
 
 |                Candidate                |                  Party                  | Votes (%) |  Status   |
 | :-------------------------------------: | :-------------------------------------: | :-------: | :-------: |
-|             [[Boris Serec]]             |      [[Armotist Democratic Party]]      |   34.1%   | 2nd round |
-| [[Katerina Armoljubca Nožeslawna\|KAN]] |         [[Syndicalist League]]          |   30.4%   | 2nd round |
+| [[Katerina Armoljubca Nožeslawna\|KAN]] |         [[Syndicalist League]]          |   34.1%   | 2nd round |
+|             [[Boris Serec]]             |      [[Armotist Democratic Party]]      |   30.4%   | 2nd round |
+|          [[Saserna Kašdunna]]           |           [[Mi, Niteraljci!]]           |   5.2%    | Defeated  |
 |          [[Saserna Kašdunna]]           |           [[Mi, Niteraljci!]]           |   5.2%    | Defeated  |
 |          [[Genrih Maskernie]]           | [[Movement for Syndicalist Renovation]] |   0.5%    | Defeated  |
-|            [[Laus Darizel]]             |                                         |           |           |
+|                                         |                                         |           |           |
 2nd round
 
 |                Candidate                |             Party             | Votes (%) |  Status  |
 | :-------------------------------------: | :---------------------------: | :-------: | :------: |
-|             [[Boris Serec]]             | [[Armotist Democratic Party]] |   66.1%   | Elected  |
-| [[Katerina Armoljubca Nožeslawna\|KAN]] |    [[Syndicalist League]]     |   33.9%   | Defeated |
+|             [[Boris Serec]]             | [[Armotist Democratic Party]] |   52.2%   | Elected  |
+| [[Katerina Armoljubca Nožeslawna\|KAN]] |    [[Syndicalist League]]     |   47.8%   | Defeated |
 
 ## 1996 Confian confidence vote
 
-Often called the 1996 coup.
+Called after the [[Democratic League]] broke the tolerance agreement. Often called the 1996 coup, particularly by [[Syndicalist League]] supporters, due to its  .
 
 ## 1996 Confian general election
 
