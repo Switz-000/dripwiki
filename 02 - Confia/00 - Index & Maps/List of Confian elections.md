@@ -131,14 +131,15 @@ Standard election. Produced a SF minority government with LjF toleration.
 | [[Movement for Syndicalist Renovation]] |        |           |           | Opposition |
 ## 1993 Confian presidential election
 
-It was won by [[Boris Serec]] following [[Mariana Torres]]' resignation due to cognitive decline.
+Standard election. It was won by [[Boris Serec]].
 
 |                Candidate                |                  Party                  | Votes (%) |  Status   |
 | :-------------------------------------: | :-------------------------------------: | :-------: | :-------: |
-|             [[Boris Serec]]             |      [[Armotist Democratic Party]]      |   44.1%   | 2nd round |
-| [[Katerina Armoljubca Nožeslawna\|KAN]] |         [[Syndicalist League]]          |   27.4%   | 2nd round |
-|          [[Saserna Kašdunna]]           |           [[Mi, Niteraljci!]]           |   9.1%    | Defeated  |
-|          [[Genrih Maskernie]]           | [[Movement for Syndicalist Renovation]] |   0.4%    | Defeated  |
+|             [[Boris Serec]]             |      [[Armotist Democratic Party]]      |   34.1%   | 2nd round |
+| [[Katerina Armoljubca Nožeslawna\|KAN]] |         [[Syndicalist League]]          |   30.4%   | 2nd round |
+|          [[Saserna Kašdunna]]           |           [[Mi, Niteraljci!]]           |   5.2%    | Defeated  |
+|          [[Genrih Maskernie]]           | [[Movement for Syndicalist Renovation]] |   0.5%    | Defeated  |
+|            [[Laus Darizel]]             |                                         |           |           |
 2nd round
 
 |                Candidate                |             Party             | Votes (%) |  Status  |
