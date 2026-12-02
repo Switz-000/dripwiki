@@ -1,10 +1,8 @@
-Potential volunteer
+Today, the sun decided to scrape my scales. It left my limbs numb, my back bright red and my eyes swollen. It stares at me so harshly I do not dare to eye it back. Worst of all, my socks are wet.
 
-Today, the sun decided to scrape my scales. It has made my limbs numb, my back a bright red and my eyes swollen. It stares at me so harshly I do not dare stare back at it. Worst of all, my socks are wet.
+There is sand all over my face, sand in every pocket, in every fold; it even crawls under my nails, under my tongue and under each and every one of my thoughts.
 
-There is sand all over my face, sand in every pocket, in every hole; it even crawls under my nails, under my tongue and under each and every one of my thoughts.
-
-If men and fish were made to be separate, what terrible crime must I have committed to become like one? I could swim the world as I am, but I still hear duty calling inland. Something tells me to lift my fins from the sand. 
+If men and fish were made to be separate, what terrible crime must I have committed to become like both? I could swim the world as I am, but I still hear duty calling inland. Something tells me to lift my fins from the sand. 
 
 Instead of moving, I check my left pocket. An envelope. It has no destination; every field is empty. To take a fish from the sea is one arduous step; to deliver a message to one is, arguably, harder.
 
