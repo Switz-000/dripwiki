@@ -153,11 +153,11 @@ Standard election. It was won by [[Boris Serec]].
 
 ## 1996 Confian confidence vote
 
-Called after the [[Democratic League]] broke the tolerance agreement. Often called the 1996 coup, particularly by [[Syndicalist League]] supporters, due to its  .
+Called after the [[Democratic League]] broke the tolerance agreement. Often called the 1996 coup, particularly by [[Syndicalist League]] supporters, due to its 
 
 ## 1996 Confian general election
 
-Triggered by the 1996 confidence vote. Resulted in an SF majority government.
+A snap election triggered by the 1996 confidence vote. Resulted in an SF majority government.
 ## 1997 Confian general election
 
 Standard election. It resulted in an SF minority government with MN toleration.
