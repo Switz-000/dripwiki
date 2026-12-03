@@ -5,4 +5,4 @@ This [[Wanašer Gerzăn|Gerzănian]] definition of the Confian nation implicitly
 
 In 1986, it was amended as such:
 
->"Confia is **a** Racpalian nation located in the **heart of the** [[Dripstanian Continent]] whose religion is **[[Armotism]]**. Its government is democratic and [[Syndicalism|syndicalist]]."
+>"Confia is **a** Racpalian nation located in the **heart of the** Dripstanian Continent whose religion is **[[Armotism]]**. Its government is democratic and syndicalist."
