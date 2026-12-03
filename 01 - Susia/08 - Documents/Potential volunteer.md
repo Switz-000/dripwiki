@@ -6,7 +6,7 @@ If men and fish were made to be separate, what terrible crime must I have commit
 
 Instead of moving, I check my left pocket. An envelope. It has no destination; every field is empty. To take a fish from the sea is one arduous step; to deliver a message to one is, arguably, harder.
 
-Inside, a paper, folded exactly six times. It is obvious that the man who printed this could not manage a seventh. He has no authority; he cannot evem impose his will  paper.
+Inside, a paper, folded exactly six times. It is obvious that the man who printed this could not manage a seventh. He has no authority. He is unable, even, to impose his will upon a sheet of paper.
 
 ```
 Techno-Federative Republic of Susia
@@ -23,7 +23,7 @@ DO NOT APPEAR AT YOUR CITY COUNCIL UNTIL SUMMONED AND SPECIFICALLY INSTRUCTED TO
 This message was generated automatically. Please do not reply.
 ```
 
-I am in complete awe. The republic itself has drafted a letter for me. What could I have done to be officially called by the state to stand before a trial? How can they summon me without my knowing the subject of these proceedings?
+I am in complete awe. The republic itself has drafted me a letter. What could I have done to be officially called by the state to stand trial? How can they summon me without my knowing the subject of these proceedings?
 
 And they ask me to dial? How am I supposed to defend myself over the phone or through the internet? Perhaps I judged the man who folded this too harshly. No. I am at war with him, and soon it is his turn to judge me.
 
