@@ -809,11 +809,10 @@ meta:
 ## 1998
 
 - **Appointment**: [[Grawolja Lasmanna]] becomes President of the Council of Commissars of the United Syndicates of Confia at [[Confian National Government]], appointed by [[National Assembly of Confian Syndicates]]
-- **Charged**: [[Boris Serec]] with Active corruption, Conspiracy to commit crimes, Cartel formation, Perversion of the office of Prime Minister and Mishandling of the means of production
+- **Charged**: [[Boris Serec]] with Passive corruption (21 counts), Active corruption, Conspiracy to commit crimes, Cartel formation, Perversion of the office of Prime Minister and Mishandling of the means of production
 - **End of tenure**: [[Boris Serec]] leaves President of the Confian Nation at [[Confian National Government]]
 - **End of tenure**: [[Ganzer Teahowić]] leaves Confian Commissar for Health at [[Confian National Government]]
 - **End of tenure**: [[Noljež Teššan]] leaves President of the Council of Commissars of the United Syndicates of Confia at [[Confian National Government]]
-- **Verdict**: [[Boris Serec]] found Guilty of Passive corruption (21 counts)
 
 ### [[List of Confian elections#1998 Confian presidential election]]
 
@@ -821,8 +820,7 @@ meta:
 
 ## 1999
 
-- **Charged**: [[Boris Serec]] with Passive corruption (21 counts)
-- **Verdict**: [[Boris Serec]] found Guilty of Active corruption, Conspiracy to commit crimes, Cartel formation, Perversion of the office of Prime Minister and Mishandling of the means of production
+- **Verdict**: [[Boris Serec]] found Guilty of Passive corruption (21 counts), Active corruption, Conspiracy to commit crimes, Cartel formation, Perversion of the office of Prime Minister and Mishandling of the means of production
 
 ## 2000
 
