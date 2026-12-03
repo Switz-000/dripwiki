@@ -3445,7 +3445,7 @@
    "date": "1998",
    "precision": "year",
    "kind": "Charged",
-   "text": "[[Boris Serec]] with Active corruption, Conspiracy to commit crimes, Cartel formation, Perversion of the office of Prime Minister and Mishandling of the means of production",
+   "text": "[[Boris Serec]] with Passive corruption (21 counts), Active corruption, Conspiracy to commit crimes, Cartel formation, Perversion of the office of Prime Minister and Mishandling of the means of production",
    "source": "Boris Serec",
    "source_type": "person",
    "country": "Confia"
@@ -3481,31 +3481,11 @@
    "country": "Confia"
   },
   {
-   "year": 1998,
-   "date": "1998",
-   "precision": "year",
-   "kind": "Verdict",
-   "text": "[[Boris Serec]] found Guilty of Passive corruption (21 counts)",
-   "source": "Boris Serec",
-   "source_type": "person",
-   "country": "Confia"
-  },
-  {
-   "year": 1999,
-   "date": "1999",
-   "precision": "year",
-   "kind": "Charged",
-   "text": "[[Boris Serec]] with Passive corruption (21 counts)",
-   "source": "Boris Serec",
-   "source_type": "person",
-   "country": "Confia"
-  },
-  {
    "year": 1999,
    "date": "1999",
    "precision": "year",
    "kind": "Verdict",
-   "text": "[[Boris Serec]] found Guilty of Active corruption, Conspiracy to commit crimes, Cartel formation, Perversion of the office of Prime Minister and Mishandling of the means of production",
+   "text": "[[Boris Serec]] found Guilty of Passive corruption (21 counts), Active corruption, Conspiracy to commit crimes, Cartel formation, Perversion of the office of Prime Minister and Mishandling of the means of production",
    "source": "Boris Serec",
    "source_type": "person",
    "country": "Confia"
