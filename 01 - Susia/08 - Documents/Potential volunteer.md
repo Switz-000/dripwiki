@@ -6,7 +6,7 @@ If men and fish were made to be separate, what terrible crime must I have commit
 
 Instead of moving, I check my left pocket. An envelope. It has no destination; every field is empty. To take a fish from the sea is one arduous step; to deliver a message to one is, arguably, harder.
 
-Inside, a paper, folded exactly six times. It is obvious that the man who printed this could not even fold a seventh time. He lacks any authority, unable to impose his will upon this paper.
+Inside, a paper, folded exactly six times. It is obvious that the man who printed this could not manage a seventh. He has no authority; he cannot evem impose his will  paper.
 
 ```
 Techno-Federative Republic of Susia
