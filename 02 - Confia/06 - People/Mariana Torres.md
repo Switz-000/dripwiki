@@ -148,7 +148,8 @@ meta:
   verified: false
   image: null
 ---
-	**Mariana Marianowina Turreš Ljeranna** (Racpalian Alphabet: Марьана Марьановіна Турреш Љеранна) was a Confian civil engineer, revolutionary guerilla fighter, writer politician and stateswoman who served as the 2nd President of the [[Confia|United Syndicates of Confia]]. She was one of the Five of the [[Carlotopolis Uprising]]. She was the founder of the [[Syndicalism#Revised Syndicalism|Revised Syndicalist]] movement. 
+**Mariana Marianowina Turreš Ljeranna** (Racpalian Alphabet: Марьана Марьановіна Турреш Љеранна) was a Confian civil engineer, revolutionary guerilla fighter, writer politician and stateswoman who served as the 2nd President of the [[Confia|United Syndicates of Confia]]. Torres is held by many in Confia as heroic due to her historic role as a figure of resistance, having participated in the [[Carlotopolis Uprising]], the [[Confian Secession War]], the defence of [[Carlotopolis]] during the [[Confian Anarchy]] and the underground resistance to the [[Paulowić regime]], culminating in its overthrow in the [[Bayonet Revolution]]. 
+Torres was the founder of the [[Syndicalism#Revised Syndicalism|Revised Syndicalist]] movement.
 
 ### Provisional Leader of Confia (1977)
 
