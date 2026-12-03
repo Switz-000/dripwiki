@@ -16,7 +16,7 @@ Welcome! You have been chosen at random selection of citizens in your municipali
 
 Within fifteen (15) days of receiving this automatic electronic mail, access the State of Orlítia official website at: ttj.orlitia.su, select 'Sorzenko', then click on 'Orlítia Congregation event', answer the questions honestly and follow the instructions on the site.
 
-For any questions, call the State Information Line +01 (32) 5719-9499
+For any questions, call the State Information Line +01 (32) 5719-9499.
 
 DO NOT APPEAR AT YOUR CITY COUNCIL UNTIL SUMMONED AND SPECIFICALLY INSTRUCTED TO DO SO!
 
@@ -25,7 +25,7 @@ This message was generated automatically. Please do not reply.
 
 I am in complete awe. The republic itself has drafted me a letter. What could I have done to be *officially* called by the state to stand trial? How can they summon me without my knowing the subject of these proceedings?
 
-And they ask me to dial? How am I supposed to defend myself over the phone or through the internet? Perhaps I judged the man who folded this too harshly. No. I am at war with him, and soon it is his turn to judge me.
+And they ask me to dial? How am I supposed to defend myself over the phone or through the internet? Perhaps I judged the man who folded this too harshly. No. I am at war with him, and soon it will be his turn to judge me.
 
 I get up. My shoes are uphill, safely above the tide line, where I must have left them. I put them on over my wet socks.
 
