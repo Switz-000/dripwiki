@@ -149,7 +149,7 @@ meta:
   image: null
 ---
 **Mariana Marianowina Turreš Ljeranna** (Racpalian Alphabet: Марьана Марьановіна Турреш Љеранна) was a Confian civil engineer, revolutionary guerilla fighter, writer politician and stateswoman who served as the 2nd President of the [[Confia|United Syndicates of Confia]]. Torres is held by many in Confia as heroic due to her historic role as a figure of resistance, having participated in the [[Carlotopolis Uprising]], the [[Confian Secession War]], the defence of [[Carlotopolis]] during the [[Confian Anarchy]] and the underground resistance to the [[Paulowić regime]], culminating in its overthrow in the [[Bayonet Revolution]].
-Her term a
+Her term as president was highly controversial, particularly with regards to her isolationist foreign policy. She fiercely opposed and frequently used her veto power against [[Drippalia|Drippalian]] independence in accordance to the [[Treaty of Carlotopolis]] and against solving the [[Piereji Question]], all of which which led to a deterioration in Confia-ODDN relations. 
 Torres was the founder of the [[Syndicalism#Revised Syndicalism|Revised Syndicalist]] movement.
 
 ### Provisional Leader of Confia (1977)
