@@ -33,22 +33,22 @@ By the shore, I see a little man, no older than twelve, digging a small hole. Hi
 
 I approach him and say: "Toil, toil, little landman! For this world is always short of sea! It is in your sweat, it is in your tears! You were born inland, but do not forget: everything the sea creates, it takes back!"
 
-He looks at me unglamorously, dissecting me with his eyes, and replies: "Are you the delivery man? My dad is waiting for his beer."
+He looks at me as though I were entirely unglamorous, dissecting me with his eyes, and replies: "Are you the delivery man? My dad is waiting for his beer."
 
-I reply: "What? Do you take me for a delivery man? I have lectured you on the problems of the real and the metaphysical, and you scrub me off with such meaningless indifference? The tide will come, and it will destroy everything you have built. Do you not understand?"
+"What? Do you take me for a delivery man? I have lectured you on the problems of the real and the metaphysical, and you scrub me off with such meaningless indifference? The tide will come, and it will destroy everything you have built. Do you not understand?"
 
 The boy just looks at me and says: "I do. I like digging holes."
 
-I turn back and make a strategic retreat. I keep walking by the shore, reading the letter over and over again. The scalding heat is baking my head, yet I seem closer and closer to figuring out the message.
+I turn back and make a strategic retreat. I keep along the shore, reading the letter over and over again. The heat is baking my head, yet I feel closer and closer to figuring out the message.
 
 >     You have been chosen from a random selection of citizens to serve as a potential volunteer
 >     You have fifteen days to access the official website at ttj.orlitia.su
 >     You should follow the instructions on the site
 >     You should answer the questions honestly
 
-I see across the street a bench in the shade. Tempting. A gust takes the paper from my hand and carries it over the water. I do not chase it.
+Across the street, I see a bench in the shade. Tempting. A gust takes the paper from my hand and carries it over the water. I do not chase it.
 
-While crossing the street, I close my eyes to retain it better and repeat what I have gathered from it.
+While crossing the street, I close my eyes to remember it better and repeat what I have gathered from it.
 
 >     I was chosen from a random selection of citizens
 >     Some citizens serve as volunteers to the state
