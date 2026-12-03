@@ -40,11 +40,12 @@ The first nationwide democratic parliamentary election with universal suffrage i
 ## 1977 Confian presidential election
 It followed the [[Bayonet Revolution]]. It was won by [[Mariana Torres]].
 
-|       Candidate       |              Party               | Votes (%) |  Status  |
-| :-------------------: | :------------------------------: | :-------: | :------: |
-|  [[Mariana Torres]]   | [[Progressive Republican Party]] |   51.4%   | Elected  |
-| [[Senjap Kunsekowić]] |    [[Confian Liberal Party]]     |   21.1%   | Defeated |
-|   [[Lensek Bӑrboz]]   |  [[Confian Syndicalist Union]]   |   3.4%    | Defeated |
+|                       Candidate                        |              Party               | Votes (%) |  Status  |
+| :----------------------------------------------------: | :------------------------------: | :-------: | :------: |
+|                   [[Mariana Torres]]                   | [[Progressive Republican Party]] |   51.4%   | Elected  |
+|                 [[Senjap Kunsekowić]]                  |    [[Confian Liberal Party]]     |   21.1%   | Defeated |
+|                   [[Lensek Bӑrboz]]                    |  [[Confian Syndicalist Union]]   |   3.4%    | Defeated |
+| [[Eriežera Lensekowina\|Darmaja Kunsekowina Kasselja]] |         [[Confian Bloc]]         |           |          |
 ## 1980 Confian confidence vote
 
 [[Lenseka Japlenowina]] lost, with 83% of the seats voting against her permanence.
@@ -72,13 +73,14 @@ A standard general election. It produced an ALjP majority government.
 |         [[Armotist Democratic Party]]          |          [[Boris Serec]]           |           |           | Government |
 |             [[Syndicalist League]]             | [[Katerina Armoljubca Nožeslawna]] |           |           | Opposition |
 | [[Ljudewlaš!\|Democratic Right Consolidation]] |          [[Laus Darizel]]          |           |           | Opposition |
-|             [[Democratic League]]              |                                    |           |           | Opposition |
-|           [[Confian Liberal Party]]            |                                    |           |           | Opposition |
-|    [[Movement for Syndicalist Renovation]]     |                                    |           |           | Opposition |
+|             [[Democratic League]]              |        [[Sataria Terhalja]]        |           |           | Opposition |
+|           [[Confian Liberal Party]]            |       [[Senjap Kunsekowić]]        |           |           | Opposition |
+|    [[Movement for Syndicalist Renovation]]     |        [[Genrih Maskernie]]        |           |           | Opposition |
 ## 1985 Confian general election
 
 A standard general election, the first under Serec's 1983 electoral reform, which transitioned the electoral system of Confia from First Past The Post to Mixed Proportional Representation, with two-round voting for local constituencies. It produced an ALjP-LjF coalition.
 ## 1985 Confian presidential election
+
 It was won by [[Mariana Torres]].
 
 |                Candidate                |                  Party                  | Votes (%) |  Status   |
