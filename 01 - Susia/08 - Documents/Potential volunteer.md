@@ -55,9 +55,9 @@ While crossing the street, I close my eyes to remember it better and repeat what
 >     I have 15 days to answer the questions honestly
 >     I need to follow the instructions on the site
 
-As I finish repeating my mission, I hear the violent screech of a whale. I turn, and some sort of white land vessel has stopped in front of me. How have I not heard this three-ton machine sailing towards me? I knock on the captain's window. He does not reply. I squint through the black-tinted glass, but I cannot see anyone inside the tight cabin.
+As I finish repeating my mission, I hear the violent screech of a whale. I turn, and some sort of white land vessel has stopped in front of me. How did I not heard this three-ton machine sailing towards me? I knock on the captain's window. He does not reply. I squint through the black-tinted glass, but I cannot see anyone inside the tight cabin.
 
-Before I can act at all, the white vessel accelerates toward the horizon. Is the state developing three-ton silent death machines? What else could they be hiding?
+Before I can act, the white vessel accelerates towards the horizon. Is the state developing three-ton silent death machines? What else could they be hiding?
 
 As I sit on the bench, I finally have a break from the wicked fireball in the sky. Now I can think about what I should do next.
 
@@ -68,7 +68,7 @@ FRONT LABEL
 
 Zertepton, L-V 1 mg
 
-Sold only with medical prescription. The abuse of this drug may cause addiction
+Sold only with medical prescription. The abuse of this drug may cause addiction.
 
 In the bottom corner, a white lily opens its purple throat at me.
 
