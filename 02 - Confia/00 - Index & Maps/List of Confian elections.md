@@ -40,12 +40,13 @@ The first nationwide democratic parliamentary election with universal suffrage i
 ## 1977 Confian presidential election
 It followed the [[Bayonet Revolution]]. It was won by [[Mariana Torres]].
 
-|                       Candidate                        |              Party               | Votes (%) |  Status  |
-| :----------------------------------------------------: | :------------------------------: | :-------: | :------: |
-|                   [[Mariana Torres]]                   | [[Progressive Republican Party]] |   51.4%   | Elected  |
-|                 [[Senjap Kunsekowić]]                  |    [[Confian Liberal Party]]     |   21.1%   | Defeated |
-|                   [[Lensek Bӑrboz]]                    |  [[Confian Syndicalist Union]]   |   3.4%    | Defeated |
-| [[Eriežera Lensekowina\|Darmaja Kunsekowina Kasselja]] |         [[Confian Bloc]]         |           |          |
+|       Candidate       |                         Party                         | Votes (%) |  Status  |
+| :-------------------: | :---------------------------------------------------: | :-------: | :------: |
+|  [[Mariana Torres]]   |           [[Progressive Republican Party]]            |   61.4%   | Elected  |
+| [[Senjap Kunsekowić]] |               [[Confian Liberal Party]]               |   21.1%   | Defeated |
+|   [[Kariz Jalnet]]    | [[Confian Nation Party (1977)\|Confian Nation Party]] |   7.8%    | Defeated |
+|   [[Lensek Bӑrboz]]   |             [[Confian Syndicalist Union]]             |   6.8%    | Defeated |
+|    [[Laus Karnej]]    |                     *Independent*                     |   3.4%    | Defeated |
 ## 1980 Confian confidence vote
 
 [[Lenseka Japlenowina]] lost, with 83% of the seats voting against her permanence.
