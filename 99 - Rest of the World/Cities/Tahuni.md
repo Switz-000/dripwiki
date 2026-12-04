@@ -8,5 +8,4 @@ population_1975:
 population_1970:
 landlocked: true
 ---
-c
-
+**Tahuni** is the capital and largest city of [[Zaphonia]].
