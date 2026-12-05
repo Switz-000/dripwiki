@@ -59,7 +59,7 @@ More than 300,000 electric poles were installed and 1,570 police stations establ
 #### The Kaminoan Miracle (1960-1973)
 Kamino experienced a cycle of economic growth and industrialization allowed by Algyn's import substitution industrialization through corporatism, protectionism and financed by external debt, with the Juffan pegged 5:1 to the Susian Drip.
 
-In 1979, Kamino was forced to float the Juffan due to lack of foreign currency to support its currency peg to the Drip, devaluing the currency in 30/07/1979 from D$ 1 = KMJ 5,00 to D$ 17,53 overnight.
+In 1979, Kamino was forced to float the Juffan due to lack of foreign currency to support its currency peg to the Drip, devaluing the currency in 30/07/1979 from D$ 1,00 = KMJ 5,00 to D$ 1,00 = KMJ 17,53 overnight.
 
 #### Jedre Algyn
 
@@ -69,9 +69,10 @@ After the death of Perrilon Algyn in 1976, [[Jedre Algyn]] took power. He starte
 
 Free and democratic elections were established in 1980. Kamino joined the ODDN in 1986.
 
-1980 Parties: 
+The parties of the 1980 election included: 
 - Popular Wave: Reformism, anti-corruption, economic liberalization (broad coalition)
-- All of us with the Marshal: Algynism (anti-Jedre rhetoric), developmentalism, reindustrialization
+- Lison ka Veranil!: (All of us with the Marshal): Algynism (anti-Jedre rhetoric), developmentalism, reindustrialization
+- Zarrelinostena (lit.: "those who cannot be tamed"): 
 
 
 ## Economy
@@ -80,6 +81,9 @@ The officers who seized glysan lands during the March to Cadack used them to dev
 
 A period of rapid growth known as the [[Kaminoan miracle]] was driven by industrialization and import substitution, financed through state intervention and debt. It was followed by an economic crisis in which a lack of foreign currency forced Kamino to abandon the [[Juffan]]'s peg to the Susian drip and float the currency.
 
+## Culture
+
+Kaminoan cigars are renowned for their distinct flavor and are popular with elites.
 ### Other facts
 
 - The [[Huttivia]] region is the region where the [[Khetre river]] flows into the ocean and was a source for dispute between the Zaphonians and Bakuro peoples for millenia. The [[Jertele-Glann Dam]] in Kamino is located in this region, an important source of energy for Kamino.
