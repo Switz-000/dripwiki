@@ -57,12 +57,10 @@ The campaign became notorious for its violence. Soldiers were accused of looting
 More than 300,000 electric poles were installed and 1,570 police stations established during the March. The campaign also produced a new agrarian elite of low-ranking military officers who seized glysan lands.
 
 #### The Kaminoan Miracle (1960-1973)
-The Kaminoan miracle  boom caused by industrialization and ISI through state intervention and debt
+Kamino experienced a cycle of economic growth and industrialization allowed by Algyn's import substitution industrialization through corporatism, protectionism and financed by external debt, with the Juffan pegged to the Susian Drip.
 
+In 1979, Kamino was forced to float the Juffan due to lack of foreign currency to support its currency peg to the Drip
 
-
-- Economic Crisis: Kamino was forced to float the Juffan due to lack of foreign currency to support its currency peg to the Drip
-    
 #### Jedre Algyn
 
 After the death of Perrilon Algyn, [[Jedre Algyn]] took power. He started a war with [[Macoshill]], for which the [[ODDN]] imposed severe sanctions on Kamino. The invasion failed, and Jedre Algyn was deposed in the [[Lily Revolution]] of 1979.
