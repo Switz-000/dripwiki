@@ -59,7 +59,7 @@ More than 300,000 electric poles were installed and 1,570 police stations establ
 #### The Kaminoan Miracle (1960-1973)
 Kamino experienced a cycle of economic growth and industrialization allowed by Algyn's import substitution industrialization through corporatism, protectionism and financed by external debt, with the Juffan pegged 5:1 to the Susian Drip.
 
-In 1979, Kamino was forced to float the Juffan due to lack of foreign currency to support its currency peg to the Drip, devaluing the currency in 30/07/1979 from D$ 5,00 to D$ 17,53 overnight.
+In 1979, Kamino was forced to float the Juffan due to lack of foreign currency to support its currency peg to the Drip, devaluing the currency in 30/07/1979 from D$ 1 = KMJ 5,00 to D$ 17,53 overnight.
 
 #### Jedre Algyn
 
