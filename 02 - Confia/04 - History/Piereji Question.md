@@ -6,7 +6,7 @@ The [[Armotist democracy|Armotist democratic]] governments of Pierej under [[Alf
 After the [[Bayonet Revolution]], [[Sarže Saron]] insisted the [[List of Confian elections#1977 Confian presidential election|1977 elections]] were rigged, and that [[Mariana Torres]] was an illegitimate putschist who mantained syndicalism as a political system, thus establishing a Confian threat persisted and refusing to liberalize internally. After the election of [[Boris Serec]], Saron began the process of Piereji Democratization.
 
 
-In 1986, it was amended as such:
+In 1986, Article One was amended as such:
 
 >"Confia is **a** Racpalian nation located in the **heart of the** Dripstanian Continent whose religion is **[[Armotism]]**. Its government is democratic and syndicalist."
 

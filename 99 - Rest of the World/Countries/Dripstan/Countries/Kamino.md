@@ -15,50 +15,58 @@ meta:
   image: null
 ---
 **Kamino** (Kaminoan: Yrtezik), officially the **Democratic Republic of Kamino** (Kaminoan: Zejaran Vikrotoi z-Yrtezik) is a country located in the [[Dripstanian Continent]], north of the [[Replid Forest]]. 
-### Brief History
 
-Kamino before Dripstan:
+## Geography
 
-- The main economic and social institution in Kaminoan society was the glysan, small, traditional, decentralized family-based subsistence units. Each [[Glysan]] was led by a hereditary patriarch responsible for preserving the family’s faith. Their structure varied, but typically consisted of several households of nuclear families.
+The [[Huttivia]] region, where the [[Khetre river]] flows into the ocean, was disputed between the [[Zaphonia|Zaphonians]] and the Bakuro people for millennia. The [[Jertele-Glann Dam]], located in the region, is an important source of energy for Kamino.
+## History
+
+### Pre-Dripstanian period
+
+The main economic and social institution of Kaminoan society was the [[Glysan|glysan]], a small, traditional and decentralized family-based subsistence unit. Each glysan was led by a hereditary patriarch responsible for preserving the family's faith. Their structure varied, but a glysan typically consisted of several households of nuclear families.
+### Dripstanian conquest
+
+> _Main article: [[The Bakurian Campaign]]_
+
+The Bakurian Campaign, one of the four major conquests of [[Jartes I]], began in 1826. The [[Kingdom of Bakuro]], ruled by [[King Rejnai I]] of the young [[Carryn dynasty]], was attacked without warning. The invasion involved plunder, massacres and the burning of villages, and Rejnai was forced to surrender to end the destruction. Jartes I remains widely hated in Kamino.
+
+%% TODO: Kamino under imperial rule, between the conquest and the War of Confian Secession. %%
     
-- [[The Bakurian Campaign]] was one of the four major conquests of [[Jartes I]], starting in 1826. The [[Kingdom of Bakuro]], ruled by [[King Rejnai I]] of the young [[Carryn dynasty]], was attacked without warning in a brutal invasion full of plunder, massacres, and village burnings. Jartes I remains widely hated in Kamino. Rejnai was forced to surrender to stop the destruction terrorizing his population.
+
+### War of Confian Secession
+
+> _Main article: [[War of Confian Secession]]_
+
+After the capture of the fort in [[Imgospalje]] in 1936, [[Emperor Sallemaj]] agreed to grant independence to the Kamino garrison on the condition that it fight the Confianist rebels. The combined armies of [[Confia]] and [[Zaphonia]] nonetheless launched a northern campaign through [[Cadack]] and forced Kamino to capitulate before [[Hutivia]] fell.
+
+From 1944 to 1950, Kamino existed as the [[Free Bakurian Republic]], which joined the [[Free Confian Republic]] under the [[Treaty of Hutivia]]. During this period, 50,000 Bakuro soldiers were sent to fight on the Susian fronts in support of the rebels.
     
 
-During the [[Dripstanian Empire]]:
+### Algyn period (1953-1979)
 
-- See: Susia History, Jartes I’s reign
+Marshal [[Perrilon Algyn]] declared independence in 1953. Kamino was overwhelmingly agrarian, with 83.7% of its workforce in the primary sector, and its economy had stagnated after the war brought down colonial institutions and aristocratic hierarchies. Traditional glysans began to re-form and dominate society. Although Algyn was formally head of state, real power lay with clan leaders, which limited the government's ability to enforce laws or to import machinery for agricultural modernization.
     
+#### March to Cadack
 
-During the [[Confian Secession War|Secession War]]:
+> _Main article: [[March to Cadack]]_
 
-- After the Capture of the Fort in Imgospalje in 1936, the Dripstanian [[Emperor Sallemaj]] agreed to grant independence to the Kamino garrison on the condition that they fight the Confianist rebels. Even so, the combined armies of [[Confia]] and [[Zaphonia]] launched a northern campaign through [[Cadack]] and forced Kamino’s capitulation before [[Huttivia]] fell. From 1944 to 1950, Kamino briefly existed as the [[Free Bakurian Republic]], joining the [[Free Confian Republic]] under the [[Treaty of Huttivia]]. During this period, 50,000 Bakuro soldiers were sent to fight on the Susian fronts in support of the rebels.
-    
+Days after independence, Algyn launched the March to Cadack, a political and military campaign to centralize administrative power in his government. It marked the start of his dictatorship. The Kaminoan army, accompanied by the newly created [[Civil Police (Kamino)|Civil Police]], swept the countryside, took control of villages from clan leaders and issued land titles to family patriarchs within the glysans, establishing private property for the first time. The March effectively abolished the glysans.
 
-Algyn’s Kamino:
+The campaign became notorious for its violence. Soldiers were accused of looting, assault and rape. When elderly patriarchs refused to surrender their land, soldiers frequently killed them, claimed the land titles, and expelled or hired the resident families. The press demanded an audit of the "de-glysanization", but the government censored all coverage.
 
-- When Marshal [[Perrilon Algyn]] declared independence in 1953, he confronted the country’s structural weaknesses. Kamino was overwhelmingly agrarian, with 83.7% of its workforce in the primary sector. The economy was stagnant after the collapse of colonial institutions and aristocratic hierarchies triggered by the Confian Secession War. Traditional glysans began re-forming and dominating society again. Although Algyn was formally head of state, real power lay with clan leaders, limiting the government’s ability to enforce laws or import machinery for agricultural modernization.
-    
-- Days after independence, Algyn launched the [[March to Cadack]], a political-military campaign to centralize administrative power in his government. This campaign marked the start of his dictatorial phase. The Kaminoan army, accompanied by the newly created [[Civil Police (Kamino)|Civil Police]], swept the countryside, taking control of villages from clan leaders and issuing land titles to family patriarchs within the glysans, establishing private property for the first time. The March effectively abolished the glysans.
-    
-- The campaign became notorious for harsh and often violent methods. Soldiers were accused of looting, assaults, and rape. When elderly patriarchs refused to surrender their land, soldiers frequently killed them, claimed the land titles, and expelled or hired the resident families. The press demanded an audit of the “de-glysanization,” but the government censored all coverage.
-    
-- During the March, more than 300,000 electric poles were installed and 1,570 police stations established across Kamino. The campaign produced a new agrarian elite, low-ranking military officers who seized glysan lands and used them to develop agricultural technologies, integrate Kamino into global value chains, and build an export-oriented agro-economy.
+More than 300,000 electric poles were installed and 1,570 police stations established during the March. The campaign also produced a new agrarian elite of low-ranking military officers who seized glysan lands.
     
 - The Kaminoan miracle: boom caused by industrialization and ISI through state intervention and debt
     
 - Economic Crisis: Kamino was forced to float the Juffan due to lack of foreign currency to support its currency peg to the Drip
     
-- Death of Perrilon Algyn
-    
-- [[Jedre Algyn]] takes power
-    
-- Starts a war with [[Macoshill]]
-    
-- Gets sanctioned to death by the [[ODDN]]
-    
-- Failed Invasion
-    
-- Deposed by the [[Lily Revolution]] (1979)
+#### Jedre Algyn
+
+After the death of Perrilon Algyn, [[Jedre Algyn]] took power. He started a war with [[Macoshill]], for which the [[ODDN]] imposed severe sanctions on Kamino. The invasion failed, and Jedre Algyn was deposed in the [[Lily Revolution]] of 1979.
+
+### Lily Republic
+
+Free and democratic elections were established in 1980. Kamino joined the ODDN in 1986.
     
 
 The Lily Republic:
@@ -67,6 +75,12 @@ The Lily Republic:
     
 - Kamino Joins ODDN (1986)
     
+
+## Economy
+
+The officers who seized glysan lands during the March to Cadack used them to develop agricultural technologies, integrate Kamino into global value chains and build an export-oriented agricultural economy.
+
+A period of rapid growth known as the [[Kaminoan miracle]] was driven by industrialization and import substitution, financed through state intervention and debt. It was followed by an economic crisis in which a lack of foreign currency forced Kamino to abandon the [[Juffan]]'s peg to the Susian drip and float the currency.
 
 ### Other facts
 
