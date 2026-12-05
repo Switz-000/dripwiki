@@ -57,7 +57,7 @@ The campaign became notorious for its violence. Soldiers were accused of looting
 More than 300,000 electric poles were installed and 1,570 police stations established during the March. The campaign also produced a new agrarian elite of low-ranking military officers who seized glysan lands.
 
 #### The Kaminoan Miracle (1960-1973)
-- The Kaminoan miracle: boom caused by industrialization and ISI through state intervention and debt
+The Kaminoan miracle  boom caused by industrialization and ISI through state intervention and debt
 
 
 
@@ -71,7 +71,10 @@ After the death of Perrilon Algyn, [[Jedre Algyn]] took power. He started a war 
 
 Free and democratic elections were established in 1980. Kamino joined the ODDN in 1986.
 
-Parties: Kaminoan
+1980 Parties: 
+- Popular Wave: Reformism, anti-corruption, economic liberalization (broad coalition)
+- All of us with the Marshal: Algynism (anti-Jedre rhetoric), developmentalism, reindustrialization
+
 
 ## Economy
 
