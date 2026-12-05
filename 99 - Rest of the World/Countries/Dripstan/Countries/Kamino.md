@@ -45,19 +45,22 @@ From 1944 to 1950, Kamino existed as the [[Free Bakurian Republic]], which joine
 ### Algyn period (1953-1979)
 
 Marshal [[Perrilon Algyn]] declared independence in 1953. Kamino was overwhelmingly agrarian, with 83.7% of its workforce in the primary sector, and its economy had stagnated after the war brought down colonial institutions and aristocratic hierarchies. Traditional glysans began to re-form and dominate society. Although Algyn was formally head of state, real power lay with clan leaders, which limited the government's ability to enforce laws or to import machinery for agricultural modernization.
-    
-#### March to Cadack
+
+#### March to Cadack (1953-55)
 
 > _Main article: [[March to Cadack]]_
 
-Days after independence, Algyn launched the March to Cadack, a political and military campaign to centralize administrative power in his government. It marked the start of his dictatorship. The Kaminoan army, accompanied by the newly created [[Civil Police (Kamino)|Civil Police]], swept the countryside, took control of villages from clan leaders and issued land titles to family patriarchs within the glysans, establishing private property for the first time. The March effectively abolished the glysans.
+Days after independence, Algyn launched the March to Cadack, a political and military campaign to centralize administrative power in his government. It marked the start of his government's dictatorial phase. The Kaminoan army, accompanied by the newly created [[Civil Police (Kamino)|Civil Police]], swept the countryside, took control of villages from clan leaders and issued land titles to family patriarchs within the glysans, establishing private property for the first time. The March effectively abolished the glysans.
 
 The campaign became notorious for its violence. Soldiers were accused of looting, assault and rape. When elderly patriarchs refused to surrender their land, soldiers frequently killed them, claimed the land titles, and expelled or hired the resident families. The press demanded an audit of the "de-glysanization", but the government censored all coverage.
 
 More than 300,000 electric poles were installed and 1,570 police stations established during the March. The campaign also produced a new agrarian elite of low-ranking military officers who seized glysan lands.
-    
+
+#### The Kaminoan Miracle (1960-1973)
 - The Kaminoan miracle: boom caused by industrialization and ISI through state intervention and debt
-    
+
+
+
 - Economic Crisis: Kamino was forced to float the Juffan due to lack of foreign currency to support its currency peg to the Drip
     
 #### Jedre Algyn
@@ -67,14 +70,8 @@ After the death of Perrilon Algyn, [[Jedre Algyn]] took power. He started a war 
 ### Lily Republic
 
 Free and democratic elections were established in 1980. Kamino joined the ODDN in 1986.
-    
 
-The Lily Republic:
-
-- Establishment of free and democratic elections (1980)
-    
-- Kamino Joins ODDN (1986)
-    
+Parties: Kaminoan
 
 ## Economy
 
