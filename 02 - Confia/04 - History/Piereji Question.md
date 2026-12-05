@@ -3,8 +3,11 @@ Until 1986, the first article of the [[Confia|Confian]] constitution read as fol
 
 This [[Wanašer Gerzăn|Gerzănian]] definition of the Confian nation implicitly did not recognize [[Pierej]] as independent from Confia, an imbroglio known as the **Piereji Question**. 
 The [[Armotist democracy|Armotist democratic]] governments of Pierej under [[Alfrin Žobran]], [[Buris Janewic]] and [[Ganzir Žebolj]] all refused to establish relations with Confia due to [[Paulowić regime|authoritarian syndicalist regime]], using the Question as a pretext.
+After the [[Bayonet Revolution]], [[Sarže Saron]] insisted the [[List of Confian elections#1977 Confian presidential election|1977 elections]] were rigged, and that [[Mariana Torres]] was an illegitimate putschist who mantained syndicalism as a political system, thus establishing a Confian threat persisted and refusing to liberalize internally. After the election of [[Boris Serec]], Saron began the process of Piereji Democratization.
+
 
 In 1986, it was amended as such:
 
 >"Confia is **a** Racpalian nation located in the **heart of the** Dripstanian Continent whose religion is **[[Armotism]]**. Its government is democratic and syndicalist."
 
+Thus 
