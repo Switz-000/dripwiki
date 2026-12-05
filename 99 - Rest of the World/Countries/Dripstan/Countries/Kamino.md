@@ -71,9 +71,8 @@ Free and democratic elections were established in 1980. Kamino joined the ODDN i
 
 The parties of the 1980 election included: 
 - Popular Wave: Reformism, anti-corruption, economic liberalization (broad coalition)
-- Lison ka Veranil!: (All of us with the Marshal): Algynism (anti-Jedre rhetoric), developmentalism, reindustrialization
-- Zarrelinostena (lit.: "those who cannot be tamed"): 
-
+- Lison ka Veranil: (lit.: "All of us with the Marshal"): Algynism (anti-Jedre rhetoric), developmentalism, reindustrialization
+- Zarrelinostena (lit.: "those who cannot be tamed"): a syndicalist front composed of amnestied guerillas and radical student movements, influenced by [[Syndicalism#New Syndicalism|New Syndicalism]].
 
 ## Economy
 
