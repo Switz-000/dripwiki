@@ -28,22 +28,23 @@ The tables give the seats each party held after each election.
 
 | Party | Federation | 1954 | 1956 | 1958 |
 | --- | --- | :-: | :-: | :-: |
-| [[Democratic Laborist Party]] | [[Susian Liberal Party]] | 2 | 2 | 1 |
-| [[Pačese ro Virspruje]] | [[Susian Liberal Party]] | 1 | 1 | 2 |
+| [[Democratic Laborist Party]] | [[Susian Liberal Party]] | 2 | 2 | 2 |
+| [[Pačese ro Virspruje]] | [[Susian Liberal Party]] | 1 | 1 | 1 |
 | [[White Stork Party]] | [[Susian Democratic Union]] | 1 | 2 | 2 |
 | [[Postian Free Farmers]] | [[Susian Democratic Union]] | 1 | 0 | 0 |
 
-In 1954 one seat of the Democratic Laborist Party, the seat of the Pačese ro Virspruje and the seat of the Postian Free Farmers drew two-year terms. The Pačese ro Virspruje's senator, [[Halios Dravda]], was assassinated in 1955, and his seat passed to the next candidate on the party's list. In 1956 the White Stork Party took the Free Farmers' seat. In 1958, the year of the [[New Duloc riot (1958)|New Duloc riot]], the Pačese ro Virspruje took one of the Democratic Laborist Party's seats.
+In 1954 one seat of the Democratic Laborist Party, the seat of the Pačese ro Virspruje and the seat of the Postian Free Farmers drew two-year terms. The Pačese ro Virspruje's senator, [[Halios Dravda]], was assassinated in 1955, and his seat passed to the next candidate on the party's list. In 1956 the White Stork Party took the Free Farmers' seat. The 1958 election, held during the crackdown that followed the [[New Duloc riot (1958)|New Duloc riot]], returned the same parties to the two seats contested.
 
 ### 1960s
 
 | Party | Federation | 1960 | 1962 |
 | --- | --- | :-: | :-: |
-| [[Democratic Laborist Party]] | [[Susian Liberal Party]] | 1 | 1 |
-| [[Pačese ro Virspruje]] | [[Susian Liberal Party]] | 2 | 2 |
+| [[Democratic Laborist Party]] | [[Susian Liberal Party]] | 2 | 2 |
+| [[Pačese ro Virspruje]] | [[Susian Liberal Party]] | 0 | 0 |
 | [[White Stork Party]] | [[Susian Democratic Union]] | 2 | 2 |
+| [[Postian Free Farmers]] | [[Susian Democratic Union]] | 1 | 1 |
 
-In 1962 [[Filevir Matri]], governor of Postia since 1954, was elected to the Senate for the White Stork Party.
+In 1960, after the dissolution of the [[Knights of the Republic]], the Pačese ro Virspruje lost its seat to the Postian Free Farmers. In 1962 [[Filevir Matri]], governor of Postia since 1954, was elected to the Senate for the White Stork Party.
 
 %% TODO: results from 1964 onward. %%
 
@@ -59,6 +60,7 @@ In 1962 [[Filevir Matri]], governor of Postia since 1954, was elected to the Sen
 
 %% FLAGS:
 - SESSION CANON, set by the author 06/12/2026: 1954 is the only election filling every seat; midterm elections (1956, 1960) elect three seats per state, general elections (1958, 1962) elect the president and two.
+- 1958: the election date within the year is unestablished, so whether it came before or after the [[Matri assassination attempt (1958)]] of 14/11/1958 is open.
 - 1954: the White Stork Party's one seat and the Pačese ro Virspruje's seat held by Halios Dravda are from their articles. The Democratic Laborists' two seats and the Free Farmers' one: session canon, 06/12/2026.
 - The 1954 lot (which three seats drew short terms) and the results of 1956 to 1962: session canon, 06/12/2026.
 - Dravda's seat drawing a two-year term is session canon; [[Halios Dravda]] carries end_year 1955. The replacement senator is unnamed.
