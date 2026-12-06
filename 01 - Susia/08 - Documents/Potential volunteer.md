@@ -97,7 +97,7 @@ The paper is lost to the sea, but the mission the great republic has endowed me 
 
 The more I ponder, the more I sense judgement day looming. Fifteen days is too long to wait for one's own trial. I will the fight to them.
 
- My sore feet keep marching across a bridge. Its planks are sturdy concrete, a material of almost religious significance to bipeds, made from the same wicked sand that fills my pockets.
+ My sore feet keep marching across a bridge. Its planks are sturdy concrete, a material of almost religious significance to bipeds, made from the same treacherous sand that fills my pockets.
 
 By the metal fence, I see a man smoking. He offers me a cigarette. I decline. Never accept gifts from landmen. They will first flatter you, then sell you something. Do not mistake this for kindness.
 
