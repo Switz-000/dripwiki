@@ -70,7 +70,7 @@ After the death of Perrilon Algyn in 1976, [[Jedre Algyn]] took power. He starte
 Free and democratic elections were established in 1980. Kamino joined the ODDN in 1986.
 
 The parties of the 1980 election included: 
-- Popular Wave: Reformism, anti-corruption, economic liberalization (broad coalition)
+- Kalgá Zejaris (lit.: Popular Wave): Reformism, anti-corruption, economic liberalization (broad coalition)
 - Lison ka Veranil: (lit.: "All of us with the Marshal"): Algynism (anti-Jedre rhetoric), developmentalism, reindustrialization
 - Zarrelinostena (lit.: "those who cannot be tamed"): a syndicalist front composed of amnestied guerillas and radical student movements, influenced by [[Syndicalism#New Syndicalism|New Syndicalism]].
 
