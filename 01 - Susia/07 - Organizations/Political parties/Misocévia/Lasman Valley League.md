@@ -1,11 +1,11 @@
 ---
 type: organization
 name: Lasman Valley League
-summary: Political party of the Lasman valley that ran in Dripia and Misocévia, unaffiliated with either party federation. It advocated free trade and normal relations with Confia along the river, won a Senate seat in each state in 1954, and was strongest in Misocévia. After a brief revival in the early 1970s it lost all its seats in 1974 and dissolved.
+summary: State Political party that ran in Dripia and Misocévia, unaffiliated with either party federation. It advocated free trade and normal relations with Confia along the river, won a Senate seat in each state in 1954, and was strongest in Misocévia. After a brief revival in the early 1970s it lost all its seats in 1974 and dissolved.
 native_name:
 abbreviation:
 aliases:
-  -
+  - 
 status: Dissolved
 founded_by:
 founded:
@@ -27,9 +27,9 @@ ideology:
   - "[[List of political positions#Federalism|Federalism]]"
   - "[[List of political positions#Multiculturalism|Multiculturalism]]"
 political_position:
-  - Centre
+  - Centre-right
 wings:
-  -
+  - 
 area_served:
   - "[[Dripia]]"
   - "[[Misocévia]]"
@@ -45,7 +45,7 @@ tags:
 meta:
   stub: true
   verified: false
-  image: null
+  image:
 ---
 
 The **Lasman Valley League** was a political party in [[Dripia]] and [[Misocévia]], the two Susian states crossed by the [[Lasman river]]. It belonged to neither [[Party Federation|party federation]] and advocated free trade and normal relations with [[Confia]] along the river. Its support was largest in Misocévia, particularly among the Confian diaspora settled there before the war.
