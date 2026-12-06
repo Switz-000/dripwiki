@@ -44,7 +44,6 @@ meta:
   verified: false
   image: null
 ---
-
 The **Woodmen's Party** is a political party in [[Dripia]], drawing its support from the timber and paper communities of the state's forested north around [[Vassénia]]. It is affiliated with the [[Susian Democratic Union]] federation, in which its positions stood closer to those of Postia's [[Democratic Laborist Party]] than to those of the [[White Stork Party]].
 
 ## Federation
