@@ -5,7 +5,7 @@ summary: State party of Misocévia drawing on the Cericeiro tradition of the eas
 native_name:
 abbreviation:
 aliases:
-  -
+  - 
 status:
 founded_by:
 founded:
@@ -29,9 +29,9 @@ ideology:
   - "[[List of political positions#Susian Nationalism|Susian Nationalism]]"
   - "[[List of political positions#Democratic Evangelism|Democratic Evangelism]]"
 political_position:
-  - Centre
+  - Right
 wings:
-  -
+  - 
 area_served: "[[Misocévia]]"
 international_affiliation:
 national_affiliation: "[[Susian Liberal Party]]"
@@ -44,7 +44,7 @@ tags:
 meta:
   stub: true
   verified: false
-  image: null
+  image:
 ---
 
 The **Modern Cericeiro Movement** is a political party in [[Misocévia]], taking its name and identity from the [[Cericeiro]] tradition of the eastern states. It is affiliated with the [[Susian Liberal Party]] federation.

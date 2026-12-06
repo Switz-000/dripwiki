@@ -28,9 +28,9 @@ ideology:
   - Populism
   - "[[List of political positions#Armotist Confessionalism|Armotist Confessionalism]]"
 political_position:
-  - Right
+  - Single-issue
 wings:
-  -
+  - 
 area_served: "[[Misocévia]]"
 international_affiliation:
 national_affiliation:
@@ -43,7 +43,7 @@ tags:
 meta:
   stub: true
   verified: false
-  image: null
+  image:
 ---
 
 The **Freemen League of Misocévia** is a regionalist and populist political party in [[Misocévia]] whose program centres on land reform. At the founding of the republic it belonged to neither [[Party Federation|party federation]].

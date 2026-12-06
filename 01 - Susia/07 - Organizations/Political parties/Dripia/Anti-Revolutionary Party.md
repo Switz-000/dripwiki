@@ -5,7 +5,7 @@ summary: State party of Dripia, unaffiliated with either party federation at the
 native_name:
 abbreviation: ARP
 aliases:
-  -
+  - 
 status:
 founded_by:
 founded:
@@ -25,9 +25,9 @@ ideology:
   - "[[List of political positions#Secularism|Secularism]]"
   - "[[List of political positions#Conscriptionism|Conscriptionism]]"
 political_position:
-  - Centre
+  - Radical Centre
 wings:
-  -
+  - 
 area_served: "[[Dripia]]"
 international_affiliation:
 national_affiliation:
@@ -40,7 +40,7 @@ tags:
 meta:
   stub: true
   verified: false
-  image: null
+  image:
 ---
 
 The **Anti-Revolutionary Party** is a political party in [[Dripia]]. At the founding of the republic it belonged to neither [[Party Federation|party federation]]. It advocated conscription at a time when Susia had none; mandatory service was reinstated in 1964 under [[Serčev Fimžer]].
