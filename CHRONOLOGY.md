@@ -593,6 +593,7 @@ meta:
 
 ## 1975
 
+- **Dissolved**: [[Lasman Valley League]]
 - **Enlists**: [[Ňotrič Apaj]] in [[Susian Air Force]]. *Drafted. Served in a non-combat administrative role.*
 
 ## 1977
