@@ -62,6 +62,6 @@ In the first [[Susian Senate]] election of 1954 the party won one of Dripia's fi
 - Party, name, ideologies and unaffiliated status: author, 06/12/2026. One seat in 1954: session canon, 06/12/2026.
 - The absence of conscription before 1964 is the author's statement and matches [[Susia]] (reinstated 1964).
 - "Radical centrism" has no entry in [[List of political positions]].
-- Base, later affiliation and fate unestablished. Session proposal (not canon): veterans of the [[War of Confian Secession]] as base; joining the Democratic Union around 1964.
+- Author, 06/12/2026: the party's promise is to stay centrist; it does not join the Democratic Union, and it suffers in the electoral wave of [[Čalsor Boňár]] (1974). Base and fate otherwise unestablished. Session proposal (not canon): veterans of the [[War of Confian Secession]] as base.
 - abbreviation ARP: confirmed with the article, 06/12/2026.
 %%

@@ -72,5 +72,6 @@ In the first [[Susian Senate]] election of 1954 the party won three of the Distr
 - The District holding Senate seats from 1954 follows from this result; [[Susian Senate]] flagged it as open.
 - headquarters Soiteslaj: the District's only city, per [[Neutral District]]. Confirmed by the author, 06/12/2026.
 - Session proposal (not canon): the party of the imperial career service and officer corps, its meritocracy descending from the civil examinations of [[Empress Veronique]]'s Army Structuring Act.
+- Author, 06/12/2026: the party joins the [[Susian Democratic Union]] only with [[Čalsor Boňár]]; it stays unaffiliated before him. Year of joining not fixed (his first election was 1974), so national_affiliation is left as is.
 - Name sits against the [[Pačese ro Virspruje]] ("Party of the Republic") of Postia. Noted, not developed.
 %%
