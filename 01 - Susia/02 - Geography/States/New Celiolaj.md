@@ -2,6 +2,7 @@
 type: state
 country: "[[Susia]]"
 state_name: New Celiolaj
+native_name: Rǎz Celiolaj
 demonym:
 state_animal: Elk
 capital: "[[Unarete]]"
@@ -50,7 +51,7 @@ meta:
   image: null
 ---
 
-**New Celiolaj** is a state in northern [[Susia]], bordered by [[Nessel]] to the west, [[Dripia]] and [[Misocévia]] to the south, [[Drippalia]] to the east and the [[Sea of Galil]] to the north. Its capital and largest city is [[Unarete]]. The state is the former Tekur Territory, into which the Tekur population of the [[Kingdom of Tekuria]] was deported in the [[March Against the Sun]], and [[Tekur Susians]] make up approximately 40% of its population.
+**New Celiolaj** (Susian: *Rǎz Celiolaj*) is a state in northern [[Susia]], bordered by [[Nessel]] to the west, [[Dripia]] and [[Misocévia]] to the south, [[Drippalia]] to the east and the [[Sea of Galil]] to the north. Its capital and largest city is [[Unarete]]. The state is the former Tekur Territory, into which the Tekur population of the [[Kingdom of Tekuria]] was deported in the [[March Against the Sun]], and [[Tekur Susians]] make up approximately 40% of its population.
 
 ## Geography
 
@@ -106,4 +107,5 @@ New Celiolaj's governors have a more direct style of government than those of ot
 - Base header fields (summary, aliases, era, tags, meta) added this session to the existing state frontmatter. "Tekur Territory" added as an alias so that historical references resolve here.
 - Links to pages that do not exist: [[Kingdom of Tekuria]], [[Reconciliation Act]], [[Tekur Heritage Month]]. [[Unarete]] has frontmatter only.
 
+- native_name Rǎz Celiolaj: author statement of 06/12/2026. The State Template has no native_name field; the field follows the Institution, Person and Political Party templates.
 %%

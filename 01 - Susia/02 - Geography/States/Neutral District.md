@@ -2,6 +2,7 @@
 type: state
 country: "[[Susia]]"
 state_name: Neutral District
+native_name: Kestelaj Hǎrger
 demonym: Districter
 state_animal: "[[Crow]]"
 capital: "[[Soiteslaj]]"

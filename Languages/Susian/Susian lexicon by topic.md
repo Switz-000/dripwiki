@@ -91,6 +91,7 @@ Nouns are unmarked. Verbs carry `(v.)`, adjectives `(adj.)`, adverbs `(adv.)`. D
 |border|Rete|
 |control (v.)|Kročre|
 |countries|Ňavka|
+|district|Kestelaj|
 |elect (v.)|Fevňelre|
 |election|Fevňela|
 |electorate|Fevňeloy|
@@ -100,6 +101,7 @@ Nouns are unmarked. Verbs carry `(v.)`, adjectives `(adj.)`, adverbs `(adv.)`. D
 |governance|Spruje|
 |hegemony|Sprǔroch|
 |influence (v.)|Ražre|
+|neutral (adj.)|Hǎrger|
 |party|Pačese|
 |politician|Sprǔjij|
 |power|Kroch|
@@ -342,7 +344,8 @@ Nouns are unmarked. Verbs carry `(v.)`, adjectives `(adj.)`, adverbs `(adv.)`. D
 |Confian|Confietich|
 |Confian, informal|Fien|
 |Kapiogian|Kapiotich|
-|Neutral District|Distrikto Neutrali|
+|Neutral District|Kestelaj Hǎrger|
+|New Celiolaj|Rǎz Celiolaj|
 |Susia|Sužie|
 |Susian|Sužietich|
 

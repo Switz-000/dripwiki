@@ -239,6 +239,7 @@ Nouns are unmarked. Verbs carry `(v.)`, adjectives `(adj.)`, adverbs `(adv.)`.
 - Rǎzuraz — **[unglossed in source]**
 - → Rǎzspruje (revolution), under Spruje
 - → Rǎz Lizňir (New Life), under Lizňir
+- Rǎz Celiolaj — New Celiolaj, state
 
 ## Rerče — monetary value
 
@@ -374,7 +375,7 @@ Attested words with no derivations recorded. Raw material for coinage.
 
 **Society:** Černero (citizen), Larževen (poverty)
 
-**Government:** Ambǎyas (embassy), Nayiej (world), Ňavka (countries), Pačese (party), Razave (authority), Ražre — influence (v.)
+**Government:** Ambǎyas (embassy), Kestelaj (district), Nayiej (world), Ňavka (countries), Pačese (party), Razave (authority), Ražre — influence (v.)
 
 **Law and crime:** Algazre (obligation, duty), Tenij (possession), Vayertur (crime)
 
@@ -400,7 +401,7 @@ Attested words with no derivations recorded. Raw material for coinage.
 
 **Food:** Tischar (food)
 
-**Quality and quantity:** Konetai — popular (adj.), Deyenvij — punctual (adj.), Rainoy — many (adj.), Rantise — far (adj.)
+**Quality and quantity:** Hǎrger — neutral (adj.), Konetai — popular (adj.), Deyenvij — punctual (adj.), Rainoy — many (adj.), Rantise — far (adj.)
 
 **Verbs without families:** Je — be (irregular, the only verb not in -re), Tivre — create, Fienre — trust
 
