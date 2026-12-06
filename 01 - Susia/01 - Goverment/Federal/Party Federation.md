@@ -26,9 +26,7 @@ The two federations of the republican era, the [[Susian Liberal Party]] and the 
 
 A federation's program concerns federal questions and the general direction of the republic, not the politics of any one state. Its affiliates therefore vary widely in position from state to state, and a state may have more than one affiliate of the same federation.
 
-In [[Postia]], the Democratic Union's affiliates included the [[White Stork Party]], the centre-right party of the Duolij commercial class, and the [[Postian Free Farmers]]. In [[Dripia]], its affiliate held positions closer to those of Postia's [[Democratic Laborist Party]], an affiliate of the rival Liberal federation, than to those of the White Storks.
-
-%% TODO: the Dripian affiliate of the Susian Democratic Union is unnamed. %%
+In [[Postia]], the Democratic Union's affiliates included the [[White Stork Party]], the centre-right party of the Duolij commercial class, and the [[Postian Free Farmers]]. In [[Dripia]], its affiliate, the [[Woodmen's Party]], held positions closer to those of Postia's [[Democratic Laborist Party]], an affiliate of the rival Liberal federation, than to those of the White Storks.
 
 A federation can contain organized wings. The Liberal federation had three: a Versijian wing, a labor wing and a centrist pragmatic wing.
 
@@ -67,5 +65,6 @@ The federations active today are the [[Coalition of State's Rights]], the [[Demo
 - The Postian Free Farmers are recorded as an SDU affiliate per their own frontmatter.
 - The present federations are from [[Susia]].
 - SESSION CANON, set by the author 09/11/2026: federations put forward presidential candidates before 2038; since 2038 presidents hold no party affiliation.
+- The Dripian affiliate named as the [[Woodmen's Party]]: author, 06/12/2026.
 - Links to pages that do not exist: [[Federal Loyalty Act]], [[Susian party system]], [[Coalition of State's Rights]], [[Democratic-Federalist Party]], [[Modernist Alliance]].
 %%
