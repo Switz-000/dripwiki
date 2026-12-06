@@ -75,7 +75,7 @@ In the first [[Susian Senate]] election of 1954 the party won one of Dripia's fi
 - Decline with the Divide, revival around Sienes, no seats in the election after the Sutsa-Fuhu outcome, then dissolution; strongest in Misocévia, especially among the pre-war Confian diaspora; headquarters Lore-Kurji: author, 06/12/2026.
 - dissolved 1975 is approximate: "after that it dissolves" following the 1974 election.
 - "Pre-war" Confian diaspora is the author's phrase. Whether it means before the [[War of Confian Secession]] (1927) is not established.
-- The seats won in the revival, and in which election (1970 or 1972), are unestablished.
+- Revival: one Misocévian seat won in 1972, taken from the Freemen League; session proposal written at the author's request, 06/12/2026. Its senator sat out the term to 1976 after the party dissolved in 1975.
 - One of the few parties of the period running in more than one state without a federation.
 - Détente is associated in [[List of political positions]] with [[Ergagério Sienes]] in the 1970s; the League held it before the Divide existed. Reconciliationism is recorded there as the basis of the [[Lasman Economic Initiative]] (1995). Neither connection is asserted in the body.
 - Session proposal (not canon): its Dripian senator drew a short term in the 1954 lot and the Dripian seat was lost in 1956; opponents called its members "Satratonies".

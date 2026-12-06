@@ -29,9 +29,9 @@ ideology:
   - Civic republicanism
   - Versijian constitutionalism
   - Federalism
+  - Civic nationalism
 political_position:
-  - Centre
-  - Civic nationalist
+  - Centre-right
 wings:
 
 area_served: "[[Postia]]"
@@ -108,4 +108,5 @@ The Supreme Court ruling dissolving eossajs, and the subsequent forced dissoluti
 - Young Versijians: linked as youth wing. No dedicated vault article confirmed. Stub candidate.
 - Dissolution or merger into another party: not established in session canon. Flagged for future development.
 - Versijian wing, Dravda and the Senate section: session canon, 09/10/2026.
+- political_position changed by author decision, 06/12/2026: Centre to Centre-right; "Civic nationalist" moved to ideology as Civic nationalism.
 %%

@@ -29,7 +29,7 @@ ideology:
   - "[[List of political positions#Susian Nationalism|Susian Nationalism]]"
   - "[[List of political positions#Democratic Evangelism|Democratic Evangelism]]"
 political_position:
-  - Right
+  - Centre-right
 wings:
   - 
 area_served: "[[Misocévia]]"
@@ -64,4 +64,5 @@ In the first [[Susian Senate]] election of 1954 the party won two of Misocévia'
 %% FLAGS:
 - political_position and headquarters: proposed in session and confirmed by the author, 06/12/2026.
 - Party, name and ideologies: author, 06/12/2026. Federation and 1954 seats: proposed in session and confirmed by the author, 06/12/2026.
+- political_position changed by author decision, 06/12/2026: Right to Centre-right.
 %%

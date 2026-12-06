@@ -47,15 +47,16 @@ In 1962 the Woodmen's Party took one of the Anti-Revolutionary Party's two seats
 
 ### 1970s
 
-| Party | Federation | 1970 |
-| --- | --- | :-: |
-| [[Liberty and Fatherland Party]] | [[Susian Liberal Party]] | 2 |
-| [[Woodmen's Party]] | [[Susian Democratic Union]] | 1 |
-| [[Anti-Revolutionary Party]] | None | 2 |
+| Party | Federation | 1970 | 1972 | 1974 | 1976 |
+| --- | --- | :-: | :-: | :-: | :-: |
+| [[Liberty and Fatherland Party]] | [[Susian Liberal Party]] | 2 | 2 | 2 | 2 |
+| [[Woodmen's Party]] | [[Susian Democratic Union]] | 1 | 1 | 2 | 0 |
+| [[Anti-Revolutionary Party]] | None | 2 | 2 | 1 | 2 |
+| Unnamed party | [[Susian Democratic Union]] | 0 | 0 | 0 | 1 |
 
-The 1970 election returned the same parties to the two seats contested.
+In 1974, the year of the Democratic Union's Senate landslide, the Woodmen's Party took one of the Anti-Revolutionary Party's seats. The Woodmen's Party was banned under the [[MAGEN act]] in 1975, and its two seats passed to the next lists in the 1974 result, the Anti-Revolutionary Party and the Liberty and Fatherland Party. In 1976 a new affiliate of the Democratic Union won one of the three seats contested, from the Liberty and Fatherland Party.
 
-%% TODO: results from 1972 onward. %%
+%% TODO: results from 1978 onward. %%
 
 ## See also
 
@@ -73,4 +74,6 @@ The 1970 election returned the same parties to the two seats contested.
 - The 1954 results are from the party articles.
 - The seat allocation formula is unestablished. The senators are unnamed.
 - The present-day party balance is in [[Dripia]], Politics, and is not repeated here.
+- The 1972 to 1976 results and the 1974 landslide's distribution by state: session proposals, 06/12/2026, written at the author's request. The 1974 Senate landslide for the Democratic Union is from [[Continental Divide]].
+- SESSION CANON, author decision 06/12/2026: the seats of a party banned under the [[MAGEN act]] pass at once to the next list in the state's last result, so the Senate stays at 50 seats.
 %%

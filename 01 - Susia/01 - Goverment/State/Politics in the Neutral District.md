@@ -46,14 +46,14 @@ Every election of the decade returned the same parties to the seats contested.
 
 ### 1970s
 
-| Party | Federation | 1970 |
-| --- | --- | :-: |
-| [[For the Republic!]] | None | 3 |
-| Unnamed party | [[Susian Liberal Party]] | 2 |
+| Party | Federation | 1970 | 1972 | 1974 | 1976 |
+| --- | --- | :-: | :-: | :-: | :-: |
+| [[For the Republic!]] | None; [[Susian Democratic Union]] from 1974 | 3 | 3 | 4 | 4 |
+| Unnamed party | [[Susian Liberal Party]] | 2 | 2 | 1 | 1 |
 
-The 1970 election returned the same parties to the two seats contested.
+For the Republic! joined the Democratic Union with [[Čalsor Boňár]] in 1974, and in that year's Senate landslide won both seats contested, taking one from the Liberal affiliate.
 
-%% TODO: results from 1972 onward. %%
+%% TODO: results from 1978 onward. %%
 
 ## See also
 
@@ -71,4 +71,6 @@ The 1970 election returned the same parties to the two seats contested.
 - The 1954 lot (which three seats drew short terms) and the results of 1956 to 1970: session canon, 06/12/2026.
 - 1954 result of three seats for For the Republic!, one Liberal affiliate and one other unaffiliated party: from [[For the Republic!]]. The two other parties are unnamed; the author is to add them.
 - The seat allocation formula is unestablished. The senators are unnamed.
+- The 1972 to 1976 results and the 1974 landslide's distribution by state: session proposals, 06/12/2026, written at the author's request. The 1974 Senate landslide for the Democratic Union is from [[Continental Divide]].
+- SESSION CANON, author decision 06/12/2026: the seats of a party banned under the [[MAGEN act]] pass at once to the next list in the state's last result, so the Senate stays at 50 seats.
 %%

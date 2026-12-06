@@ -28,7 +28,7 @@ ideology:
   - Populism
   - "[[List of political positions#Armotist Confessionalism|Armotist Confessionalism]]"
 political_position:
-  - Single-issue
+  - Centre-left
 wings:
   - 
 area_served: "[[Misocévia]]"
@@ -65,4 +65,5 @@ In the first [[Susian Senate]] election of 1954 the party won one of Misocévia'
 - Banned under the [[MAGEN act]] of 1975: author, 06/12/2026. Year taken as the act's. Whether it returned when the bans were unwound is unestablished.
 - "Land reformism", "Eco-conservatism" and "Populism" have no entries in [[List of political positions]].
 - Session proposal (not canon): base among veterans of the [[War of Confian Secession]] and smallholders seeking land given up by landowning families under the [[National Agreement]].
+- political_position changed by author decision, 06/12/2026: Single-issue to Centre-left.
 %%

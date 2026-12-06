@@ -48,15 +48,16 @@ In 1960, after the dissolution of the [[Knights of the Republic]], the Pačese r
 
 ### 1970s
 
-| Party | Federation | 1970 |
-| --- | --- | :-: |
-| [[Democratic Laborist Party]] | [[Susian Liberal Party]] | 2 |
-| [[White Stork Party]] | [[Susian Democratic Union]] | 2 |
-| [[Postian Free Farmers]] | [[Susian Democratic Union]] | 1 |
+| Party | Federation | 1970 | 1972 | 1974 | 1976 |
+| --- | --- | :-: | :-: | :-: | :-: |
+| [[Democratic Laborist Party]] | [[Susian Liberal Party]] | 2 | 2 | 1 | 0 |
+| [[Pačese ro Virspruje]] | [[Susian Liberal Party]] | 0 | 0 | 0 | 1 |
+| [[White Stork Party]] | [[Susian Democratic Union]] | 2 | 2 | 3 | 3 |
+| [[Postian Free Farmers]] | [[Susian Democratic Union]] | 1 | 1 | 1 | 1 |
 
-In 1970 Matri was elected to the Senate again for the White Stork Party.
+In 1970 Matri was elected to the Senate again for the White Stork Party. He did not stand in 1974, when he was elected Vice President under [[Čalsor Boňár]]. In that year's Senate landslide the White Stork Party won both seats contested, taking one from the Democratic Laborist Party. The Democratic Laborist Party was banned under the [[MAGEN act]] in 1975, and its remaining seat passed to the next list in the 1974 result, the Postian Free Farmers. In 1976 the Pačese ro Virspruje won one of the three seats contested, from the Free Farmers.
 
-%% TODO: results from 1972 onward. %%
+%% TODO: results from 1978 onward. %%
 
 ## See also
 
@@ -77,4 +78,6 @@ In 1970 Matri was elected to the Senate again for the White Stork Party.
 - Matri's 1962 election is from [[Filevir Matri]]. That he took the White Stork Party's existing seat rather than a seat from another party is inference from the 1962 table.
 - [[White Stork Party]] keeps a TODO for its seat count by election; this article answers it to 1962. Its later growth to three or four seats was deferred by the author.
 - The seat allocation formula is unestablished. The senators other than Dravda and Matri are unnamed.
+- The 1972 to 1976 results and the 1974 landslide's distribution by state: session proposals, 06/12/2026, written at the author's request. The 1974 Senate landslide for the Democratic Union is from [[Continental Divide]].
+- SESSION CANON, author decision 06/12/2026: the seats of a party banned under the [[MAGEN act]] pass at once to the next list in the state's last result, so the Senate stays at 50 seats.
 %%

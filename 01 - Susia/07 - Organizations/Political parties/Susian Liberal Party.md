@@ -38,7 +38,7 @@ ideology:
   - "[[List of political positions#Right to Rebel|Right to Rebel]]"
   - "[[List of political positions#Susian Exceptionalism|Susian Exceptionalism]]"
 political_position:
-  - Right
+  - Centre-right
 wings:
   - Versijian wing
   - Labor wing
@@ -159,6 +159,6 @@ The federation was dissolved in 2038 at [[The Great Transition|the Great Transit
 - meta.stub left true: headquarters is unfilled.
 - CONFLICT, resolved by author statement of 09/10/2026: Structure previously said the federation ran under a common banner for Senate seats. Senate candidates are put forward by state parties. See [[Party Federation]].
 - The three wings, the Democratic Laborists as the labor-wing affiliate in Postia, the intra-federation fighting of the Ant Wars, Dravda, and Soites signing the Federal Loyalty Act: session canon, 09/10/2026.
-- political_position Right predates the labor wing and may need revisiting.
+- political_position changed by author decision, 06/12/2026: Right to Centre-right, reflecting the labor and centrist wings.
 
 %%
