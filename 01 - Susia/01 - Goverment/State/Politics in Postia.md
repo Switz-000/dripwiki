@@ -33,7 +33,7 @@ The tables give the seats each party held after each election.
 | [[White Stork Party]] | [[Susian Democratic Union]] | 1 | 2 | 2 |
 | [[Postian Free Farmers]] | [[Susian Democratic Union]] | 1 | 0 | 0 |
 
-In 1954 one seat of the Democratic Laborist Party, the seat of the Pačese ro Virspruje and the seat of the Postian Free Farmers drew two-year terms. The Pačese ro Virspruje's senator, [[Halios Dravda]], was assassinated in 1955, and his seat passed to the next candidate on the party's list. In 1956 the White Stork Party took the Free Farmers' seat. The 1958 election, held during the crackdown that followed the [[New Duloc riot (1958)|New Duloc riot]], returned the same parties to the two seats contested.
+In 1954 one seat of the Democratic Laborist Party, the seat of the Pačese ro Virspruje and the seat of the Postian Free Farmers drew two-year terms. The Pačese ro Virspruje's senator, [[Halios Dravda]], was assassinated in 1955, and his seat passed to the next candidate on the party's list. In 1956 the White Stork Party took the Free Farmers' seat. The 1958 election, held during the crackdown that followed the [[New Duloc riot (1958)|New Duloc riot]], returned the same parties to the two seats contested, a week before the [[Matri assassination attempt (1958)|attempt on Matri's life]].
 
 ### 1960s
 
@@ -60,7 +60,7 @@ In 1960, after the dissolution of the [[Knights of the Republic]], the Pačese r
 
 %% FLAGS:
 - SESSION CANON, set by the author 06/12/2026: 1954 is the only election filling every seat; midterm elections (1956, 1960) elect three seats per state, general elections (1958, 1962) elect the president and two.
-- 1958: the election date within the year is unestablished, so whether it came before or after the [[Matri assassination attempt (1958)]] of 14/11/1958 is open.
+- Election day: [[Democracy Day]], 07/11, per [[List of susian holidays]]. The 1958 election on 07/11/1958 came a week before the [[Matri assassination attempt (1958)]] of 14/11/1958.
 - 1954: the White Stork Party's one seat and the Pačese ro Virspruje's seat held by Halios Dravda are from their articles. The Democratic Laborists' two seats and the Free Farmers' one: session canon, 06/12/2026.
 - The 1954 lot (which three seats drew short terms) and the results of 1956 to 1962: session canon, 06/12/2026.
 - Dravda's seat drawing a two-year term is session canon; [[Halios Dravda]] carries end_year 1955. The replacement senator is unnamed.
