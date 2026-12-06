@@ -13,7 +13,7 @@ dissolved:
 merger_of:
 split_from:
 merged_into:
-banned_by:
+banned_by: "[[MAGEN act]]"
 legalized_by:
 headquarters: "[[Vassénia]]"
 newspaper:
@@ -69,7 +69,7 @@ In the first [[Susian Senate]] election of 1954 the party won one of Dripia's fi
 - political_position and headquarters: proposed in session and confirmed by the author, 06/12/2026.
 - Party, name, ideologies and federation: author, 06/12/2026. Fills the unnamed Dripian SDU affiliate recorded in [[Party Federation]].
 - Agreement with the White Storks on federal policy only, the Storks' centralism and Matri's anti-syndicalism as the source of conflict, and welfare as a non-federal question before Boňár: author, 06/12/2026.
-- The author said the Woodmen "might defect" from the federation. Whether and when they did is unestablished. Session proposal (not canon): strain from the [[Federal Loyalty Act]] of 1961, break at the [[MAGEN act]] of 1975.
+- The author said the Woodmen "might defect" from the federation. Author, 06/12/2026: the party is banned under the [[MAGEN act]] of 1975, despite its federation, in a ban that does not take chances after the Confian subversion scandal. Year of the ban taken as the act's, 1975. Whether it returned when the bans were unwound is unestablished.
 - Base in Vassénia and the north: from [[Dripia]] (paper and timber, strong union tradition) and the party's name.
 - One seat in 1954: session canon, 06/12/2026.
 %%
