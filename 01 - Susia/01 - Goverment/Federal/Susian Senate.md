@@ -44,7 +44,7 @@ The **Susian Senate** is a chamber of the legislature of [[Susia]], established 
 
 ### Republican era
 
-The first Senate election was held in 1954, when all five seats of every state were filled at once. Two seats in each state drew short two-year terms by lot, which established the two classes of seats elected in alternation from then on.
+The first Senate election was held in 1954, when all five seats of every state were filled at once. Three seats in each state drew short two-year terms by lot, which established the two classes of seats elected in alternation from then on.
 
 > *Main article: [[Party Federation]]*
 
@@ -60,7 +60,7 @@ Since the constitution of 2038 the legislature has been bicameral, composed of t
 
 ## Structure
 
-Each state holds five seats. Three are elected in the same year as the president, beginning in 1954, and two at the midpoint of the presidential term, beginning in 1956. Senators serve four-year terms.
+Each state holds five seats. Three are elected at the midpoint of the presidential term, beginning in 1956, and two in the same year as the president, beginning in 1958. Senators serve four-year terms. Results by state are in [[Politics in Dripia]], [[Politics in Misocévia]] and [[Politics in the Neutral District]].
 
 ### Elections
 
@@ -84,6 +84,7 @@ The president is elected by national popular vote without an intermediate electo
 - [[Susia]]
 
 %% FLAGS:
+- CONFLICT, resolved by author statement of 06/12/2026: the article said three seats were elected with the president and two at midterm, with two short terms per state in 1954. Midterm elections elect three seats and general elections two; three seats per state drew short terms in 1954.
 - Five seats per state: from [[Senator]] and [[Susia]], confirmed in session on 09/10/2026.
 - Party-list voting, the ballot, the vacancy rule, staggered four-year terms, classes of three and two seats, the 1954 lot, the pre-1975 practice and its erosion, and the presidency against the Senate: session canon, 09/10/2026.
 - positions 50 includes the [[Neutral District]], per [[Susia]] and [[Senator]]. Whether the Neutral District held seats from 1954 is not stated.
