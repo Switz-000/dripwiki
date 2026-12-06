@@ -55,8 +55,8 @@ person articles. Edit those articles, not this block. %%
 
 | Name | Term | Party | Notes |
 | --- | :-: | --- | --- |
-| [[Halios Dravda]] | 1954 - 1955 | [[Susian Liberal Party]] | Killed in office. |
-| [[Filevir Matri]] | 1962 - 1966 | [[Susian Democratic Union]] |  |
-| [[Filevir Matri]] | 1970 - 1974 | [[Susian Democratic Union]] |  |
+| [[Halios Dravda]] | 1954 - 1955 | [[Pačese ro Virspruje]] | Killed in office. |
+| [[Filevir Matri]] | 1962 - 1966 | [[White Stork Party]] |  |
+| [[Filevir Matri]] | 1970 - 1974 | [[White Stork Party]] |  |
 
 %% holders:end %%

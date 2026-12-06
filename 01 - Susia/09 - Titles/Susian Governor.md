@@ -55,6 +55,6 @@ person articles. Edit those articles, not this block. %%
 
 | No. | Name | Term | Party |
 | :-: | --- | :-: | --- |
-| 1 | [[Filevir Matri]] | 1954 - 1962 | [[Susian Democratic Union]] |
+| 1 | [[Filevir Matri]] | 1954 - 1962 | [[White Stork Party]] |
 
 %% holders:end %%
