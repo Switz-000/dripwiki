@@ -22,7 +22,7 @@ meta:
 **[[Reconciliation Day]]**: Marks [[Tekur Susians|Tekur]] citizenship grant (1997), acknowledges historical injustice. 08/04
 **[[Saint Mantichev Day]]**: 08/06
 **[[Veteran’s Day]]**:
-**[[Democracy Day]]**: Election Day
+**[[Democracy Day]]**: Election Day. Held every year; Senate elections fall on it in election years. 07/11
 
 ## State holidays:
 
@@ -35,4 +35,5 @@ meta:
 %% FLAGS:
 
 - Hăjaven is 1 Vereny, Foundation Day 14 Agamilean, Liberation Day 36 Boraly and Reconciliation Day 25 Vertery in the [[Dripstanian calendar]], per the author's holiday table of 07/10/2026, stored as yearly `dd/mm`.
-- Versij Day is 19 Versijean and Saint Mantichev Day is 13 Mantichevean in the [[Dripstanian calendar]], per author ruling on 07/10/2026, stored as yearly `dd/mm`. %%
+- Versij Day is 19 Versijean and Saint Mantichev Day is 13 Mantichevean in the [[Dripstanian calendar]], per author ruling on 07/10/2026, stored as yearly `dd/mm`.
+- Democracy Day is 19 Lichevy in the [[Dripstanian calendar]], one month after Versij Day, per author ruling on 06/12/2026, stored as yearly `dd/mm`. %%
