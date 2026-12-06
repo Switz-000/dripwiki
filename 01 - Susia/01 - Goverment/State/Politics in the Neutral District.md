@@ -37,12 +37,23 @@ In 1954 one seat of For the Republic!, the Liberal affiliate's seat and the seat
 
 ### 1960s
 
-| Party | Federation | 1960 | 1962 |
-| --- | --- | :-: | :-: |
-| [[For the Republic!]] | None | 3 | 3 |
-| Unnamed party | [[Susian Liberal Party]] | 2 | 2 |
+| Party | Federation | 1960 | 1962 | 1964 | 1966 | 1968 |
+| --- | --- | :-: | :-: | :-: | :-: | :-: |
+| [[For the Republic!]] | None | 3 | 3 | 3 | 3 | 3 |
+| Unnamed party | [[Susian Liberal Party]] | 2 | 2 | 2 | 2 | 2 |
 
-%% TODO: results from 1964 onward. %%
+Every election of the decade returned the same parties to the seats contested.
+
+### 1970s
+
+| Party | Federation | 1970 |
+| --- | --- | :-: |
+| [[For the Republic!]] | None | 3 |
+| Unnamed party | [[Susian Liberal Party]] | 2 |
+
+The 1970 election returned the same parties to the two seats contested.
+
+%% TODO: results from 1972 onward. %%
 
 ## See also
 
@@ -57,7 +68,7 @@ In 1954 one seat of For the Republic!, the Liberal affiliate's seat and the seat
 - Title: "the Neutral District", following the article's running text; "Politics in Kestelaj Hǎrger" kept as an alias.
 - SESSION CANON, set by the author 06/12/2026: 1954 is the only election filling every seat; midterm elections (1956, 1960) elect three seats per state, general elections (1958, 1962) elect the president and two.
 - CONFLICT: [[Susian Senate]] says three seats are elected with the president and two at midterm, and that two seats per state drew short terms in 1954. The author's statement of 06/12/2026 reverses both; the Senate article is corrected to match.
-- The 1954 lot (which three seats drew short terms) and the results of 1956 to 1962: session canon, 06/12/2026.
+- The 1954 lot (which three seats drew short terms) and the results of 1956 to 1970: session canon, 06/12/2026.
 - 1954 result of three seats for For the Republic!, one Liberal affiliate and one other unaffiliated party: from [[For the Republic!]]. The two other parties are unnamed; the author is to add them.
 - The seat allocation formula is unestablished. The senators are unnamed.
 %%
