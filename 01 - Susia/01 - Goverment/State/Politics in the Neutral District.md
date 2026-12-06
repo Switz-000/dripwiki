@@ -49,6 +49,7 @@ In 1954 one seat of For the Republic!, the Liberal affiliate's seat and the seat
 - [[Neutral District]]
 - [[Susian Senate]]
 - [[Party Federation]]
+- [[Politics in Postia]]
 - [[Politics in Dripia]]
 - [[Politics in Misocévia]]
 

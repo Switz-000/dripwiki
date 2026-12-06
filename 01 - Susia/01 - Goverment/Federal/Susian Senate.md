@@ -60,7 +60,7 @@ Since the constitution of 2038 the legislature has been bicameral, composed of t
 
 ## Structure
 
-Each state holds five seats. Three are elected at the midpoint of the presidential term, beginning in 1956, and two in the same year as the president, beginning in 1958. Senators serve four-year terms. Results by state are in [[Politics in Dripia]], [[Politics in Misocévia]] and [[Politics in the Neutral District]].
+Each state holds five seats. Three are elected at the midpoint of the presidential term, beginning in 1956, and two in the same year as the president, beginning in 1958. Senators serve four-year terms. Results by state are in [[Politics in Dripia]], [[Politics in Misocévia]], [[Politics in the Neutral District]] and [[Politics in Postia]].
 
 ### Elections
 

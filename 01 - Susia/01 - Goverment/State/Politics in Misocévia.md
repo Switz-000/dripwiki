@@ -50,6 +50,7 @@ In 1954 one seat of the Modern Cericeiro Movement, the seat of the Republicans a
 - [[Misocévia]]
 - [[Susian Senate]]
 - [[Party Federation]]
+- [[Politics in Postia]]
 - [[Politics in Dripia]]
 - [[Politics in the Neutral District]]
 

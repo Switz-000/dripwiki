@@ -52,6 +52,7 @@ In 1962 the Woodmen's Party took one of the Anti-Revolutionary Party's two seats
 - [[Dripia]]
 - [[Susian Senate]]
 - [[Party Federation]]
+- [[Politics in Postia]]
 - [[Politics in Misocévia]]
 - [[Politics in the Neutral District]]
 
