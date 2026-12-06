@@ -2324,6 +2324,16 @@
    "year": 1975,
    "date": "1975",
    "precision": "year",
+   "kind": "Dissolved",
+   "text": "[[Lasman Valley League]]",
+   "source": "Lasman Valley League",
+   "source_type": "organization",
+   "country": "Susia"
+  },
+  {
+   "year": 1975,
+   "date": "1975",
+   "precision": "year",
    "kind": "Enlists",
    "text": "[[Ňotrič Apaj]] in [[Susian Air Force]]. *Drafted. Served in a non-combat administrative role.*",
    "source": "Ňotrič Apaj",
@@ -6575,6 +6585,15 @@
    "end": 1962,
    "country": "Incria",
    "end_date": "1962",
+   "end_precision": "year"
+  },
+  {
+   "lane": "institutions",
+   "label": "Lasman Valley League",
+   "start": null,
+   "end": 1975,
+   "country": "Susia",
+   "end_date": "1975",
    "end_precision": "year"
   }
  ]
