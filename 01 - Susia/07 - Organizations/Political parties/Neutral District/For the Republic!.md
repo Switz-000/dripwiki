@@ -35,6 +35,12 @@ wings:
 area_served: "[[Neutral District]]"
 international_affiliation:
 national_affiliation:
+  - federation:
+    start_year: 1954
+    end_year: 1962
+  - federation: "[[Susian Democratic Union]]"
+    start_year: 1962
+    end_year:
 regional_affiliation:
 era:
   - republican-era
