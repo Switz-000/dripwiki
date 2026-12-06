@@ -79,7 +79,7 @@ titles:
     end_year: 1955
     appointer:
     parties:
-      - "[[Susian Liberal Party]]"
+      - "[[Pačese ro Virspruje]]"
     notes: Killed in office.
 
 roles:

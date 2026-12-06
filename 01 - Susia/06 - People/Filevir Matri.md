@@ -87,7 +87,7 @@ titles:
     end_year: 1962
     appointer:
     parties:
-      - "[[Susian Democratic Union]]"
+      - "[[White Stork Party]]"
     notes:
   - title: "[[Senator]]"
     seat: "[[Postia]]"
@@ -95,7 +95,7 @@ titles:
     end_year: 1966
     appointer:
     parties:
-      - "[[Susian Democratic Union]]"
+      - "[[White Stork Party]]"
     notes:
   - title: "[[Susian Secretary]]"
     seat: "[[Justice]]"
@@ -111,7 +111,7 @@ titles:
     end_year: 1974
     appointer:
     parties:
-      - "[[Susian Democratic Union]]"
+      - "[[White Stork Party]]"
     notes:
   - title: "[[Vice President of Susia]]"
     start_year: 1974
