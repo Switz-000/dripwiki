@@ -1,5 +1,6 @@
 ---
 type: concept
+summary: The position in Susian foreign policy thought that Susia has a moral obligation to spread democracy beyond its borders, through support for pro-democracy movements, regime change and conditional aid and trade.
 era:
   - republican-era
   - continental-divide
@@ -13,44 +14,37 @@ tags:
   - belief/philosophy
   - conflict/intelligence
 ---
-
-**Democratic evangelism** is the position in Susian foreign policy thought that Susia bears a moral obligation to actively spread democracy and liberal values beyond its borders. It encompasses support for pro-democracy movements in foreign nations, covert and overt regime change operations, and the conditioning of foreign aid and trade agreements on democratic reforms. The position is rooted in [[Susian Exceptionalism|Susian exceptionalist]] ideology and the Versijian argument that natural rights are universal and therefore their denial abroad is a wrong that Susia has standing to address. It is distinct from the purely defensive orientation of the [[Fortress complex]], though the two frequently operate together in practice.
+**Democratic evangelism** is the position in Susian foreign policy thought that [[Susia]] has a moral obligation to spread democracy and liberal values beyond its borders. Its instruments are support for pro-democracy movements abroad, covert and overt regime change, and conditions on foreign aid and trade. It rests on [[Susian Exceptionalism|Susian exceptionalism]] and on the Versijian argument that natural rights are universal, so that their denial abroad is a wrong Susia has standing to address. It is distinct from the defensive [[Fortress complex]], though the two have usually operated together.
 
 ## Origins
 
-Democratic evangelism emerged from the same Versijian philosophical tradition that underlies the broader exceptionalist framework: if rights are inalienable and universal, then the existence of governments that deny them is not simply a foreign political matter but a moral condition with implications for Susia. The obligation to act, in this reading, follows from the belief that Susia's model encodes discovered truths about human freedom rather than merely one cultural preference among others.
+If rights are inalienable and universal, as [[Armadesh Versij]] held, a government that denies them is a moral matter for Susia rather than a foreign one. In the early republic this argument had little practical effect. The republic of the [[Tahuni Accords]] had limited capacity abroad, and [[Suizo Soites|Soites]]' foreign policy put survival and consolidation first.
 
-In its early republican form, this philosophical impulse was largely latent. The [[Tahuni Accords]] republic was a new and fragile state with limited capacity for foreign activism. The founding foreign policy priority of [[Suizo Soites|Soites]] was survival and consolidation, not expansion of the democratic model.
-
-## The Continental Divide and anti-syndicalist interventionism
+## The Continental Divide
 
 > *Main article: [[Continental Divide]]*
 
-Democratic evangelism acquired its operational character during the [[Continental Divide]] (1956–1977). The ideological competition with [[Confia]]'s syndicalist government under [[Lorelaj Paulowić]] produced the first systematic Susian program of foreign political intervention. Susia funded opposition movements, ran covert operations against Confian-aligned governments across the continent, and organized the [[ODDN]] in 1961 as the institutional vehicle for its anti-syndicalist alliance.
+The position took operational form during the [[Continental Divide]] of 1956 to 1977. In the contest with [[Confia]]'s syndicalist government under [[Lorelaj Paulowić]], Susia funded opposition movements, ran covert operations against Confian-aligned governments across the continent, and founded the [[ODDN]] in 1961 as its anti-syndicalist alliance. The case made at the time was strategic: the spread of syndicalism threatened the Susian model, and intervention was self-defense. The moral and strategic arguments were not separated.
 
-This phase was not framed primarily in the language of moral obligation. Its justification was strategic: syndicalism spreading across the continent posed an existential threat to the Susian model, and intervention was self-defense as much as principle. The moral and strategic arguments were not distinguished, and they reinforced each other.
+In the [[Continental War]] of 1975 to 1977, Susia defeated the syndicalist bloc by force, and the [[Flower Revolutions]] that followed brought democratic governments to Confia and several other states.
 
-The [[Continental War]] (1975–1977) was the most direct expression of this convergence. Susia committed military force to defeat the syndicalist bloc, and the subsequent [[Flower Revolutions]] brought democratic governments to Confia and several other states. The post-war period was the high point of democratic evangelism as a practical foreign policy program: Susian-backed democratic transitions across the continent were framed as vindication of the belief that Susia's model was universally applicable and that intervention on its behalf produced durable results.
+## After the war
 
-## Post-war evolution
+After the Flower Revolutions, democratic evangelism became an established position in Susian foreign policy, with the postwar decade as its reference case. The ODDN became a broader democratic alliance, and Susian foreign aid increasingly carried conditions of democratic reform. Confia joined the ODDN in 1993 and the [[Lasman Economic Initiative]] in 2000; proponents of the position treat Confia as its model case.
 
-After the Flower Revolutions, democratic evangelism became an established Susian foreign policy position, with the post-war decade as its reference case. Its proponents argued that active promotion of democracy had transformed the continent from a contested ideological battleground into a zone of aligned states. The [[ODDN]] evolved from an anti-syndicalist instrument into a broader democratic alliance, and Susian foreign aid increasingly carried democratic reform conditions.
+Critics noted at the time that the Flower Revolutions followed a military defeat and Susian political pressure, and that the durability of the new democracies owed as much to conditions inside Confia as to Susia.
 
-Confia, the former adversary, was integrated into a permanent partnership through the ODDN itself (1993) and eventually into the [[Lasman Economic Initiative]] (2000). Proponents of democratic evangelism treat the Confian trajectory as the model for what the position, pursued consistently, can achieve.
+## The Ashgerad era
 
-Critics noted even in this period that the Flower Revolutions had been produced by military defeat followed by Susian political pressure, and that the durable nature of the resulting democracies owed as much to Confia's own internal conditions as to Susian intervention.
+[[Ashgerad]]'s emergence as Susia's main adversary after 2006 changed the position's instruments. The [[War of Arempur]] of 2012 showed that Susia could not impose its model by military or political pressure on Ashgerad, which was neither a syndicalist state open to the pressure that had worked on Confia nor an unstable government open to pro-democracy movements.
 
-## The Ashgerad era and contemporary form
+The position now works mainly through funding civil society organizations in non-aligned states, tying trade and aid to conditions of governance, and maintaining the ODDN. The [[Frumentarze]]'s [[Foreign Operations Division]] runs covert support programs for democratic movements in states where Ashgeradi influence is growing; their scale is classified.
 
-The emergence of [[Ashgerad]] as the primary adversary after 2006 reshaped democratic evangelism without dissolving it. The [[War of Arempur]] (2012) demonstrated that Susia could not simply project its model outward through military or political pressure against a peer civilizational rival. Ashgerad was neither a syndicalist state susceptible to the same pressure that had worked against Confia, nor an internally unstable government vulnerable to pro-democracy movements.
+The position has support across most of the Susian spectrum. Interventionist factions of the [[Democratic-Federalist Party]] and of the [[Modernist Alliance]] tie it to the Ashgerad competition, arguing that more democracies mean more allies for Susia. Members of every party who favor restraint point to the gap between the position's aims and its record outside postwar Confia.
 
-Contemporary democratic evangelism operates primarily through softer instruments: funding pro-democracy civil society organizations in non-aligned states, tying trade and aid agreements to governance conditions, and maintaining the ODDN. The Frumentarze's [[Foreign Operations Division]] runs covert support programs for democratic movements in states where Ashgeradi influence is growing, though the scale and specifics of these operations remain classified.
+## Relationship to the Fortress complex
 
-The position retains political support across most of the Susian spectrum, though its emphasis varies. Interventionist factions within the [[Democratic-Federalist Party]] and elements of the [[Modernist Alliance]] treat it as a strategic imperative tied directly to the Ashgerad competition: a world with more democracies is a world where Susia has more allies and where the Ashgeradi model has less room to expand. More cautious voices within all parties argue that the gap between the democratic evangelism's stated ambitions and its actual record outside the post-war Confian context is wide enough to warrant restraint.
-
-## Tension with the Fortress Complex
-
-Democratic evangelism and the [[Fortress complex]] are not identical and are not always compatible. The Fortress Complex orients Susian policy toward defense of what exists. Democratic evangelism orients it toward expansion of the model into territory it does not yet hold. In practice, the two have usually coexisted because the Confian case made both positions look like the same policy: defending the republic required defeating syndicalism, and defeating syndicalism required democratic transitions in formerly hostile states. The Ashgerad cold war makes the tension more visible, because Ashgerad cannot be defeated in the way Confia was, and expanding the democratic model into Ashgeradi spheres of influence carries risks that the earlier interventionist tradition did not face.
+The [[Fortress complex]] orients Susian policy toward defending what exists; democratic evangelism, toward extending the model to territory it does not hold. During the Continental Divide the two pointed the same way, since defending the republic meant defeating syndicalism and defeating syndicalism meant democratic transitions in former enemy states. Against Ashgerad they diverge, because Ashgerad cannot be defeated as Confia was and extending the model into its spheres of influence carries risks the earlier interventions did not.
 
 ## See Also
 
@@ -66,4 +60,11 @@ Democratic evangelism and the [[Fortress complex]] are not identical and are not
 - [[Ashgerad]]
 - [[War of Arempur]]
 - [[Frumentarze]]
-- [[MAGEN act]]
+
+%% FLAGS:
+
+- REWRITE 07/12/2026: neutral register. Removed: "the high point of democratic evangelism as a practical foreign policy program" and the framing of the postwar transitions "as vindication of the belief", the restatement of the Origins argument, and "More cautious voices within all parties argue". The restraint camp is now described by what it points to.
+- The "Critics noted at the time" paragraph is kept with unnamed critics; no names are in the vault.
+- A summary of this position also stands in [[List of political positions]] under Democratic evangelism. It repeats the Continental Divide record and the Foreign Operations Division; the list should be trimmed to a summary and link in a later pass.
+- Removed from See Also: [[MAGEN act]] (not discussed).
+- Links to pages that do not exist: [[Tahuni Accords]], [[Flower Revolutions]], [[Lasman Economic Initiative]], [[War of Arempur]], [[Frumentarze]], [[Foreign Operations Division]], [[Democratic-Federalist Party]], [[Modernist Alliance]]. %%

@@ -5,6 +5,7 @@ aliases:
   - Free Economic Zones
   - FEZ system
 type: institution
+summary: City-scale territory in Susia leased by a state to a Yarnojte, which governs it in place of a municipal or state authority. Created by a constitutional amendment of 2041; at most 12 may exist.
 era:
   - techno-federative-era
   - contemporary
@@ -16,61 +17,57 @@ tags:
   - culture
   - belief/philosophy
 ---
-A **Free Economic Zone** (FEZ) is a city-scale territory within [[Susia]] leased by a state government to a [[Yarnojte]], a corporation granted strategic status by the [[Secretariat of Efficiency]], which governs the zone in place of a conventional municipal or state authority. FEZs were added to the [[Susian Constitution]] by an amendment of 2041, three years after the [[The Great Transition|Great Transition]], and are the structural core of the [[Susia|Techno-Federative Republic]]'s distinctive governing model. Within their boundaries, the governing Yarnojte provides housing, healthcare, education, infrastructure, and internal law enforcement. Residents retain full federal constitutional protections. Participation is voluntary: no Susian is required to live or work in a FEZ.
+A **Free Economic Zone** (FEZ) is a city-scale territory in [[Susia]] leased by a state government to a [[Yarnojte]], a corporation granted strategic status by the [[Secretariat of Efficiency]], which governs it in place of a municipal or state authority. FEZs were added to the [[Susian Constitution]] by an amendment of 2041, three years after the [[The Great Transition|Great Transition]]. The governing Yarnojte provides housing, healthcare, education, infrastructure and internal law enforcement; residents keep full federal constitutional protections, and no Susian is required to live or work in a FEZ.
 
-As of 2080, approximately 0.25% of the Susian population lives inside a FEZ. [[Yarnojte|Yarnojtes]] and their subsidiaries employ roughly 3% of the total Susian workforce, the majority of whom live and work in independent Susia rather than inside the zones themselves.
+As of 2080, about 0.25 percent of the Susian population lived in a FEZ. Yarnojtes and their subsidiaries employed about three percent of the Susian workforce, most of whom lived and worked outside the zones.
 
 ## Origins
 
-> *Main article: [[The Great Transition]] , [[Kolkovianism]]
+> *Main articles: [[The Great Transition]], [[Kolkovianism]]*
 
-[[Yário Kolkov]], writing in the 1980s and 1990s, articulated a theory of competitive institutional pluralism in which corporations, traditional democratic governments, and other governance forms would coexist, compete for residents, and adapt or lose population. His framework treated institutional competition as the mechanism by which democracy could evolve rather than calcify. Kolkov never specified a blueprint for corporate governance zones, and he was explicit that competition, federal oversight, and easy exit were conditions without which his framework would collapse into corporate capture rather than institutional evolution.
+[[Yário Kolkov]], writing in the 1980s and 1990s, set out a theory of competitive institutional pluralism in which corporations, democratic governments and other forms of governance would coexist, compete for residents, and adapt or lose population. He did not specify a design for corporate governance zones, and he held that competition, federal oversight and easy exit were conditions without which the framework would become corporate capture.
 
-The [[Modernist Alliance]], which drove the constitutional convention of 2036 to 2038, formed around Kolkov's ideas but was not ideologically unified. Corporate modernists within the movement, backed by substantial lobbying from [[Troli Ustaras]] and [[Nayotai]], pressed for an interpretation of Kolkov's work that centered corporate FEZ governance as the primary form of institutional competition. The resulting constitutional text favored this faction's position. Kolkov himself, who died in 2011, had already identified that TU was stripping his framework of the oversight and exit provisions he considered essential.
+The [[Modernist Alliance]], which drove the constitutional convention of 2036 to 2038, formed around Kolkov's ideas but was not unified. Its corporate wing, backed by lobbying from [[Troli Ustaras]] and [[Nayotai]], read Kolkov as centering corporate FEZ governance, and the constitutional text followed that reading. Kolkov, who died in 2011, had already objected that TU was stripping his framework of its oversight and exit provisions. Whether the system is faithful to Kolkov is treated in [[Yarnojte]].
 
-The FEZ system as adopted narrowed Kolkov's pluralist vision into a specifically corporate model. Whether this is faithful to Kolkov is treated in [[Yarnojte]].
+## Creation
 
-## Creation process
+A state committee delimits a zone, and the state legislature and governor approve the delimitation. The zone then passes to federal administrative control while remaining under state jurisdiction, and the Secretariat opens competitive bidding. Yarnojtes submit bids and governance proposals; the state negotiates with them, with the Secretariat as mediator for federal and long-term planning interests.
 
-FEZs are created through a multi-stage process involving the host state, the [[Secretariat of Efficiency]], and the public.
+When a draft lease is ready, the Secretariat commissions an independent analysis of the zone's long-term effects and costs, published as a plain-language document of no more than ten pages. A referendum is then held in the affected area, needing between three-quarters and four-fifths approval depending on the proposal.
 
-A state committee first delimits a zone within state territory. The state legislature and governor must approve the delimitation before it proceeds. The zone then passes to federal administrative control, remaining under state jurisdiction, and the Secretariat opens a competitive bidding process. Yarnojtes submit bids and governance proposals; the host state negotiates with candidates while the Secretariat participates as mediator representing federal and long-term planning interests.
+If it passes, the state, the Yarnojte and the Secretariat sign the lease. Leases usually run 30 years and may be renegotiated at any time by all three parties. Renewal at expiry needs two-thirds approval in a referendum. If the Yarnojte breaks the lease, breaches federal constitutional minimums or loses Yarnojte status, the lease is void, and a referendum decides whether the territory returns to the state or is offered again for bidding.
 
-Once a Yarnojte is selected and a draft lease is prepared, the Secretariat commissions an independent analysis of the FEZ's projected long-term effects and costs. This analysis is published as a plain-language public document of no more than ten pages. A public referendum is then held in the affected area, requiring between three-quarters to four-fifths approval to pass, depending on the terms of the specific proposal.
+The constitution allows at most 12 FEZs. Because zones are hard to obtain, states usually hold the stronger position in negotiation, and the Secretariat does not approve zones it judges against the long-term national interest.
 
-If the referendum passes, the lease is signed by the state, the Yarnojte, and the Secretariat. Leases typically run for thirty years and may be renegotiated at any time by agreement of all three parties. At expiration, a renewal referendum requires two-thirds approval. If the Yarnojte violates the lease terms, breaches federal constitutional minimums, or loses Yarnojte status, the lease is voided immediately and a referendum is held to determine whether the territory reverts to state jurisdiction or is re-offered through the bidding process.
-
-FEZs are scarce by design with only a maximum of 12 being allowed constitutionally. The creation process is demanding, states typically have negotiating leverage over Yarnojtes because the zones are difficult to obtain, and the Secretariat is institutionally resistant to approving zones it does not judge to be in the long-term national interest.
-
-## Governance structure
+## Governance
 
 > *Main articles: [[Yarnojte]], [[Secretariat of Efficiency]]*
 
-Inside a FEZ, the governing Yarnojte holds broad internal autonomy. It sets internal regulations, manages the built environment, provides services, and operates its own internal security. Life differs by Yarnojte: living in a [[Troli Ustaras]] FEZ is a substantially different experience from living in a [[Soites Group]] or [[Atompron]] zone.
+Inside a FEZ, the Yarnojte sets internal regulations, manages the built environment, provides services and runs internal security. Life differs by Yarnojte: a [[Troli Ustaras]] zone is run differently from a [[Soites Group]] or [[Atompron]] zone.
 
-Federal constitutional minimums apply regardless of the Yarnojte's governance preferences. Residents retain freedom of speech, freedom of movement, the right to leave the zone at any time, and all other rights enumerated in the constitution. The Secretariat enforces these minimums and retains authority to suspend a FEZ's autonomy in a crisis or void the lease for non-compliance. The [[Federal Authority of Commerce and Competition]] (AFCC) retains jurisdiction over commerce law within FEZs.
-
-States retain formal jurisdictional authority over FEZ territory. Certain state-level regulations apply inside the zones, though the degree of state involvement varies by the terms of individual leases.
+Federal constitutional minimums apply regardless: residents keep freedom of speech, freedom of movement, the right to leave at any time and every other constitutional right. The Secretariat enforces these minimums and may suspend a zone's autonomy in a crisis or void its lease for non-compliance. The [[Federal Authority of Commerce and Competition]] (AFCC) keeps jurisdiction over commerce law in FEZs. States keep formal jurisdiction over FEZ territory; how much state regulation applies depends on the lease.
 
 ## Right to exit
 
-The right to leave a FEZ at any time, without penalty, is constitutionally protected. Susian legal doctrine treats it as what makes participation voluntary. The dominant Modernist argument for the FEZ system rests on this provision: entry into a FEZ constitutes informed consent to that Yarnojte's governance model, and continued residence constitutes ongoing consent, precisely because departure is always available.
+The right to leave a FEZ at any time, without penalty, is constitutionally protected, and Susian legal doctrine treats it as what makes participation voluntary. The Modernist case for the system rests on it: entering a FEZ is consent to the Yarnojte's governance, and staying is continuing consent, because leaving is always possible.
 
-Critics argue that this framing obscures the economic coercion involved. For workers whose skills are specifically sought by a single Yarnojte, or whose housing and healthcare are provided through the FEZ, the practical cost of exit is high enough that "voluntary" participation describes the legal structure rather than the lived experience. This critique is most frequently applied to the higher-clearance FEZs operated by [[Van Ritter]], where workers at the top security tiers face travel restrictions and family surveillance that make exit formally available but practically constrained.
+For workers whose skills are sought by a single Yarnojte, or whose housing and healthcare come through the zone, leaving is costly.
+
+At the top clearance tiers of [[Van Ritter]]'s zones, workers hold classified national-security knowledge and are subject to travel restrictions and family surveillance. The state's security interest is served by keeping these workers from leaving. The restrictions are imposed by Van Ritter as a Yarnojte, not by the federal government.
 
 ## Fiscal role
 
-FEZ taxes are paid at standard federal and state rates. In states with large FEZ presences, this tax revenue is significant: [[Postia]] and [[Dripia]] in particular depend substantially on Yarnojte tax contributions to fund state-level universal healthcare and education services in independent Susia. Susians living in states without FEZs benefit indirectly through the consumer prices made possible by Yarnojte-scale production, as well as through federal services partially funded by Yarnojte taxation.
+FEZs pay federal and state taxes at standard rates. [[Postia]] and [[Dripia]] depend substantially on Yarnojte tax revenue to fund state universal healthcare and education outside the zones. Susians in states without FEZs benefit indirectly, through the prices of Yarnojte-scale production and through federal services partly funded by Yarnojte taxes.
 
-Yarnojtes pay FEZ lease fees in [[Federal Reserve Unit|Federal Reserve Units]] (FĐ), the commodity-backed currency used for long-term contracts, which provides the host state and federal government with inflation-stable long-term revenue.
+Yarnojtes pay lease fees in [[Federal Reserve Unit|Federal Reserve Units]] (FĐ), the commodity-backed currency used for long-term contracts, which gives the host state and the federal government inflation-stable revenue.
 
-## Scale and public perception
+## Public perception
 
-The FEZ population is small relative to Susia as a whole. For residents of the central states, contact with FEZ life is common: a significant share of Susians in [[Postia]], [[Dripia]], [[Sužielaj]], and [[Misocévia]] have worked in a FEZ at some point or have family members who have. In the southern states, particularly [[Orlítia]] and [[Vitrika]], the zones are more distant from daily experience, and neither state has a FEZ.
+For residents of [[Postia]], [[Dripia]], [[Sužielaj]] and [[Misocévia]], contact with FEZs is common: many have worked in one or have family who have. In the southern states, particularly [[Orlítia]] and [[Vitrika]], neither of which has a FEZ, the zones are distant from daily life.
 
-The [[Coalition of State's Rights]] treats the FEZ system with consistent skepticism, viewing concentrated corporate authority over territory as incompatible with both state sovereignty and individual freedom. The [[Democratic-Federalist Party]] accepts the system while pressing for stronger labor protections and broader constitutional minimums within the zones. The [[Modernist Alliance]] treats the FEZ system as a foundational achievement of the Great Transition, pointing to economic productivity, infrastructure development, and technological advancement as validation of the model.
+The [[Coalition of State's Rights]] opposes concentrated corporate authority over territory as incompatible with state sovereignty and individual freedom. The [[Democratic-Federalist Party]] accepts the system and presses for stronger labor protections and wider constitutional minimums in the zones. The [[Modernist Alliance]] counts the system among the achievements of the Great Transition and cites productivity, infrastructure and technology.
 
-At the cultural level, The saying "It's misocévian good" (mediocre) contrasts implicitly with FEZ standards; the slang term [[Ňotrídulij]] (lit. "servant of capital") describes white-collar Yarnojte workers characterized by exceptional loyalty and long hours.
+The saying "It's misocévian good", meaning mediocre, is measured against FEZ standards. The slang [[Ňotrídulij]] ("servant of capital") describes white-collar Yarnojte workers known for loyalty and long hours.
 
 ## See Also
 
@@ -88,4 +85,9 @@ At the cultural level, The saying "It's misocévian good" (mediocre) contrasts i
 - [[Lischev-Verene]]
 - [[Atompron]]
 
----
+%% FLAGS:
+
+- REWRITE 07/12/2026: neutral register. Removed: "the structural core of the Techno-Federative Republic's distinctive governing model", "scarce by design" and "institutionally resistant", and the "Critics argue ... economic coercion" framing of exit.
+- SESSION CANON, set by the author 07/12/2026 from the session report of 10/07/2026: exit at Van Ritter's top clearance tiers collides with state security, and the restrictions fall on Van Ritter as a Yarnojte rather than on the government. Written without commentary at the author's request.
+- The "Main article" callout under Origins was missing its closing asterisk; fixed.
+- Links to pages that do not exist: [[Modernist Alliance]], [[Coalition of State's Rights]], [[Democratic-Federalist Party]], [[Federal Reserve Unit]], [[Susian Constitution]], [[Ňotrídulij]]. %%

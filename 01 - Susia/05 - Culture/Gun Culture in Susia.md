@@ -1,70 +1,82 @@
 ---
 type: concept
-summary:
+summary: Widespread civilian firearms ownership in Susia, rooted in settlement-era communal defense and the Sorzenko system and tied in political thought to Armadesh Versij and the constitutional right to rebel.
 aliases:
-  -
+  - Susian gun culture
+  - Susian Gun Culture
 era:
-  -
+  - settlement
+  - imperial-era
+  - liberal-revolts
+  - republican-era
+  - techno-federative-era
 tags:
   - culture/firearms
   - culture/tradition
 meta:
-  stub: true
+  stub: false
   verified: false
   image: null
 ---
 
-Firearms ownership is widespread in Susia. The tradition traces its roots to the practical demands of early colonial settlement and was codified as political philosophy by [[Armadesh Versij]]. Both open carry and concealed carry are constitutionally protected at the federal level. Gun safety is a required component of the civics curriculum in all Susian middle and high schools.
+Firearms ownership is widespread in [[Susia]]. The practice began with the communal defense of the first [[Armotism|Armotist]] settlements and was given a political argument by [[Armadesh Versij]]. Open and concealed carry are protected by the [[Susian Constitution]], and gun safety is taught in the civics curriculum of every Susian middle and high school.
 
 ## Origins
 
-The earliest Armotist settlers arrived on a hostile continent and faced persistent conflict with indigenous peoples throughout the settlement and imperial eras. Firearms were a practical necessity, and communities organized around [[Sorzenko|Sorzenkos]], shooting clubs that provided firearms training and formed the backbone of local defense militias. The Sorzenko system spread eastward alongside the [[Cericeiro]] frontier settlers who pushed into what are now the states of [[Misocévia]], [[Sužielaj]], and [[Troli]]. Cericeiros, skilled horsemen known for operating far beyond established settlements, carried the gun culture into the interior and embedded it in the folklore and literature of the eastern states.
+The Armotist settlers faced armed conflict with indigenous peoples through the settlement and imperial eras, and their communities organized defense around the [[Sorzenko|Sorzenkos]], civic shooting clubs with associated militias. The [[Cericeiro|Cericeiros]] carried the Sorzenko system east into what are now [[Misocévia]], [[Sužielaj]] and [[Troli]], and the [[Cericeiro honor code]] set the conventions for how an armed person was expected to behave there. The [[Hăjaven]] festival began as a Sorzenko hunt.
 
-The [[Hăjaven]] festival, celebrated at the start of winter, originated within this Sorzenko militia tradition. In its traditional form, it involves a communal hunt followed by a shared meal with neighbors and townspeople. It remains a federal public holiday observed nationally, though its character varies considerably between rural and urban areas.
+In the coal and iron fields of Sužielaj, miners were Sorzenko members, and labor disputes there were armed. The [[Sužielaj State Police]] was formed during the imperial era from veterans of colonial counterinsurgency in [[General Government of Incria|Incria]] to suppress them.
 
-## The Liberal Revolts and Constitutional Foundation
+## The Liberal Revolts
 
 > _Main article: [[Liberal Revolts]]_
 
-In an attempt to suppress growing liberal opposition, [[Jartes II]] banned Sorzenkos and imposed restrictions on civilian firearms ownership before implementing a broader crackdown on liberal writers and political movements. [[Armadesh Versij]] was among those forced into exile. The armed resistance that followed, organized around surviving Sorzenkos and underground militias, ultimately failed when [[Kaichet Satratonie]] defected to the imperial side and the [[Federated Provinces of Galil]] collapsed in 1844. Versij and [[Zagoste Paroska]] were publicly executed.
+[[Jartes II]] banned the Sorzenkos and restricted civilian firearms ownership before his crackdown on liberal writers and movements. The revolts that followed were defeated in 1844. The reading that became dominant in Susian political memory holds that the disarmament made the defeat possible; some historians argue that the republic's military disadvantages were structural. The constitution of 1954 answered the disarmament with the [[Right to rebel|right to rebel]] alongside the right to bear arms.
 
-The interpretation that became dominant in Susian political memory holds that the disarmament was a precondition of the tyranny, and that the revolt's defeat was made possible by it. This reading is disputed by some historians, who argue the republic faced structural military disadvantages that firearms alone would not have overcome. The popular position is captured in a quote attributed to Versij at his execution: "You will have me die for treason. So be it. Yet know this: had my fellows not been disarmed you would not now stand to pronounce it." Its authenticity is contested.
+## Political philosophy
 
-The [[Susian Constitution]] guarantees the right to bear arms and includes an explicit [[Right to rebel|right of rebellion]] against a government that systematically violates the natural rights it recognizes. The provision is understood as a direct response to the events of 1840 to 1844. In law it is a right; Susian civic culture also treats it as a duty the patriot owes the nation, including against the state.
+> _Main articles: [[Armadesh Versij]], [[Architecture of Freedom]]_
 
-## Philosophical Roots
+Versij's "citizen guards of the republic" argument holds that rights not backed by the capacity to defend them are privileges held at the goodwill of whoever holds power. On this reading, firearms ownership is an expression of civic standing and of mutual obligation rather than personal protection alone. The right to rebel treats the same capacity as the citizen's means of defending the constitutional order against the state.
 
-[[Armadesh Versij]]'s political philosophy provided the theoretical framework that elevated firearms ownership from a practical habit to a civic obligation. In his [[Architecture of Freedom]], Versij introduced the concept of the "citizen guards of the republic": the argument that rights not backed by the capacity to defend them are privileges contingent on the goodwill of whoever holds power. Ownership of a firearm is therefore not merely personal protection but an expression of civic standing and mutual obligation. A citizen owes competence to their family, their neighbors, and the republic.
+## Law
 
-A second quote in wide circulation, often attributed to Versij, reads: "A nation of citizen soldiers is mightier than any standing army." The attribution is incorrect. The line originates with [[Kaichet Satratonie|Satratonie]], whose name is a Susian byword for betrayal.
+> _Main article: [[Firearm regulation in Susia]]_
 
-## Legal Framework
+Ownership and both forms of carry are protected at the federal level. States and [[Free Economic Zone|FEZs]] may designate gun-free buildings but may not prohibit ownership or carry across a territory.
 
-Firearms ownership is constitutionally protected at the federal level for both open and concealed carry. States and [[Free Economic Zone|FEZs]] may designate gun-free zones within specific buildings such as schools or government facilities, but they cannot prohibit ownership or carry entirely.
+[[Military Service in Susia|Mandatory military service]], reinstated in 1964, includes firearms training. After service, citizens may join their state's [[National Guard]]. Membership in the Guard and in a Sorzenko often overlaps.
 
-Susia maintains [[Military Service in Susia|mandatory military service]], reinstated in 1964, during the [[Continental Divide]]. All citizens are required to serve one year in combat roles or two years in non-combat roles. Service includes firearms competence training alongside instruction in discipline, physical fitness, and disaster response. After service, citizens may join their state's [[National Guard]], which can be activated for natural disasters, public disorder, or federal foreign missions. The combination of constitutional protections, mandatory service, and the Sorzenko system means that organized militia capacity exists at the civilian level.
+## Regional variation
 
-## Regional Variation
+Open carry is more common in the eastern states, where Cericeiro and Sorzenko traditions are strongest. In the western states, concealed carry is more common and ownership is treated as a private matter. Urban residents across the country generally keep firearms at home rather than carrying them.
 
-Gun culture is not uniform across Susia. Open carry is more common in the eastern states, which retain stronger Cericeiro and Sorzenko traditions. Western states tend toward concealed carry and treat ownership as a more private matter. Urban residents across the country generally keep firearms at home rather than carrying them publicly, and treat the topic as personal rather than political.
+[[Tekur Susians]] own firearms, join Sorzenkos and enlist at higher rates than the national average. Historians attribute this to Tekur attachment to Susian civic tradition and to the [[March Against the Sun]].
 
-[[Tekur Susians]] show notably higher rates of firearms ownership, Sorzenko membership, and military enlistment than the national average, a pattern historians trace both to Tekur attachment to Susian civic tradition and to the [[March Against the Sun]].
+Within FEZs, civilian firearms are socially discouraged. [[Troli Ustaras]] and [[Atompron]] treat them as anachronistic and have promoted virtual shooting as an alternative, with limited uptake.
 
-Within [[Free Economic Zone|FEZs]], ownership is more socially discouraged. Corporate governance cultures, particularly at [[Troli Ustaras]] and [[Atompron]], treat civilian firearms as anachronistic, and some FEZs have promoted virtual shooting as an alternative. The attitude is generally regarded with skepticism outside FEZ populations.
+## Civic education
 
-## Civic Institutions
-
-The [[Sorzenko]] system remains active, particularly in smaller towns, rural areas, and the eastern states.
-
-Gun safety is a mandatory component of the civics curriculum in all Susian middle and high schools. The civics course covers the structure and rationale of the Susian political system, the philosophy of Versij and [[Yário Kolkov]], and practical civic competencies including firearms safety.
+Gun safety is a required unit of the civics course in all Susian middle and high schools. The course also covers the structure of the Susian political system and the philosophy of Versij and [[Yário Kolkov]].
 
 ## See Also
 
-- [[Armadesh Versij]]
-- [[Liberal Revolts]]
 - [[Sorzenko]]
-- [[Cericeiro]]
+- [[Cericeiro honor code]]
+- [[Firearm regulation in Susia]]
+- [[Right to rebel]]
+- [[Military Service in Susia]]
+- [[Liberal Revolts]]
 - [[Hăjaven]]
-- [[Susian Constitution]]
+- [[Sužielaj State Police]]
 - [[National Guard]]
-- [[Architecture of Freedom]]
+
+%% FLAGS:
+
+- Rewritten for neutral register and one fact, one place. Moved out: the Versij execution quote (lives in [[Liberal Revolts]] and [[Armadesh Versij]]), the "citizen soldiers" misattribution (lives in [[Kaichet Satratonie]] and [[Armadesh Versij]]), Hăjaven's observance (lives in [[Hăjaven]]), the service tracks (live in [[Military Service in Susia]]), the gun-free zone detail (lives in [[Firearm regulation in Susia]], summarized here).
+- Removed "In law it is a right; Susian civic culture also treats it as a duty". That reading lives in [[Right to rebel]].
+- SESSION CANON, set by the author 07/12/2026 from the fun-facts drafts: Sužielaj had coal and iron fields worked by Sorzenko miners; strikes were armed; the Sužielaj State Police was formed from imperial colonial counterinsurgency veterans in Incria to suppress them. Founding date not established.
+- The aliases "Susian gun culture" and "Susian Gun Culture" were added because [[Military Service in Susia]] linked to [[Susian Gun Culture]], which does not exist.
+- Era list filled: settlement, imperial-era, liberal-revolts, republican-era, techno-federative-era.
+- [[Sužielaj State Police]] was created this session.
+- Links to pages that do not exist: [[Susian Constitution]], [[Architecture of Freedom]]. %%

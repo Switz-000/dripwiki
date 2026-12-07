@@ -10,37 +10,41 @@ tags:
   - conflict/military
   - belief/religion
 ---
-%% TODO: specific date for Hăjaven %%
-
-**Hăjaven** is a Susian federal public holiday celebrated at the start of winter. In its traditional form it involves a communal hunt organized through the local [[Sorzenko]], followed by a shared meal at which the game is distributed to the wider community. In urban areas and households without Sorzenko affiliation, the observance takes the form of a special dinner shared with neighbors or family. It predates the [[Dripstanian Empire]].
+**Hăjaven** is a Susian federal public holiday held at the start of winter, on 25/11. In its traditional form, the local [[Sorzenko]] holds a communal hunt and the game is served at a shared meal for the wider community. In cities and in households without Sorzenko ties, it is a special dinner shared with neighbors or family. The holiday predates the [[Dripstanian Empire]].
 
 ## Origins
 
-%% TODO: expand on the religious significance of Hăjaven within Armotism %%
+%% TODO: the religious significance of Hăjaven within Armotism. %%
 
-Hăjaven originated among the earliest [[Armotism|Armotist]] settlers on the Dripstan continent. Sorzenko militias, formed to provide communal defense against conflict with indigenous peoples, organized seasonal hunts as a practical measure for supplementing food supplies before winter. The game taken during these hunts was shared communally with the broader town rather than kept by the hunters.
+Hăjaven began among the earliest [[Armotism|Armotist]] settlers on the Dripstan continent. The Sorzenko militias organized seasonal hunts before winter to add to food supplies, and the game was shared with the town rather than kept by the hunters.
 
-The festival spread eastward alongside the [[Cericeiro]] frontier settlers who pushed into the territories now comprising [[Misocévia]], [[Sužielaj]], and [[Troli]], becoming embedded in the frontier culture of those regions. In the eastern states, where Sorzenko culture has always been strongest, Hăjaven retained its traditional form more completely than in the urbanizing west.
+The festival spread east with the [[Cericeiro]] settlers into what are now [[Misocévia]], [[Sužielaj]] and [[Troli]]. It has kept its traditional form more completely in those states than in the west.
 
 ## Observance
 
 ### Rural and traditional
 
-In rural communities and smaller towns, particularly in the eastern states, Hăjaven is organized through the local Sorzenko. Members conduct a communal hunt, and the game is prepared and served at a town-wide shared meal.
+In rural communities and smaller towns, particularly in the eastern states, the local Sorzenko organizes the hunt, and the game is prepared and served at a town-wide meal.
 
-### Urban and contemporary
+### Urban
 
-In cities and among households without active Sorzenko membership, the hunt element is absent. Observance centers on a special dinner, typically shared with neighbors, extended family, or both. The communal character of the original tradition is retained in this form, though it is organized at the household or neighborhood level rather than through a civic institution. The specific foods served vary by region and household.
+In cities and among households without Sorzenko membership, there is no hunt. The holiday is a special dinner, usually shared with neighbors, extended family or both. Foods vary by region and household.
 
-## Status as a federal holiday
+### Free Economic Zones
 
-Hăjaven is one of Susia's federal public holidays, a status that gives the tradition national recognition without incorporating it into any state structure. The Sorzenko system that organizes its traditional form receives no federal funding and operates as a network of private civic associations. The holiday's federalization is understood in Susian civic culture as an acknowledgment of the tradition's role in founding-era survival rather than as a state endorsement of the Sorzenko institution specifically.
+Hăjaven is observed in every state and [[Free Economic Zone|FEZ]]. In FEZs, where Sorzenko membership is uncommon, the household dinner is the usual form, and some Yarnojtes hold team meals or catered events.
 
-## Contemporary relevance
+### Vested deer of Sužielaj
 
-Hăjaven is observed nationally across all states and [[Free Economic Zone|FEZs]]. Within FEZ populations, where [[Sorzenko]] membership is uncommon and gun culture is informally discouraged, the holiday is typically observed through the household dinner form. Some FEZ corporate cultures have incorporated team meals or catered events into their observance, adapting the communal meal element to an institutional context.
+%% TODO: the park's name, the year of the first vest, and the vest text in Susian. %%
 
-The holiday's cross-class character, particularly in its traditional rural form, is noted in political commentary alongside the [[Sorzenko]] system and [[Military Service in Susia|mandatory military service]] as one of the mechanisms through which Susian civic life produces shared obligations across otherwise stratified social groups.
+In a park in Sužielaj, wild deer wear bright yellow vests reading, in translation, "do not kill. thanks." The custom began with a single pet deer, whose owner asked armed neighbors not to shoot it. The local Sorzenko took it over: in the off-season, the same members who hunt at Hăjaven catch deer and put vests on them, keeping the wording of the first vest.
+
+A vested deer is off limits, and an unvested one is fair game. At Hăjaven, hunters pick unvested animals out of a partly vested herd. Because the game is served at the town meal, a hunter who shoots a vested deer serves it to the town. The sanction is social, not legal. Vested deer are used to people and approach them, including hunters from out of state who do not know the custom. The deer draw visitors to the park.
+
+## Federal holiday
+
+Hăjaven is a federal public holiday. The Sorzenkos that organize its traditional form receive no federal funding and operate as private civic associations. The [[Susian Senate]] does not sit over the holiday: its standing rules set a recess covering Hăjaven and the end of the year.
 
 ## See Also
 
@@ -48,5 +52,15 @@ The holiday's cross-class character, particularly in its traditional rural form,
 - [[Cericeiro]]
 - [[Gun Culture in Susia]]
 - [[Armotism]]
-- [[Military Service in Susia]]
+- [[Sužielaj]]
+- [[Susian Senate]]
 - [[List of susian holidays]]
+
+%% FLAGS:
+
+- Rewritten for neutral register. Removed: the holiday's federalization "understood in Susian civic culture as an acknowledgment of the tradition's role in founding-era survival", and its cross-class character "noted in political commentary" as one of the mechanisms of Susian civic life. The cross-class point lives in [[Sorzenko]].
+- Date filled from [[Dripstanian calendar]], which records Hăjaven as 25/11 in stored form. The previous TODO for the date is resolved.
+- SESSION CANON, set by the author 07/12/2026 from the fun-facts drafts: the vested deer custom in a park in Sužielaj, its origin with one pet deer, the Sorzenko's role, and its effects on the hunt. Park name, year and the Susian vest text are open. Eventual home is the park's own article, with a link from [[Sužielaj]].
+- The vest text is given in English translation because the Susian wording is not coined.
+- SESSION CANON, set by the author 07/12/2026 from the Senate report of 06/12/2026 (proposal approved): the Senate's standing rules set a recess covering Hăjaven and the end of the year. The rest of that proposal (a campaign recess in election years, keeping one sitting for Versij Day) belongs in [[Susian Senate]] and is not yet written there.
+- Links to pages that do not exist: none known. %%

@@ -155,6 +155,8 @@ TU's attempted bribery of a Secretariat of Efficiency member in 2047 resulted in
 
 The company's products are used by nearly all Susians. Its FEZ is simultaneously aspirational, regarded as the most intellectually serious workplace in the country, and unsettling, regarded as the clearest example of what total corporate integration of daily life produces.
 
+A Susian saying holds that "TU hates Susia but loves what it stands for."
+
 TU sponsors the [[TU Innovators]] [[Crolball|crolball]] team in the [[Susian National Crolball League]]. The team occupies the ambivalent position common to corporate-sponsored clubs: it draws a consistent audience from the TU employee community but lacks the civic roots of the league's most popular teams.
 
 The [[Kolkov Learning Center]] at TU's [[Donetruže]] headquarters opened in 2009 and features seventeen quotations from [[Yário Kolkov]] displayed in large typography throughout the main hall. None of the displayed quotations include their surrounding context. Several are drawn from passages that explicitly criticize corporate culture.
@@ -196,3 +198,7 @@ FLAGS:
 - Consciousness transfer as stated long-term objective: author-supplied session canon. It is consistent with the existing description in [[Lischev-Verene]] of LV as a counterweight to TU's post-human trajectory.
 - Consumer artificial intelligence subscription tiers: author-supplied session canon. Referenced from [[Vuževa]], where the usage rather than the product is treated.
 %%
+
+%% FLAGS:
+
+- SESSION CANON, set by the author 07/12/2026 from the session report of 10/07/2026: the saying "TU hates Susia but loves what it stands for." The report pairs it with a Van Ritter half, "Van Ritter loves Susia but not what it stands for", which is not yet in [[Van Ritter]]. %%

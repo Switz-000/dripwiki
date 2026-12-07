@@ -1,63 +1,67 @@
 ---
-
 type: concept
+summary: Informal ethos of the eastern Susian frontier holding that respect is earned by visible restraint in the use of force. It governs how an armed person carries themselves.
+aliases:
+  -
 era:
-- settlement
-- imperial-era
-- high-imperial
-- late-imperial
-- republican-era
-- techno-federative-era
-- contemporary
-
+  - settlement
+  - imperial-era
+  - high-imperial
+  - late-imperial
+  - republican-era
+  - techno-federative-era
+  - contemporary
 tags:
   - culture/tradition
   - culture/firearms
   - conflict/military
   - belief/philosophy
+meta:
+  stub: false
+  verified: false
+  image: null
 ---
-
-The **Cericeiro honor code** is an informal ethos of personal conduct originating among the [[Cericeiro|Cericeiros]] of the eastern Susian frontier, organized around the principle that respect is earned through demonstrated restraint rather than demonstrated force. It developed as a frontier code of bearing for armed people. It is distinct from, though compatible with, the civic-armament philosophy of [[Armadesh Versij]]: Versijian thought supplied the political argument for an armed citizenry, while the Cericeiro code governed how an armed individual was expected to carry themselves.
+The **Cericeiro honor code** is an informal ethos of personal conduct that originated among the [[Cericeiro|Cericeiros]] of the eastern Susian frontier. Its principle is that respect is earned by visible restraint rather than by force. It is distinct from the civic-armament philosophy of [[Armadesh Versij]]: Versij argued for an armed citizenry, and the code governs how an armed individual is expected to behave.
 
 ## Origins
 
-The code developed during the settlement and imperial periods among the Cericeiros who pushed the frontier eastward through what are now [[Misocévia]], [[Sužielaj]], and [[Troli]]. On the frontier, competence with firearms was treated as a basic expectation of adulthood, and the conventions governing how that competence was displayed and restrained passed down through generations as custom rather than written law.
+The code developed in the settlement and imperial periods among the Cericeiros who pushed the frontier east through what are now [[Misocévia]], [[Sužielaj]] and [[Troli]]. Competence with firearms was expected of every adult on the frontier, and the conventions for showing and restraining it passed down as custom rather than written law.
 
-The code's obligations operated within a defined community. Its courtesies extended to other Cericeiros and to those under their protection. Indigenous populations, with whom the settlers were in sustained armed conflict during the frontier expansion, fell outside it. The broader history and outcome of that expansion are treated in [[Fortress complex]] and [[Cericeiro]].
+Its courtesies extended to other Cericeiros and to those under their protection. Indigenous peoples, with whom the settlers were at war during the expansion, were outside it. The expansion itself is covered in [[Cericeiro]] and [[Fortress complex]].
 
 ## Tenets
 
-The central principle of the code is that respect is established by restraint, summarized in the traditional saying, "Carry a revolver, be polite, and you will go far." Capacity for force is expected to be visible so that the choice not to use it is legible to others. An individual who is openly capable of violence and nonetheless conducts themselves with courtesy demonstrates mastery; courtesy without visible capacity carries no comparable weight.
+The traditional saying "Carry a revolver, be polite, and you will go far" sums up the code. Capacity for force is meant to be visible, so that the choice not to use it can be seen. Courtesy from someone openly able to use violence counts as mastery; courtesy without visible capacity carries no comparable weight.
 
-From this principle follow several conventions. Discourtesy while armed is treated as the central failing, both a breach of the code and a practical danger in a society where most adults are equally equipped. The code attaches a protective obligation to capacity: an armed individual who fails to intervene on behalf of someone weaker is understood to have failed the code rather than merely declined to act. Bearing is valued, specifically a calm and unhurried manner understood to reflect a person with nothing left to prove.
+Several conventions follow:
 
-The code is enforced through two opposing social pressures. An individual who does not carry stands outside the system of mutual respect and cannot fulfill the obligation to intervene. An individual who carries and behaves aggressively faces direct and potentially lethal consequence from an equally armed community.
+- Discourtesy while armed is the central failing, both a breach of the code and a danger where most adults are equally armed.
+- Capacity carries a duty to protect. An armed person who does not intervene for someone weaker has failed the code, not merely declined to act.
+- A calm, unhurried bearing is valued as the manner of someone with nothing to prove.
+
+Two pressures enforce the code. A person who does not carry stands outside the system of mutual respect and cannot meet the duty to intervene. A person who carries and behaves aggressively faces an equally armed community.
 
 ## Weapons and carry
 
-The revolver is the customary sidearm of the code and functions as a visible credential of capacity. In the eastern states it is worn openly, and its open display is read as a statement of capability paired with restraint rather than as a threat.
+The revolver is the code's customary sidearm and a visible credential of capacity. In the eastern states it is worn openly.
 
-As networked and biometrically locked firearms entered the Susian market after the [[The Great Transition|Great Transition]], the mechanically simple revolver, which cannot be disabled remotely, became associated with the position that a weapon subject to external control is not fully owned. The distinction between the revolver as inherited custom and the revolver as deliberate statement is read by Susians from how it is worn and what it is paired with.
+After the [[The Great Transition|Great Transition]], networked and biometrically locked firearms entered the Susian market. The mechanically simple revolver, which cannot be disabled remotely, became associated with the position that a weapon under external control is not fully owned. Susians tell a revolver carried as inherited custom from one carried as a statement by how it is worn and what it is worn with.
 
-## Dueling and status
+## Dueling
 
 > _Main article: [[Dueling in Susia]]_
 
-Formal dueling in Susia was primarily a western institution of the settled gentry and officer class during the [[high-imperial|high-imperial period]], conducted through fixed procedure between social equals. It was distinct from the Cericeiro code, which favored direct and proportionate resolution over ritual and regarded the formal duel as an affectation. The professionalized imperial officer corps, drawing recruits from across the regions, was the principal setting in which the two traditions met.
+Formal dueling was a western institution of the settled gentry and officer class in the [[high-imperial|high-imperial period]], fought by fixed procedure between social equals. The Cericeiro code favored direct, proportionate settlement of disputes and regarded the formal duel as an affectation. The two traditions met in the professional imperial officer corps, which recruited from every region.
 
-The distinction appears in the career of [[Kaichet Satratonie]]. Born in [[Lore-Kurji]] in [[Misocévia]], Satratonie rose through the ranks by merit rather than birth and sought standing within a western aristocratic order that did not regard him as an equal. During the [[Liberal Revolts]] he repeatedly sought to duel the admiral [[Zagoste Paroska]], who came from a prestigious family and who had conducted an affair with the [[Countess of Jafnidia]], a woman Satratonie wished to marry. Satratonie believed that wealth, status, and the death of his rival would secure the marriage, and on that expectation he accepted [[Jartes II]]'s offer of land, money, and a pardon in exchange for changing sides.
+[[Kaichet Satratonie]], a Misocévian officer who rose by merit, repeatedly sought to duel the admiral [[Zagoste Paroska]] during the [[Liberal Revolts]] and was never answered, not being held his equal; the sequence, and Satratonie's defection, are covered in [[Liberal Revolts]]. By the standards of the code, the defection was its central breach: capacity used for personal gain, and the abandonment of those he was bound to stand with. By the western standard he lacked the birth the duel presupposed. He is remembered as having met neither.
 
-The western refusal to accept Satratonie as an equal rested on his perceived absence of honor rather than on his origin. By the standards of the Cericeiro code he had committed its central breach, using capacity for personal gain and abandoning those alongside whom he was obligated to stand. By the standards of the western tradition he lacked the breeding the duel presupposed. Having left one code and failed to enter the other, he is recalled as a figure who satisfied neither.
+## Costs
 
-## Criticism
-
-Like other honor cultures, the code generates costs alongside its stabilizing effects. A system in which standing depends on public respect produces feuds and situations in which yielding becomes impossible without loss of face, so that disputes that the code's preference for restraint might otherwise contain can instead escalate. The same social pressure that produces courtesy also makes a reputation for coldness or evasiveness costly, with the result that the warmth characteristic of the eastern states carries an element of obligation.
+As in other honor cultures, standing depends on public respect, which produces feuds and situations in which a person cannot yield without losing face. Disputes that the preference for restraint would otherwise contain can escalate. The same pressure that produces courtesy makes a reputation for coldness or evasiveness costly, so the warmth of the eastern states carries an element of obligation.
 
 ## Contemporary relevance
 
-The code persists most visibly in the [[Gun Culture in Susia|gun culture]] of the eastern states, where open carry, [[Sorzenko]] membership, and military enlistment exceed the national average. Regional differences in social manner are also attributed to it. In the east, where capacity is displayed openly, public conduct tends toward an open and secure friendliness. In the western states, where firearms are typically carried concealed and a given individual's capacity is unknown, public conduct tends toward greater reserve and caution. Both patterns coexist with comparably low levels of actual violence.
-
-The figure of Satratonie survives in the idiom "pulling a Satratonie," used to describe the betrayal of one's principles for money or status. The idiom captures the public account of his defection while omitting the personal motive recorded in the historical material.
+The code persists in the [[Gun Culture in Susia|gun culture]] of the eastern states, where open carry, [[Sorzenko]] membership and military enlistment are above the national average. Regional differences in manner are attributed to it. In the east, where capacity is displayed, public conduct tends to be open and friendly. In the west, where firearms are usually carried concealed and a stranger's capacity is unknown, public conduct tends to be more reserved. Both regions have comparably low levels of violence.
 
 ## See Also
 
@@ -67,16 +71,17 @@ The figure of Satratonie survives in the idiom "pulling a Satratonie," used to d
 - [[Armadesh Versij]]
 - [[Liberal Revolts]]
 - [[Kaichet Satratonie]]
-- [[Zagoste Paroska]]
-- [[Countess of Jafnidia]]
+- [[Dueling in Susia]]
 - [[Fortress complex]]
-- [[Misocévia]]
-- [[Sužielaj]]
-- [[Troli]]
+- [[Lore-Kurji]]
 
 ---
 
 %% FLAGS:
+
+- REWRITE 07/12/2026: neutral register; tenets set as a list. The Satratonie sequence (the countess, the affair, the duel challenges, Jartes II's offer, the motive) was reduced to one sentence and a link, following the one-fact-one-place note in [[Liberal Revolts]], which owns the sequence. The idiom "pulling a Satratonie" lives in Liberal Revolts and was removed here, with the sentence on what it omits.
+- Satratonie's birthplace is given as Misocévia only. His birth city is an open conflict recorded in [[Kaichet Satratonie]].
+- Removed from See Also: [[Zagoste Paroska]], [[Countess of Jafnidia]], [[Misocévia]], [[Sužielaj]], [[Troli]] (linked in the body or no longer discussed). Added [[Lore-Kurji]], whose Kurji square holds a Cericeiro monument.
 
 - The Cericeiro honor code as a codified ethos (restraint-over-force principle, the duty to intervene, the bearing convention, the two-pressure enforcement model, the feud shadow, the enforced-sociability cost) is session-established canon. The vault previously held Cericeiros as frontier settlers associated with gun culture but did not establish a named honor code with these tenets.
 - The saying "Carry a revolver, be polite, and you will go far" is session-established canon coined this session.
