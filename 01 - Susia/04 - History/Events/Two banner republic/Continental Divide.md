@@ -68,11 +68,11 @@ tags:
   - politics/law
   - belief/ideology
 ---
-The **Continental Divide** (1956–1977) was a cold war between [[Susia]]'s liberal-capitalist bloc and [[Confia]]'s authoritarian syndicalist bloc, constituting the defining geopolitical conflict of Susia's early republican period. The divide shaped two decades of Susian domestic policy, foreign alliances, and institutional development before culminating in the [[Continental War]] (1975–1977) and the defeat of the syndicalist bloc. Its institutional legacy persisted well beyond the conflict itself, embedding the [[Fortress complex]] orientation in Susian political culture and producing the foreign policy architecture that governed the post-war era.
+The **Continental Divide** (1956–1977) was a cold war between [[Susia]]'s liberal-capitalist bloc and [[Confia]]'s authoritarian syndicalist bloc. The divide shaped two decades of Susian domestic policy, foreign alliances, and institutional development before culminating in the [[Continental War]] (1975–1977) and the defeat of the syndicalist bloc.
 
 ## Background
 
-The [[Tahuni Accords]] of 1954 dissolved the [[Dripstanian Empire]] and granted independence to Susia and [[Confia]] as successor states. The two states inherited a shared continent, a shared imperial history, and an immediate ideological divergence. In 1956 [[Lorelaj Paulowić]] founded the United Syndicates of Confia under an authoritarian syndicalist government, marking the start of the Continental Divide. Susia, founded under [[Suizo Soites]] on the natural rights philosophy of [[Armadesh Versij]], organized as a liberal-capitalist republic and regarded the Confian model as an existential challenge to its own foundations. The competition between the two successor states had intensified into a structured continental rivalry, dividing the continent into two opposing blocs.
+The [[Tahuni Accords]] of 1954 dissolved the [[Dripstanian Empire]] and granted independence to Susia and [[Confia]] as successor states. The two states inherited a shared continent, a shared imperial history, and an immediate ideological divergence. In 1956 [[Lorelaj Paulowić]] founded the United Syndicates of Confia under an authoritarian syndicalist government, marking the start of the Continental Divide. Susia, founded under [[Suizo Soites]] on the natural rights philosophy of [[Armadesh Versij]], organized as a liberal-capitalist republic and treated the Confian model as a threat to its own system. The competition between the two successor states had intensified into a structured continental rivalry, dividing the continent into two opposing blocs.
 
 ## The two blocs
 
@@ -98,13 +98,13 @@ The **[[MAGEN act]]**, passed in 1975, granted emergency executive powers to the
 
 > _Main article: [[List of conflicts related to the Continental Divide]]_
 
-The Continental Divide produced a sustained pattern of proxy competition across the Dripstan continent. Neither Susia nor Confia committed their own forces directly during this phase; instead, both blocs intervened through client states, armed factions, covert operations, and economic leverage to determine the political orientation of smaller continental nations. The result was a sequence of civil wars, coups, and political crises across the continent throughout the 1956–1977 period, each of which the two blocs treated as a theater in the broader ideological contest.
+The Continental Divide produced a sustained pattern of proxy competition across the Dripstan continent. Neither Susia nor Confia committed their own forces directly during this phase; instead, both blocs intervened through client states, armed factions, covert operations, and economic leverage to determine the political orientation of smaller continental nations. The result was a sequence of civil wars, coups, and political crises across the continent throughout the 1956–1977 period, in each of which the two blocs backed opposing sides.
 
 ### The Second War of the Forest (1958–1960)
 
 > _Main article: [[Second War of the Forest]]_
 
-In 1958 [[Drippalia]] invaded [[Kapiogg]] to reclaim the disputed provinces of [[Oesburg]] and [[Jaeregg]], initially advancing successfully. Drippalia, trying to exploit Confia's unstable government invaded the [[Legrinpija]] region. Confian forces pushed back Drippalje's advance and effectively split Drippalje in two between Confia and Kapiogg. The war resulted in the annexation of Drippalje and demonstrated Confia's willingness to use conventional military. Kapiogg subsequently joined the [[ODDN]] as a founding member in 1961, and Susia conditioned its entry on Kapiogg's gradual transition from absolute monarchy to parliamentary government.
+In 1958 [[Drippalia]] invaded [[Kapiogg]] to reclaim the disputed provinces of [[Oesburg]] and [[Jaeregg]], initially advancing successfully. Drippalia, trying to exploit Confia's unstable government invaded the [[Legrinpija]] region. Confian forces pushed back Drippalje's advance and effectively split Drippalje in two between Confia and Kapiogg. The war resulted in the annexation of Drippalje. Kapiogg subsequently joined the [[ODDN]] as a founding member in 1961, and Susia conditioned its entry on Kapiogg's gradual transition from absolute monarchy to parliamentary government.
 
 ### The Zaphonian Oil Workers' Petition (1960)
 
@@ -134,7 +134,7 @@ Nationalist elements within the [[Sindicates of the Oil Workers (Zaphonia)|SKT]]
 
 > _Main article: [[Sutsa-Fuhu Civil War]]_
 
-Syndicalist militias attempted to overthrow Sutsa-Fuhu's despotic government in 1972. The Sienes administration, then pursuing its [[Sienes Doctrine|détente policy]] with Confia, chose not to support the anti-syndicalist government despite internal pressure to intervene. Confia backed the syndicalist brigades. The civil war ended with the installation of [[Ronaldo Romen]] as Sutsa-Fuhu's leader and the country's formal entry into the Pact of Imgospalje in 1973. The outcome was the most consequential single defeat of the Sienes détente: Sutsa-Fuhu's fall completed a ring of syndicalist-aligned states around Susia's southern and eastern flanks and ended any remaining credibility for the détente within the [[Susian Democratic Union]] and significant parts of the [[Susian Liberal Party]].
+Syndicalist militias attempted to overthrow Sutsa-Fuhu's despotic government in 1972. The Sienes administration, then pursuing its [[Sienes Doctrine|détente policy]] with Confia, chose not to support the anti-syndicalist government despite internal pressure to intervene. Confia backed the syndicalist brigades. The civil war ended with the installation of [[Ronaldo Romen]] as Sutsa-Fuhu's leader and the country's formal entry into the Pact of Imgospalje in 1973. Sutsa-Fuhu's fall completed a ring of syndicalist-aligned states around Susia's southern and eastern flanks and ended any remaining credibility for the détente within the [[Susian Democratic Union]] and significant parts of the [[Susian Liberal Party]].
 
 ## 100 Days Crisis
 
@@ -160,7 +160,7 @@ In the morning Bonár went to national television and broadcasted his demands to
 
 > *Main article: [[Continental War]]*
 
-The immediate trigger for open war was Susia's direct kidnapping [[Pjetrik Purpić]] of  intervention in the [[Zaphonian Civil War]], committing forces rather than proxies to support the syndicalist faction. It was Confia, not Susia, that formally declared war, with [[Lorelaj Paulowić]] delivering the declaration in a public address. Paulowić had by this period exhibited signs of significant mental deterioration over the preceding years; those present at the declaration described the address itself as unusually lucid and deliberate, a quality that observers found more unsettling than a deteriorated performance would have been.
+The immediate trigger for open war was Susia's direct kidnapping [[Pjetrik Purpić]] of  intervention in the [[Zaphonian Civil War]], committing forces rather than proxies to support the syndicalist faction. It was Confia, not Susia, that formally declared war, with [[Lorelaj Paulowić]] delivering the declaration in a public address. Paulowić had by this period exhibited signs of significant mental deterioration over the preceding years; those present at the declaration described the address itself as unusually lucid and deliberate.
 
 Bonár's go [[Lorelaj Paulowić]] ilitarily. The Susian strategic approach centered on economic strangulation rather than direct territorial assault on Confia. By seizing [[Sutsa-Fuhu]] and [[Zaphonia]], Susia aimed to sever Confia's primary economic corridors and isolate the syndicalist government from its regional supply chains. While this southern and eastern pressure tightened Confia's position, [[Kapiogg]] and [[Pierej]] pinned Confian forces in extended trench warfare along the northern front, preventing redeployment.
 
@@ -170,9 +170,9 @@ The combination of economic isolation, northern attrition, and the collapse of t
 
 The post-war [[Flower Revolutions]] brought democratic governments to Confia and several formerly syndicalist-aligned states across the continent. [[Drippalia]], annexed by Confia and Kapiogg in 1960, was restored after the war and joined the ODDN in 1981. Confia's transition from adversary to partner proceeded through the following decades: Confia joined the ODDN in 1993, and the [[Lasman Economic Initiative]] of 2000 established a customs union between the two states.
 
-The ODDN itself evolved from an anti-syndicalist alliance into a broader democratic security structure, reorienting toward the containment of [[Ashgerad]] as the primary threat of the following century.
+The ODDN itself evolved from an anti-syndicalist alliance into a broader democratic security structure, reorienting toward the containment of [[Ashgerad]].
 
-The domestic legislation of the divide had an uneven legacy. The MAGEN Act was phased out in stages, its party bans and strike restrictions unwound as the post-war political situation stabilized. The Federal Loyalty Act's apparatus was dismantled more slowly and less completely. The Frumentarze retained much of the institutional expansion it had undergone during the conflict, and its enlarged mandate outlasted the formal emergency powers that had initially authorized it.
+The domestic legislation of the divide was unwound unevenly. The MAGEN Act was phased out in stages, its party bans and strike restrictions unwound as the post-war political situation stabilized. The Federal Loyalty Act's apparatus was dismantled more slowly and less completely. The Frumentarze retained much of the institutional expansion it had undergone during the conflict, and its enlarged mandate outlasted the formal emergency powers that had initially authorized it.
 
 ## See Also
 

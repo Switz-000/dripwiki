@@ -40,7 +40,7 @@ The **Postian National Guard** is the [[National Guard]] of the state of [[Posti
 
 ## History
 
-The Postian National Guard exists within the framework of the Susian [[National Guard]] system, which ties state militia capacity to the republic's founding institutions and the constitutional [[Right to rebel|right to rebel]]. Its most significant early deployment came during the [[Ant wars]] of 1954 to 1959, the period of eossaj violence centered on [[Postia|Postia's]] industrial cities.
+The Postian National Guard exists within the framework of the Susian [[National Guard]] system. It was deployed during the [[Ant wars]] of 1954 to 1959, the period of eossaj violence centered on [[Postia|Postia's]] industrial cities.
 
 During the [[New Duloc riot (1958)]], [[Filevir Matri]] activated the Guard after police containment of the riot collapsed. The Guard deployed across [[New Duloc]] and parts of [[Duolij]], enforcing the curfews and state of emergency Matri declared. Following the [[Supreme Court of Susia|Supreme Court]] ruling that dissolved the eossajs, the Guard was central to the crackdown that ended the eossaj period.
 

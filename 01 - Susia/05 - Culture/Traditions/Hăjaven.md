@@ -12,13 +12,13 @@ tags:
 ---
 %% TODO: specific date for Hăjaven %%
 
-**Hăjaven** is a Susian federal public holiday celebrated at the start of winter. In its traditional form it involves a communal hunt organized through the local [[Sorzenko]], followed by a shared meal at which the game is distributed to the wider community. In urban areas and households without Sorzenko affiliation, the observance takes the form of a special dinner shared with neighbors or family. It is among the oldest civic traditions in Susia, predating the [[Dripstanian Empire]], and remains one of the few federal holidays with unbroken roots in the settlement era.
+**Hăjaven** is a Susian federal public holiday celebrated at the start of winter. In its traditional form it involves a communal hunt organized through the local [[Sorzenko]], followed by a shared meal at which the game is distributed to the wider community. In urban areas and households without Sorzenko affiliation, the observance takes the form of a special dinner shared with neighbors or family. It predates the [[Dripstanian Empire]].
 
 ## Origins
 
 %% TODO: expand on the religious significance of Hăjaven within Armotism %%
 
-Hăjaven originated among the earliest [[Armotism|Armotist]] settlers on the Dripstan continent. Sorzenko militias, formed to provide communal defense against conflict with indigenous peoples, organized seasonal hunts as a practical measure for supplementing food supplies before winter. The game taken during these hunts was shared communally with the broader town rather than kept by the hunters, establishing the redistributive character that defines the holiday. The shared meal at the end of the hunt was both a practical provision and a public expression of mutual obligation between the militia and the civilians it defended.
+Hăjaven originated among the earliest [[Armotism|Armotist]] settlers on the Dripstan continent. Sorzenko militias, formed to provide communal defense against conflict with indigenous peoples, organized seasonal hunts as a practical measure for supplementing food supplies before winter. The game taken during these hunts was shared communally with the broader town rather than kept by the hunters.
 
 The festival spread eastward alongside the [[Cericeiro]] frontier settlers who pushed into the territories now comprising [[Misocévia]], [[Sužielaj]], and [[Troli]], becoming embedded in the frontier culture of those regions. In the eastern states, where Sorzenko culture has always been strongest, Hăjaven retained its traditional form more completely than in the urbanizing west.
 
@@ -26,7 +26,7 @@ The festival spread eastward alongside the [[Cericeiro]] frontier settlers who p
 
 ### Rural and traditional
 
-In rural communities and smaller towns, particularly in the eastern states, Hăjaven is organized through the local Sorzenko. Members conduct a communal hunt, and the game is prepared and served at a town-wide shared meal. The event functions as both a practical celebration and a renewal of the mutual obligations that Sorzenko membership entails. It remains the defining annual event of Sorzenko life in these communities.
+In rural communities and smaller towns, particularly in the eastern states, Hăjaven is organized through the local Sorzenko. Members conduct a communal hunt, and the game is prepared and served at a town-wide shared meal.
 
 ### Urban and contemporary
 

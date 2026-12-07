@@ -50,7 +50,7 @@ Marshal [[Perrilon Algyn]] declared independence in 1953. Kamino was overwhelmin
 
 > _Main article: [[March to Cadack]]_
 
-Days after independence, Algyn launched the March to Cadack, a political and military campaign to centralize administrative power in his government. It marked the start of his government's dictatorial phase. The Kaminoan army, accompanied by the newly created [[Civil Police (Kamino)|Civil Police]], swept the countryside, took control of villages from clan leaders and issued land titles to family patriarchs within the glysans, establishing private property for the first time. The March effectively abolished the glysans.
+Days after independence, Algyn launched the March to Cadack, a political and military campaign to centralize administrative power in his government. His government's dictatorial phase began with it. The Kaminoan army, accompanied by the newly created [[Civil Police (Kamino)|Civil Police]], swept the countryside, took control of villages from clan leaders and issued land titles to family patriarchs within the glysans, establishing private property for the first time. The March effectively abolished the glysans.
 
 The campaign became notorious for its violence. Soldiers were accused of looting, assault and rape. When elderly patriarchs refused to surrender their land, soldiers frequently killed them, claimed the land titles, and expelled or hired the resident families. The press demanded an audit of the "de-glysanization", but the government censored all coverage.
 

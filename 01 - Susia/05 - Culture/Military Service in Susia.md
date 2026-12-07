@@ -11,24 +11,24 @@ era:
   - republican-era
   - techno-federative-era
 ---
-Military service in [[Susia]] takes two forms: mandatory national service, which applies to all citizens, and voluntary career service within the professional armed forces and the corporate defense sector. The mandatory service requirement has roots in the early [[Dripstanian Empire|imperial]] era and was formally reinstated in 1964, a decade after the founding of the republic. It is understood in Susian civic culture as both a practical security measure and an expression of the Versijian principle that rights must be backed by the capacity to defend them.
+Military service in [[Susia]] takes two forms: mandatory national service, which applies to all citizens, and voluntary career service within the professional armed forces and the corporate defense sector. The mandatory service requirement has roots in the early [[Dripstanian Empire|imperial]] era and was formally reinstated in 1964, a decade after the founding of the republic.
 
 ## History
 ### Imperial Origins
 
 The institutionalization of military service in Susia traces to [[Empress Veronique]]'s [[Army Structuring Act]], enacted in the eighteenth century following the [[Babalist Revolt]]. Prior to the act, the empire raised troops through the captaincy system, mobilizing forces through feudal obligation to local lords. The eight months required to assemble an army of 50,000 men against the Babalists exposed the inadequacy of this arrangement. Veronique abolished it, centralizing the [[Sorzenko|Sorzenkos]] under imperial authority and creating a permanent professional army. The act also introduced civil examinations for officer promotion, establishing a meritocratic element within the military for the first time.
 
-Throughout the imperial era, military service remained a feature of Susian life, particularly in the eastern frontier states where the [[Cericeiro]] culture treated martial competence as a basic expectation of adulthood. The Sorzenko system and associated local militias provided a civilian parallel to the professional army, ensuring that armed capacity was distributed across the population rather than concentrated solely in imperial institutions.
+Throughout the imperial era, military service remained a feature of Susian life, particularly in the eastern frontier states where the [[Cericeiro]] culture treated martial competence as a basic expectation of adulthood. The Sorzenko system and associated local militias provided a civilian parallel to the professional army, so that armed capacity was spread across the population rather than held only by imperial institutions.
 
 ### The Liberal Revolts and Republican Memory
 
 > _Main article: [[Liberal Revolts]]_
 
-The political meaning of civilian military capacity became explicit during [[Jartes II]]'s reign. His suppression of Sorzenkos and restriction of civilian firearms ownership preceded his broader crackdown on liberal movements, and the failure of the [[Federated Provinces of Galil]] in 1844 was widely attributed in subsequent Susian memory to the effectiveness of that disarmament. The [[Susian Constitution]] enshrined the [[Right to rebel|right to rebel]] in direct response, treating organized civilian military capacity as a structural safeguard against future tyranny. [[Armadesh Versij|Versij's]] argument that rights which cannot be defended are privileges waiting to be revoked became the philosophical foundation for this position.
+The political meaning of civilian military capacity became explicit during [[Jartes II]]'s reign. His suppression of Sorzenkos and restriction of civilian firearms ownership preceded his broader crackdown on liberal movements, and the failure of the [[Federated Provinces of Galil]] in 1844 was widely attributed in subsequent Susian memory to the effectiveness of that disarmament. The [[Susian Constitution]] enshrined the [[Right to rebel|right to rebel]] in direct response. The provision follows [[Armadesh Versij|Versij's]] argument that rights which cannot be defended are privileges waiting to be revoked.
 
 ### Reinstatement Under the Republic
 
-[[Serčev Fimžer]] reinstated mandatory military service in 1964, during his first term as president. The requirement was understood as both a practical response to the [[Continental Divide]] and a civic statement: service was a duty owed to the republic, not merely a contribution extracted from its citizens.
+[[Serčev Fimžer]] reinstated mandatory military service in 1964, during his first term as president.
 
 ## Mandatory National Service
 
@@ -36,7 +36,7 @@ All Susian citizens are required to complete mandatory national service upon rea
 
 ### Combat Track
 
-The combat track requires one year of service in a military role. Service members receive training in firearms competence, physical fitness, tactics, discipline, and disaster response. Conscripts are assigned to units drawn from across Susia, placing people of different regional backgrounds, economic classes, and [[Free Economic Zone|FEZ]] or non-FEZ origins in shared conditions. This deliberate mixing is considered one of the service requirement's more significant civic functions: it produces bonds and mutual obligations across social divisions that few other institutions create.
+The combat track requires one year of service in a military role. Service members receive training in firearms competence, physical fitness, tactics, discipline, and disaster response. Conscripts are assigned to units drawn from across Susia, placing people of different regional backgrounds, economic classes, and [[Free Economic Zone|FEZ]] or non-FEZ origins in shared conditions.
 
 ### Non-Combat Track
 

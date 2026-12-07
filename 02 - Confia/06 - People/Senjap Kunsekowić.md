@@ -110,7 +110,7 @@ Kunsekowić was born to an upper-middle class family in [[Carlotopolis]] on 27/1
 ## Political career
 ### Prime Minister of Confia (1980–1982)
 
-Following the snap general election of 1980, the KNP obtained majority of seats, thus electing [[Senjap Kunsekowić]] as Prime Minister of Confia. The Kunsekowić government was marked by a series of reforms and vital changes in the way Confia's government functioned, reorienting it from syndicalism in a number of aspects.
+Following the snap general election of 1980, the KNP obtained majority of seats, thus electing [[Senjap Kunsekowić]] as Prime Minister of Confia. The Kunsekowić government carried out a series of reforms that moved Confia's government away from syndicalism in several areas.
 #### The New Torch Plan
 
 The New Torch Plan was the main stabilization measure taken by the Kunsekowić government. The plan broke the backbone of hyperinflation by creating a new currency - the new swobo (H¢) - and pegging it to the Susian drip at a rate of 2:1. In addition, the government reduced H¢500 billion in spending by canceling the subsidies implemented by the Roškoša II Plan, achieving a fiscal surplus.
@@ -129,7 +129,7 @@ The Kunsekowić government was behind Labour and Capital Reforms, a package of l
 
 The Flexibilization Act altered the Rabošna Karta (Charter of Labour) to establish hiring by private businesses as the "the main concern of this act" instead of self-managed or collectively managed workplaces. The act also ended mandatory syndicate membership, though the KNP wished to end mandatory dues and allow non-syndicate members to benefit from syndicate benefits (e.g. pension funds, unemployment benefits, CBAs).
 
-The Labour and Capital Reform ACCN (Amendment to the Constitution of the Confian Nation) was a landmark amendment to the 1956 constitution. It altered the functioning of how local municipalities were elected from indirect syndicate elections to direct voting.
+The Labour and Capital Reform ACCN (Amendment to the Constitution of the Confian Nation) was an amendment to the 1956 constitution. It altered the functioning of how local municipalities were elected from indirect syndicate elections to direct voting.
 
 #### Čirwašata and the fall of Kunsekowić
 

@@ -32,7 +32,7 @@ The activities associated with the term are gaming, social media, neuroexperienc
 
 ## Social media
 
-Susian social media has played a central role in shaping the identity of the Vuževas, turning it into a recognizable online subculture with its own vocabulary and self-description. [[Lizne]], the messaging and social platform owned by [[Soites Group]], is the principal platform associated with the group.
+On Susian social media the Vuževas form a recognizable online subculture with its own vocabulary and self-description. [[Lizne]], the messaging and social platform owned by [[Soites Group]], is the principal platform associated with the group.
 
 ## Treatment
 
@@ -42,7 +42,7 @@ Specialized clinics treating digital withdrawal issue patients a slab of obsidia
 
 ## Contemporary relevance
 
-The term is used in Susian public discussion as shorthand for anxieties about citizens who opt out of civic life. The proportion of the population it describes is larger than the proportion resident inside a [[Free Economic Zone]], which stood at approximately 0.25 percent in 2080.
+The term is used in Susian public discussion to refer to citizens who opt out of civic life. The proportion of the population it describes is larger than the proportion resident inside a [[Free Economic Zone]], which stood at approximately 0.25 percent in 2080.
 
 ## See also
 

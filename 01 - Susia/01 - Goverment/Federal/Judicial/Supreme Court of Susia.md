@@ -42,7 +42,7 @@ The Court descends from the body of eleven justices established under [[Emperor 
 
 The Supreme Court was established in 1954 as part of the constitutional settlement that founded the republic. The [[Susian Constitution]] took the place of the Ladan as the text the body interprets, and the body kept its form: eleven justices serving for life, all sitting on every case, a single unsigned opinion in the name of the whole, and sealed deliberations. The justification for keeping a court above ordinary majorities came from the constitutional theory of [[Armadesh Versij]], whose work held that a body of enumerated rights placed beyond the reach of ordinary majorities required an independent judiciary empowered to strike down laws that violated them. The Court was authorized directly by the constitution rather than by statute, placing its existence and core powers beyond the amendment of any single government.
 
-The Court's foundational role was established early through its ruling on the constitutionality of party paramilitary organizations during the [[Postia Crisis]], which applied the constitution's protections to the question of armed political association and set the terms for federal enforcement that followed.
+An early ruling of the Court, during the [[Postia Crisis]], addressed the constitutionality of party paramilitary organizations, applying the constitution's protections to armed political association.
 
 > _Main article: [[Eossaj ruling]]_
 

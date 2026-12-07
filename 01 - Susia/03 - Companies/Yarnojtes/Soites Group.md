@@ -80,7 +80,7 @@ Soites operates one FEZ, the Soites Federal Free Trade Zone in Postia, which ser
 
 ## Corporate Culture
 
-Soites positions itself against the paternalism of other Yarnojtes under the motto "Your life, Your way," presenting its services as expansions of consumer choice rather than guidance. Company marketing states: "In a world where everyone tells you how to be, think, and do, we at Soites believe that you're foremost, an adult. We give you the options, you decide." In contrast to the exclusivity cultivated by [[Troli Ustaras]] and [[Van Ritter]], Soites emphasizes mass accessibility, a positioning reflected in the open class mixing of the FFTZ's central cafeteria.
+Soites positions itself against the paternalism of other Yarnojtes under the motto "Your life, Your way," presenting its services as expansions of consumer choice rather than guidance. Company marketing states: "In a world where everyone tells you how to be, think, and do, we at Soites believe that you're foremost, an adult. We give you the options, you decide." In contrast to the exclusivity cultivated by [[Troli Ustaras]] and [[Van Ritter]], Soites emphasizes mass accessibility.
 
 All Soites retail locations are scented with the company's signature tangerine fragrance.
 

@@ -54,13 +54,13 @@ The **White Stork Party** is a centre-right political party in [[Postia]], affil
 
 ## Origins
 
-The White Stork Party began as a gentleman's club for the propertied and commercial class of [[Postia]] during the late imperial period. Its transition into a formal political organization in 1942 reflected the broader movement toward electoral politics that preceded the [[dissolution]] of the [[Dripstanian Empire]] and the founding of the republic in 1954.
+The White Stork Party began as a gentleman's club for the propertied and commercial class of [[Postia]] during the late imperial period. It became a formal political organization in 1942, before the [[dissolution]] of the [[Dripstanian Empire]] and the founding of the republic in 1954.
 
-The party maintained close ties with the [[Ženeže family]], whose financial sponsorship supported its political operations. The Ženeže connection was significant to the career of [[Filevir Matri]], whom the family backed.
+The party maintained close ties with the [[Ženeže family]], whose financial sponsorship supported its political operations. The family backed the career of [[Filevir Matri]].
 
 ## Politics and conduct
 
-The White Stork Party held a centre-right, anti-syndicalist position rooted in the interests of Postian business and the commercial elite of [[Duolij]]. Unlike most parties active in Postia during the early republic, it maintained no eossaj. During [[Filevir Matri|Matri's]] governorship, the [[Postian National Guard]] served as the party's instrument of order, a position that proved decisive during the [[Ant wars]] when Matri used state force against the eossajs while the party itself remained formally outside the street violence.
+The White Stork Party held a centre-right, anti-syndicalist position rooted in the interests of Postian business and the commercial elite of [[Duolij]]. Unlike most parties active in Postia during the early republic, it maintained no eossaj. During [[Filevir Matri|Matri's]] governorship, the [[Postian National Guard]] served as the party's instrument of order. During the [[Ant wars]] Matri used state force against the eossajs while the party itself remained formally outside the street violence.
 
 ## Senate
 

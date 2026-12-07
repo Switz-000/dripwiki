@@ -13,7 +13,7 @@ tags:
   - land/geography
   - land/colonial
 ---
-**Cericeiros** were the frontier horsemen who led and populated the eastward expansion of the [[Dripstanian Empire]] from the established western coastal settlements into the interior territories that now comprise the states of [[Misocévia]], [[Sužielaj]], and [[Troli]]. Operating beyond the boundaries of settled imperial administration, Cericeiros explored, mapped, and established the first permanent communities across the eastern plains during the imperial era. The figure of the Cericeiro, skilled, independent, and operating at the edge of civilization, became one of the most persistent archetypes in Susian popular culture and remains a significant marker of regional identity in the eastern states.
+**Cericeiros** were the frontier horsemen who led and populated the eastward expansion of the [[Dripstanian Empire]] from the established western coastal settlements into the interior territories that now comprise the states of [[Misocévia]], [[Sužielaj]], and [[Troli]]. Operating beyond the boundaries of settled imperial administration, Cericeiros explored, mapped, and established the first permanent communities across the eastern plains during the imperial era.
 
 ## Historical role
 
@@ -33,19 +33,19 @@ Cericeiros carried [[Sorzenko]] culture with them as they expanded eastward. The
 
 The Cericeiro figure in Susian cultural memory is defined by a specific cluster of traits: physical skill on horseback, willingness to operate in isolation and danger, practical self-sufficiency, and a degree of independence from institutional authority that was frequently described in contemporary sources as unruliness. Cericeiros were regarded by settled imperial society with a mixture of respect and wariness. Their role was indispensable; their disregard for formal structures was a recurring source of administrative friction.
 
-This ambivalence persists in how the figure is understood today. In the eastern states, Cericeiro identity is a point of pride associated with toughness, self-reliance, and a certain suspicion of centralized authority, values that map onto those states' tendency toward the [[Coalition of State's Rights]] in contemporary politics. Outside those states, the Cericeiro archetype is recognized but carries less personal weight, appreciated as history rather than lived identity.
+This ambivalence persists in how the figure is understood today. In the eastern states, Cericeiro identity is a point of pride associated with toughness, self-reliance, and a certain suspicion of centralized authority. Those states tend toward the [[Coalition of State's Rights]] in contemporary politics. Outside those states, the Cericeiro archetype is recognized but carries less personal weight, appreciated as history rather than lived identity.
 
 ## Legacy and contemporary presence
 
 ### Eastern state identity
 
-The states of [[Misocévia]], [[Sužielaj]], and [[Troli]] all identify Cericeiro heritage as a defining element of their regional character. Cericeiro monuments are prominent in [[Yatovarlaj]], the city named after the nickname of a famous Cericeiro known as "[[Yatovar (Cericeiro)|Yatovar]]" meaning "Wanderer of the Plains." The city's patriotic character is closely tied to this heritage.
+Cericeiro monuments are prominent in [[Yatovarlaj]], the city named after the nickname of a famous Cericeiro known as "[[Yatovar (Cericeiro)|Yatovar]]" meaning "Wanderer of the Plains."
 
 [[Cericeiro Heritage Week]] is a state holiday observed in [[Troli]], [[Misocévia]], and [[Sužielaj]], honoring the frontier settlers who explored and established eastern Susia.
 
 ### In literature and popular culture
 
-Cericeiros are constantly referenced in Susian literature. They appear across popular culture as figures of adventure, independence, and a specifically eastern Susian masculine identity.
+Cericeiros appear in Susian literature and across popular culture as figures of adventure, independence, and a specifically eastern Susian masculine identity.
 
 The [[Donetruže Bisons]] crolball team in [[Troli]] are explicitly associated with Cericeiro heritage in the naming and identity of the club.
 

@@ -53,7 +53,7 @@ Troli Ustaras was founded in 1959 in [[Donetruže]], in the eastern state of [[T
 
 %% TODO: Founding figures and early leadership %%
 
-Through the Continental Divide period, TU received federal research contracts oriented toward computing infrastructure and automation systems, positioning it as a strategic supplier to the Susian state. The company grew through the 1960s and early 1970s in parallel with the broader Susian technology sector.
+Through the Continental Divide period, TU received federal research contracts oriented toward computing infrastructure and automation systems, positioning it as a strategic supplier to the Susian state. The company grew through the 1960s and early 1970s.
 
 ### Post-war expansion (1977–2006)
 
@@ -115,7 +115,7 @@ Cognitive enhancement hardware is manufactured exclusively by TU under a mandate
 
 ### Outside the FEZ
 
-TU maintains a substantial presence in independent Susia through offices, research campuses, and manufacturing facilities concentrated in [[Dripia]] and [[Postia]]. Employment outside the FEZ carries high salaries and benefits relative to the broader Susian market, though not at FEZ levels. The company's selectivity is notable: TU hires from the top tier of Susian graduates, and placement within the [[Susian Innovation Center]] is considered the most competitive employment outcome in the Susian technology sector. The company also operates some of the most prestigious universities in Susia such as the [[Kolkov Institute for Innovation]] in [[Neoveli]], the [[Capital Institute of Technology and Policy]] in [[Soiteslaj]], the [[Southern Technical College]] in [[Donetruže]] and the [[Apaj Academy of Sciences and Engineering]] 
+TU maintains a substantial presence in independent Susia through offices, research campuses, and manufacturing facilities concentrated in [[Dripia]] and [[Postia]]. Employment outside the FEZ carries high salaries and benefits relative to the broader Susian market, though not at FEZ levels. The company's selectivity is notable: TU hires from the top tier of Susian graduates, and placement within the [[Susian Innovation Center]] is highly competitive. The company also operates several universities, including the [[Kolkov Institute for Innovation]] in [[Neoveli]], the [[Capital Institute of Technology and Policy]] in [[Soiteslaj]], the [[Southern Technical College]] in [[Donetruže]] and the [[Apaj Academy of Sciences and Engineering]] 
 
 ## Free Economic Zone
 
@@ -133,7 +133,7 @@ The company's stated long-term objective is the transfer of human consciousness 
 
 The official structure of work within TU includes a four-day, 32-hour work week. The cultural norm, documented by employees and outside observers, diverges from this: employees who work only their contractual hours are understood within TU culture to lack sufficient commitment to the mission, and many work substantially longer hours voluntarily. The company's own characterization of this dynamic is that genuine believers in the mission choose to give more. Critics describe the same dynamic as the structural exploitation of idealism.
 
-Social life within the [[Susian Innovation Center]] FEZ is substantially organized around TU. Because coworkers constitute the default social environment and because housing, schools, and recreational facilities are TU-provided, the boundary between professional and personal life is limited. Children of FEZ residents attend TU schools and are raised within TU's institutional environment; a significant proportion enter TU employment as adults. TU calls its employees pioneers, and the children of the zone little pioneers. Employees who leave TU forfeit housing, access to the zone's school system, and the social infrastructure of their daily lives. The practical costs of departure are high regardless of the formal freedom to leave.
+Social life within the [[Susian Innovation Center]] FEZ is substantially organized around TU. Because coworkers constitute the default social environment and because housing, schools, and recreational facilities are TU-provided, the boundary between professional and personal life is limited. Children of FEZ residents attend TU schools and are raised within TU's institutional environment; a significant proportion enter TU employment as adults. TU calls its employees pioneers, and the children of the zone little pioneers. Employees who leave TU forfeit housing, access to the zone's school system, and the social infrastructure of their daily lives.
 
 [[Yário Kolkov]], who worked at TU from 1987 to 1989, described the culture in "[[Letters to a Dead Republic]]" as one that transforms workers into believers, and characterized the result as more dangerous than straightforward labor exploitation because the believer mistakes the condition for self-actualization. 
 
@@ -143,13 +143,13 @@ Social life within the [[Susian Innovation Center]] FEZ is substantially organiz
 
 > *Main article: [[Federal Cognitive Enhancement Program]]*
 
-Between 2040 and 2046, TU's participation in the federal cognitive enhancement program resulted in nine participant deaths and substantial additional injuries. Families of those who died were pressured into signing non-disclosure agreements and received incomplete compensation. The program's existence and safety failures were not publicly disclosed until 2049, when three families simultaneously broke their NDAs and coordinated with journalists. The exposure triggered congressional hearings, an AFCC investigation, and a Secretariat review, and contributed directly to the conditions that produced the 2047 corruption scandal.
+Between 2040 and 2046, TU's participation in the federal cognitive enhancement program resulted in nine participant deaths and substantial additional injuries. Families of those who died were pressured into signing non-disclosure agreements and received incomplete compensation. The program's existence and safety failures were not publicly disclosed until 2049, when three families simultaneously broke their NDAs and coordinated with journalists. The exposure triggered congressional hearings, an AFCC investigation, and a Secretariat review.
 
 ### Corruption scandal (2047)
 
 > *Main article: [[Troli Ustaras Corruption Scandal (2047)]]*
 
-TU's attempted bribery of a Secretariat of Efficiency member in 2047 resulted in automatic Yarnojte status revocation, a TĐ500 million fine, FEZ suspension, and criminal prosecution of company leadership. The revocation is the most significant regulatory action taken against any Yarnojte in the system's history and remains the primary reference point in Susian public and legal discourse on corporate accountability within the FEZ framework.
+TU's attempted bribery of a Secretariat of Efficiency member in 2047 resulted in automatic Yarnojte status revocation, a TĐ500 million fine, FEZ suspension, and criminal prosecution of company leadership.
 
 ## In popular culture
 

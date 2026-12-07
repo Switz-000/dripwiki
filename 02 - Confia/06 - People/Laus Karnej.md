@@ -105,7 +105,7 @@ meta:
   verified: false
   image:
 ---
-**Laus Kunsekowić Karnej** was a [[Confia|Confian]] developmentalist economist, university professor and politician. Karnej, who served multiple ministerial posts from 1982 to 1988 under the [[Boris Serec]] and [[Japlen Razol]] governments, is considered one of the most important Confian intellectuals of the post-independence period.
+**Laus Kunsekowić Karnej** was a [[Confia|Confian]] developmentalist economist, university professor and politician. Karnej served multiple ministerial posts from 1982 to 1988 under the [[Boris Serec]] and [[Japlen Razol]] governments.
 Karnej focused his research on the search for a path for Confian development, emphasizing the strategic role of the state in infrastructure investments, exchange rate administration, and monetary-fiscal policy coordination. 
 Ideologically an [[Armotist democracy (disambiguation)|Armotist democrat]], Karnej developed a great liking for [[Alfrin Žobran]]'s government in [[Pierej]], to where he fled following the 1955 [[Resolution On Bourgeois Ideology]]. During his tenure as Commissar of Planning, he was one of the chief designers of the [[Sturdy Industry]] program. He broke with the [[Armotist Democratic Party|ALjP]] politically after the [[1988 Confian credit crunch]] and the accompanying political crisis
 Towards the end of his life, Karnej took interest in the early [[Modernism|Modernist]] movement and commended [[Yário Kolkov]]'s writing in [[Evolution of Governance]].

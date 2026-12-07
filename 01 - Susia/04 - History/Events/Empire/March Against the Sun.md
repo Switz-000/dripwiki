@@ -57,7 +57,7 @@ The Kingdom of Tekuria did not survive the reign of Jartes I. The Tekur Territor
 
 The imperial persecution of the Tekurs, the march included, is not prominently featured in the standard telling of the Susian founding myth. At the founding of the republic in 1954, Tekurs were excluded from Susian citizenship; they received it in 1997 under the [[Reconciliation Act]].
 
-The march is central to Tekur Susian political culture, which reads it as the demonstration of [[Armadesh Versij|Versij's]] argument that rights not backed by the capacity to defend them are privileges contingent on the goodwill of whoever holds power. Whether Versij had the deportation in mind when writing [[Architecture of Freedom]], published in 1838, is not established.
+Tekur Susian political culture reads the march as the demonstration of [[Armadesh Versij|Versij's]] argument that rights not backed by the capacity to defend them are privileges contingent on the goodwill of whoever holds power. Whether Versij had the deportation in mind when writing [[Architecture of Freedom]], published in 1838, is not established.
 
 ## See Also
 

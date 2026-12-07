@@ -15,7 +15,7 @@ meta:
   image: null
 ---
 
-The **Bershadi Conference** was an internationally observed peace conference on [[Bershad]], convened by [[Susia]] at a neutral venue between around 1995 and 1998. It produced a brokered constitution, a transitional administration and the first internationally administered Bershadi election. Its lasting product was a split in international recognition between two Bershadi governments.
+The **Bershadi Conference** was an internationally observed peace conference on [[Bershad]], convened by [[Susia]] at a neutral venue between around 1995 and 1998. It produced a brokered constitution, a transitional administration and the first internationally administered Bershadi election. It left international recognition split between two Bershadi governments.
 
 ## Background
 

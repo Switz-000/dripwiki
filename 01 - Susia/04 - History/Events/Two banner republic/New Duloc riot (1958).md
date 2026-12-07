@@ -31,7 +31,7 @@ The **New Duloc riot** was a period of sustained civil violence in [[New Duloc]]
 
 > *Main article: [[Ant wars]]*
 
-By early 1958, [[New Duloc]] had become the focal point of Postia's eossaj violence. The city's port and industrial economy supported a militant labor movement, and street confrontations between the [[Knights of the Republic]] and the syndicalist eossaj of the [[Democratic Laborist Party]], both affiliates of the [[Susian Liberal Party]], were routine. A large [[Confia|Confian]] refugee population, organized for self-defense through the [[Movement of New Susians]], occupied the city's lower-income districts alongside the native industrial workforce, with significant resentment between the two groups over labor competition and strikebreaking.
+By early 1958, [[New Duloc]] was the main site of Postia's eossaj violence. The city's port and industrial economy supported a militant labor movement, and street confrontations between the [[Knights of the Republic]] and the syndicalist eossaj of the [[Democratic Laborist Party]], both affiliates of the [[Susian Liberal Party]], were routine. A large [[Confia|Confian]] refugee population, organized for self-defense through the [[Movement of New Susians]], occupied the city's lower-income districts alongside the native industrial workforce, with significant resentment between the two groups over labor competition and strikebreaking.
 
 At the time of the riot, a labor standoff was already underway at the New Duloc docks, with police deployed to contain it.
 
@@ -39,7 +39,7 @@ At the time of the riot, a labor standoff was already underway at the New Duloc 
 
 The riot was triggered on 11/02/1958 by the assassination of Rǎžňel Tertev, a leader of the [[Knights of the Republic]], who was shot in his car by a Nevir. The Knights mobilized across the city in response. Police were redeployed from the dock standoff to address the Knight mobilization, and the reduction in police presence at the docks caused the standoff there to collapse into open violence. Within hours the two situations had merged into a general breakdown of order across New Duloc.
 
-The ensuing days saw widespread looting and arson. With police withdrawn from a perimeter around the immigrant districts, the [[Movement of New Susians]] engaged directly with rioting crowds, including union workers. The movement's membership, many of them veterans of the [[Confian secession war]], held their neighborhoods on a defensive basis while surrounding areas burned. Casualties in the defended districts were significantly lower than elsewhere in the city, a contrast that was visible once order was restored.
+The ensuing days saw widespread looting and arson. With police withdrawn from a perimeter around the immigrant districts, the [[Movement of New Susians]] engaged directly with rioting crowds, including union workers. The movement's membership, many of them veterans of the [[Confian secession war]], held their neighborhoods on a defensive basis while surrounding areas burned. Casualties in the defended districts were significantly lower than elsewhere in the city.
 
 ![[New Duloc riot 1958.jpg|Members of the Movement of New Susians at a barricade on the edge of a defended district, New Duloc, February 1958]]
 
@@ -49,7 +49,7 @@ Several hundred people were killed over the course of the riot.
 
 [[Filevir Matri]] activated the [[Postian National Guard]] and declared a state of emergency, imposing curfews and deploying troops across New Duloc and parts of [[Duolij]]. The eossaj question was subsequently brought before the [[Supreme Court of Susia]], which ruled that the formal combination of political affiliation and armed organization fell outside constitutional protection.
 
-Matri used the ruling as the basis for a comprehensive crackdown across syndicalist organizations, union leadership, the cells it attributed to the [[Nevirs]], and the [[Knights of the Republic]]. The [[Movement of New Susians]] was swept into these operations despite its defensive conduct during the riot and its lack of political affiliation. The crackdown ended the eossaj period in Postia and contributed to the political conditions that preceded the [[Matri assassination attempt (1958)]] in 11/1958.
+Matri used the ruling as the basis for a comprehensive crackdown across syndicalist organizations, union leadership, the cells it attributed to the [[Nevirs]], and the [[Knights of the Republic]]. The [[Movement of New Susians]] was swept into these operations despite its defensive conduct during the riot and its lack of political affiliation. The crackdown ended the eossaj period in Postia. The [[Matri assassination attempt (1958)]] followed in 11/1958.
 
 ## See also
 

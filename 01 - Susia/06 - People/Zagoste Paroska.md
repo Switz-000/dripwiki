@@ -175,7 +175,7 @@ Satratonie defected. The fort at [[Jaffnidia]] fell, the republic was split in t
 
 ## Legacy
 
-Paroska and Versij are remembered in Susia as the martyrs of the Liberal Revolts, and Jartes II as the emperor who killed them. Versij's legacy is doctrinal and is carried by [[Versij Day]], [[Versijian Square]], and the philosophical tradition that bears his name. Paroska's rests on the revolt itself and on the personal quarrel that ended it. [[Jaffnidia]], where the defection began, holds a museum dedicated to the revolts.
+Paroska and Versij are remembered in Susia as the martyrs of the Liberal Revolts, and Jartes II as the emperor who killed them. Versij is commemorated by [[Versij Day]], [[Versijian Square]], and the philosophical tradition that bears his name. Paroska is remembered for the revolt itself and the personal quarrel that ended it. [[Jaffnidia]], where the defection began, holds a museum dedicated to the revolts.
 
 ## See also
 

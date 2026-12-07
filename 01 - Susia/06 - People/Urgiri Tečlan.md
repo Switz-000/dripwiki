@@ -49,7 +49,7 @@ meta:
 
 ## Background
 
-Little is reliably documented about Tečlan's life. He was 31 years old at the time of the attack. Because he was killed at the scene and no Nevir letter claimed him publicly, the historical record on his background, motivations, and affiliations is thin and contested. The official account established his Nevir affiliation and the premeditated nature of the attack; details beyond this were shaped substantially by the subsequent investigation and by [[Filevir Matri|Matri's]] political use of the event.
+Little is reliably documented about Tečlan's life. He was 31 years old at the time of the attack. Because he was killed at the scene and no Nevir letter claimed him publicly, the historical record on his background, motivations, and affiliations is thin and contested. The official account established his Nevir affiliation and the premeditated nature of the attack; details beyond this come from the subsequent investigation and from accounts shaped by [[Filevir Matri|Matri's]] political use of the event.
 
 ## The assassination attempt
 
@@ -63,7 +63,7 @@ The event was being recorded by multiple cameras and broadcast live by Postian P
 
 ## Legacy
 
-The official record offered no platform for Tečlan's account, and the absence of a trial or testimony left his stated reasoning undocumented. His identity and motivation were subsequently subordinated to the political narrative [[Filevir Matri|Matri]] constructed around the attack, which strengthened Matri's anti-syndicalist credentials and validated the crackdown of the [[Ant wars]] period in public memory.
+The official record offered no platform for Tečlan's account, and the absence of a trial or testimony left his stated reasoning undocumented. The public account of the attack was the one [[Filevir Matri|Matri]] constructed, which strengthened Matri's anti-syndicalist credentials and validated the crackdown of the [[Ant wars]] period in public memory.
 
 ## See also
 

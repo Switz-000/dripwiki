@@ -179,7 +179,7 @@ portrait:
     tie: "#10205e"
 ---
 
-**Armadesh Versij** (1801–1844) was a [[Dripstanian Empire|Dripstanian]] lawyer and political philosopher whose natural rights doctrine became the philosophical foundation of the [[Susia|Susian]] republic. He sat on the general government of the [[Federated Provinces of Galil]] during the [[Liberal Revolts]] and became its de facto leader, and was publicly executed in [[Neoveli]] in 1844 following the republic's defeat.
+**Armadesh Versij** (1801–1844) was a [[Dripstanian Empire|Dripstanian]] lawyer and political philosopher whose natural rights doctrine the [[Susia|Susian]] republic was founded on. He sat on the general government of the [[Federated Provinces of Galil]] during the [[Liberal Revolts]] and became its de facto leader, and was publicly executed in [[Neoveli]] in 1844 following the republic's defeat.
 
 ## Early Life
 
@@ -241,7 +241,7 @@ The war was fought as guerrilla warfare over four years. Unable to win militaril
 
 Jartes II had wanted the executions carried out on his own birthday, two months later, but would not keep Versij alive that long. The hour he chose instead, 10:13, reverses the day and month of his birthday in the [[Dripstanian calendar]]. He had a meeting at 13:10 the same day. The [[Neoveli Stock Exchange]] opens each day at 10:13.
 
-A statement attributed to him at the execution is the most widely circulated line in Susian civic memory: "You will have me die for treason. So be it. Yet know this: had my fellows not been disarmed you would not now stand to pronounce it." Its authenticity is contested. Its cultural currency is not, and it became the defining articulation of the reading that Jartes II's disarmament campaign was the precondition of the revolt's failure.
+A statement is attributed to him at the execution: "You will have me die for treason. So be it. Yet know this: had my fellows not been disarmed you would not now stand to pronounce it." Its authenticity is contested.
 
 ## Legacy
 
@@ -259,7 +259,7 @@ Versij is held in high regard among Tekur Susians, whose political culture treat
 
 ### Commemoration
 
-[[Versij Day]] is a federal public holiday marking the 1844 execution. [[Versijian Square]] in Neoveli, the site of the 1840 assembly, is now ringed by banks. The idiom "Versij died for this?" is used to register disappointment at mediocrity or institutional failure, the joke resting on the distance between the sacrifice and the occasion.
+[[Versij Day]] is a federal public holiday marking the 1844 execution. [[Versijian Square]] in Neoveli, the site of the 1840 assembly, is now ringed by banks. The idiom "Versij died for this?" is used to register disappointment at mediocrity or institutional failure.
 
 ### Later traditions
 

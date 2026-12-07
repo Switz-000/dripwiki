@@ -23,7 +23,7 @@ Protective equipment is available but not mandatory. Its use is strongly recomme
 
 > *Main article: [[Susian National Crolball League]]*
 
-The [[Susian National Crolball League]] (SNCL) organizes professional crolball competition within Susia. Teams are based by city and state. Most clubs have roots in local civic and working-class identity; corporate-sponsored teams are a minority and have had a mixed record.
+The [[Susian National Crolball League]] (SNCL) organizes professional crolball competition within Susia. Teams are based by city and state. Most clubs are local community clubs; corporate-sponsored teams are a minority and have had a mixed record.
 
 ### Teams by state
 
@@ -90,7 +90,7 @@ Two additional corporate sponsorship attempts failed without establishing a last
 
 ## College crolball
 
-College crolball is played at Susian universities and is particularly prominent in [[New Kentu]], where it forms part of the city's broader student culture alongside academic and political life.
+College crolball is played at Susian universities and is particularly prominent in [[New Kentu]].
 
 %% TODO: Expand college crolball section when canon on the college league structure is established. %%
 

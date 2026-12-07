@@ -52,7 +52,7 @@ In the years preceding the [[The Great Transition|Great Transition]], Nayotai wa
 
 Nayotai received Yarnojte status in 2050, concurrent with [[Soites Group]]. In the same year, responding to the precedent set by the [[Troli Ustaras Corruption Scandal (2047)|TU corruption scandal of 2047]] and the subsequent empowerment of the [[Federal Authority of Commerce and Competition]], the company implemented a radical internal transparency initiative. The initiative and its consequences are described in the [[#The transparency crisis (2050–2057)|section below]].
 
-Following the resolution of that crisis, Nayotai stabilized under new leadership and resumed growth. The primary contractor role on the [[Kolkov line]] high-speed rail network, connecting [[Postia]] and [[Dripia]]'s major cities, was among the most significant federal contracts of the post-transition period.
+Following the resolution of that crisis, Nayotai stabilized under new leadership and resumed growth. Nayotai was the primary contractor on the [[Kolkov line]] high-speed rail network, connecting [[Postia]] and [[Dripia]]'s major cities.
 
 ## Operations
 
@@ -67,7 +67,7 @@ Nayotai's domestic manufacturing base is concentrated in its two Free Economic Z
 
 #### Independent Susia
 
-Outside its FEZs, Nayotai's domestic operations are concentrated in [[Postia]] and [[Sužielaj]], with a lighter project-based presence across the remaining states. The company holds recurring federal contracts for road, bridge, port, and rail construction and operates as the primary contractor on several of Susia's most significant infrastructure projects. These include the [[Arkaime Bridge]], the [[Kolkov line]] high-speed rail network, and numerous urban transit systems across the country's major cities.
+Outside its FEZs, Nayotai's domestic operations are concentrated in [[Postia]] and [[Sužielaj]], with a lighter project-based presence across the remaining states. The company holds recurring federal contracts for road, bridge, port, and rail construction and operates as the primary contractor on major infrastructure projects, including the [[Arkaime Bridge]], the [[Kolkov line]] high-speed rail network, and numerous urban transit systems across the country's major cities.
 
 ### Confia
 
@@ -93,7 +93,7 @@ The FEZs provide comprehensive employee benefits: housing assigned by role and s
 
 Therapy utilization among Nayotai employees is approximately 62% of the workforce, the highest rate among all active Yarnojtes. Divorce rates among FEZ residents run at approximately 35%. Stress-related illness, including chronic insomnia, anxiety disorders, and gastrointestinal conditions, is common. Nayotai provides mental health services as a standard employee benefit; the services exist to sustain the workforce under conditions the company's own structure produces.
 
-Engineer salaries range from approximately TĐ125,000 to TĐ230,000 annually. Advancement is merit-based and the promotional path is clearly defined, which contributes to retention despite the working conditions. The company's reputation for reliability is itself a professional credential: employment at Nayotai carries weight in the Susian engineering labor market.
+Engineer salaries range from approximately TĐ125,000 to TĐ230,000 annually. Advancement is merit-based and the promotional path is clearly defined, which contributes to retention despite the working conditions. Employment at Nayotai is valued in the Susian engineering labor market.
 
 ### Cognitive enhancement
 
@@ -121,7 +121,7 @@ The ruling did alter working conditions within the FEZs. Unpaid overtime remains
 
 ## In popular culture
 
-The Susian saying "Built like Nayotai" is used to describe something reliable, durable, and precisely constructed. It is among the more common corporate references in everyday Susian speech and reflects the company's association with infrastructure that functions without visible effort.
+The Susian saying "Built like Nayotai" is used to describe something reliable, durable, and precisely constructed. It is among the more common corporate references in everyday Susian speech.
 
 [[Yário Kolkov]], who worked at Nayotai from 1982 to 1987 before moving to [[Troli Ustaras]], wrote about the experience in his 1990 work [[Letters to a Dead Republic]]. His characterization of the company's labor model as "efficiency is tyranny with a stopwatch" became one of the more cited passages in Susian political philosophy, though Kolkov himself drew a distinction between Nayotai's explicit instrumentalization of workers and what he considered the more insidious dynamic at TU.
 

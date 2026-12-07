@@ -289,7 +289,7 @@ Three bodies of thought are taught in the civics curriculum and recur in politic
 
 > *Main articles: [[Sorzenko]], [[Hăjaven]], [[Cericeiro]]*
 
-[[Sorzenko|Sorzenkos]], civic shooting clubs dating from the settlement, remain active across Susia, most of all in rural areas and the eastern states. They provide firearms training and organize communal defense. Gun safety is part of the civics curriculum in every middle and high school. [[Hăjaven]], a federal holiday at the start of winter, began as a Sorzenko hunt followed by a shared meal; rural communities still hold the hunt, and urban households keep the dinner. The [[Cericeiro]] tradition of the frontier horsemen marks the regional identity of Misocévia, Sužielaj and Troli.
+[[Sorzenko|Sorzenkos]], civic shooting clubs dating from the settlement, remain active across Susia, most of all in rural areas and the eastern states. They provide firearms training and organize communal defense. Gun safety is part of the civics curriculum in every middle and high school. [[Hăjaven]], a federal holiday at the start of winter, began as a Sorzenko hunt followed by a shared meal; rural communities still hold the hunt, and urban households keep the dinner.
 
 ### Sport
 

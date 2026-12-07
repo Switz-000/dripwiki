@@ -93,7 +93,7 @@ See also: [[Paulowić regime#Political repression|Political repression in the Pa
 
 The Paulowić government was marked by severe political repression in all spheres of public life.  De jure, the government structure was reasonably democratic, with each syndicate electing its local leaders, who then elected their state and [[National Assembly of Confian Syndicates|national representatives]]. However, elections within the syndicate were dominated by the ragged-sleeve elite,  riddled with electoral fraud and intimidation. Thus, the ragged-sleeves concentrated ever more power, especially in low-income industrial districts, forming electoral strongholds that persisted even after the fall of the Syndicalist government.
 
-The labour camp known as the [[Talfaslaž]], a symbol of the General Government's repression in Confia, initially had all its prisoners released in 1956, but they were quickly replaced by captured members of the KWD and later by regime opponents. The People's Security Department transformed the former penal labor prison into a concentration camp, adding new forced labor facilities and torture chambers to keep the prisoners in line. Many government projects used forced labor from these prisoners to reduce construction costs. 
+The labour camp known as the [[Talfaslaž]] initially had all its prisoners released in 1956, but they were quickly replaced by captured members of the KWD and later by regime opponents. The People's Security Department transformed the former penal labor prison into a concentration camp, adding new forced labor facilities and torture chambers to keep the prisoners in line. Many government projects used forced labor from these prisoners to reduce construction costs. 
 
 ### The Continental War and the Bayonet Revolution (1975-1977)
 
@@ -144,7 +144,7 @@ Confian culture is influenced by [[Racpalia|Racpalian]] philosophies, which put 
 The vast majority of Confians are part of the [[Armotist Church of the Confian Synod]], an [[Armotism|Armotist]] synod which developed from the traditionalist tradition, influenced by [[Racpalia|Racpalian]] mysticism.
 ### Cultural production 
 
-Cinema and theatre are viewed as a cornerstone of Confian cultural identity, with roots in pre-migration [[Racpalia]]. Confia has worldwide soft power through its media industry concentrated in the [[Carlotopolis]] metropolitan region, particularly in [[Goretopol']]. It is the site of the [[Theatre of the Nation]], a large connected complex of theatres that is a notable tourist attraction and a renowned symbol of Confia.
+Confian cinema and theatre have roots in pre-migration [[Racpalia]]. Confia has worldwide soft power through its media industry concentrated in the [[Carlotopolis]] metropolitan region, particularly in [[Goretopol']]. It is the site of the [[Theatre of the Nation]], a large connected complex of theatres that is a notable tourist attraction.
 ### Language and demography
 
 Confian is spoken by 99.7% of the population.
