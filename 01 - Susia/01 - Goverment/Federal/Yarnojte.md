@@ -22,7 +22,7 @@ A **Yarnojte** is a corporation granted strategic status by the [[Susian Federal
 
 > *Main article: [[The Great Transition]]*
 
-The Yarnojte system emerged from the constitutional reforms of 2036 to 2038 and the amendment of 2041. Its relationship to the philosophy it is said to implement is contested.
+The Yarnojte system emerged from the constitutional reforms of 2036 to 2038 and the amendment of 2041.
 
 ### Kolkov's Philosophy
 

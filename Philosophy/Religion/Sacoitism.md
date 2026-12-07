@@ -31,7 +31,7 @@ The Caput ro Sacoites contains the foundational theological claims of the religi
 
 The Caput ro Armotos, which records the life and teachings of [[Armotos]] and culminates in his sacrifice and confrontation with Sacoites in Zion, is not recognized as canonical within Sacoitism. The Caput ro Zion, which describes the end of the world, is accepted as canonical in its Sacoitist recension, in which Sacoites governs the final judgment. Sacoitism does not recognize the Armotist recension of the Caput ro Zion, in which that role is attributed to Armotos.
 
-The relationship between the Sacoitist and Armotist versions of the Ladan is a point of ongoing doctrinal dispute between the two traditions. Sacoitism holds that the Armotist books represent a corruption of the original scripture rather than a legitimate continuation of it.
+The relationship between the Sacoitist and Armotist versions of the Ladan is disputed: Sacoitism holds that the Armotist books represent a corruption of the original scripture rather than a legitimate continuation of it.
 ### Theology
 
 #### Sacoites

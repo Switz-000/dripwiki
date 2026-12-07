@@ -143,7 +143,7 @@ The early federal program (2040-2046) resulted in 9 deaths, 23 cases of permanen
 
 ## Long-Term Effects
 
-The long-term effects of cognitive enhancement remain a subject of ongoing research and debate. Independent research suggests potential long-term effects on personality, mood, emotional attachment, and sense of self. Troli Ustaras contests these findings, while Lischev-Verene has suggested that any long-term effects may be reversible, though scientific consensus has not been reached on either position.
+Independent research suggests potential long-term effects on personality, mood, emotional attachment, and sense of self. Troli Ustaras contests these findings, while Lischev-Verene has suggested that any long-term effects may be reversible, though scientific consensus has not been reached on either position.
 
 The most extensive data on long-term effects comes from early prototype testers in the 2030s, particularly participants in the Soites Experimenter Program. However, this data is considered methodologically limited, as these individuals lived under significantly different circumstances than current enhanced individuals, and the research was discontinued following the 2049 scandal. Many early experimenters either relocated to Velúria or are believed to have died by suicide.
 
@@ -167,7 +167,7 @@ As of 2085, cognitive enhancement adoption varies dramatically across Susian soc
 
 ### Economic Effects
 
-Enhanced individuals earn between 200% and 300% more than unenhanced individuals performing similar work, creating significant economic stratification. This wage differential is a recurring subject of political debate about enhancement policy and adds to the economic pressure on unenhanced workers to undergo enhancement procedures despite legal protections against coercion.
+Enhanced individuals earn between 200% and 300% more than unenhanced individuals performing similar work, creating significant economic stratification. This wage differential adds to the economic pressure on unenhanced workers to undergo enhancement procedures despite legal protections against coercion.
 
 ### Social Stratification
 

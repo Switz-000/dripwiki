@@ -63,7 +63,7 @@ The event was being recorded by multiple cameras and broadcast live by Postian P
 
 ## Legacy
 
-The official record offered no platform for Tečlan's account, and the absence of a trial or testimony left his stated reasoning undocumented. The public account of the attack was the one [[Filevir Matri|Matri]] constructed, which strengthened Matri's anti-syndicalist credentials and validated the crackdown of the [[Ant wars]] period in public memory.
+The official record offered no platform for Tečlan's account, and the absence of a trial or testimony left his stated reasoning undocumented. The public account of the attack was the one [[Filevir Matri|Matri]] constructed, which strengthened Matri's anti-syndicalist credentials and was used to justify the crackdown of the [[Ant wars]] period.
 
 ## See also
 

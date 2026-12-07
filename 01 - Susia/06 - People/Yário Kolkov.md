@@ -250,7 +250,7 @@ Kolkov died of lung cancer in New Duloc in 2011. Dead Man's Wit, an unfinished m
 
 ## Legacy
 
-Before the Great Transition of 2038, [[Troli Ustaras]] funded [[Modernist Alliance]] factions to shape how Kolkov's framework of competitive institutional pluralism would be translated into policy, and the constitutional text that resulted favored structured corporate autonomy. Whether the Modernist Alliance's reading is faithful to Kolkov or the selective appropriation he warned against is disputed. His competitive governance theory is one of three traditions taught in the national civics curriculum, alongside those of Versij and [[Suizo Soites]].
+Before the Great Transition of 2038, [[Troli Ustaras]] funded [[Modernist Alliance]] factions to shape how Kolkov's framework of competitive institutional pluralism would be translated into policy, and the constitutional text that resulted favored structured corporate autonomy. His competitive governance theory is one of three traditions taught in the national civics curriculum, alongside those of Versij and [[Suizo Soites]].
 
 TU named the [[Kolkov Institute for Innovation]] (2002), the [[Kolkov Award for Engineering]] and the [[Kolkov Learning Center]] (2009) after him. Kolkov refused to attend the award ceremony; the positions he took on TU's use of his work are recorded in his [[Kolkov Interview 2009|2009 interview]]. The [[Kolkov line]], a maglev line between New Duloc and [[New Kentu]] opened in 2061, is also named after him.
 

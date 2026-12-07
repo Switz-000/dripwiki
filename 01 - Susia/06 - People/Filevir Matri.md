@@ -233,7 +233,7 @@ Matri lost the 1986 presidential election to [[Filňar Čantij]] and returned to
 
 ## Legacy
 
-His early Confian diplomacy, which prepared the [[Lasman Economic Initiative|Lasman Initiative]], is rarely credited in public memory. The [[Ditanian Intervention]] is generally recalled as inconclusive. His anti-syndicalist tenure in [[Postia]] remains contested in assessments of his overall record.
+His early Confian diplomacy, which prepared the [[Lasman Economic Initiative|Lasman Initiative]], is rarely credited in public memory. The [[Ditanian Intervention]] is generally recalled as inconclusive.
 
 He is consistently cited as a practitioner of the [[Lobster table|lobster table]] style of politics, conducting his political work through private meals and informal arrangements rather than floor advocacy or public argument.
 

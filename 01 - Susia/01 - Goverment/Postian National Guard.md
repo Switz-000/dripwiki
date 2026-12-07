@@ -58,7 +58,7 @@ As with the national [[National Guard]] system, service in the Postian Guard dra
 
 ## Controversies
 
-The Guard's role during the [[Ant wars]] is the central point of contention in its early history. Because the [[White Stork Party]] maintained no eossaj of its own, the Guard functioned in practice as the governing party's instrument of force. Critics of [[Filevir Matri]] held that his activation of the Guard, and his use of it during the post-ruling crackdown, applied state power selectively against political rivals while the party that controlled it remained formally outside the street violence of the period.
+Because the [[White Stork Party]] maintained no eossaj of its own, the Guard functioned in practice as the governing party's instrument of force. Critics of [[Filevir Matri]] held that his activation of the Guard, and his use of it during the post-ruling crackdown, applied state power selectively against political rivals while the party that controlled it remained formally outside the street violence of the period.
 
 ## See Also
 

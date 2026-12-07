@@ -50,7 +50,7 @@ Care falling outside the covered standard, including rare-disease treatment and 
 
 The Act was among the contested elements of Boňár's expansion of federal power, which his critics held to be a departure from the limited-government design of the constitution. Opponents argued that the constitution grants the federal government no authority over healthcare, and that the Act created a permanent federal function out of an appropriation. Opposition was concentrated in the [[Susian Liberal Party]] and among figures associated with [[Filňar Čantij]]. The Act was defended as an exercise of the federal taxation and spending power rather than as an assumption of any service obligation.
 
-Because the program rests on the spending power rather than on a constitutional obligation, it is subject to amendment or repeal by ordinary legislation. The scope of the covered standard of care is set by statute and has remained a subject of legislative dispute.
+Because the program rests on the spending power rather than on a constitutional obligation, it is subject to amendment or repeal by ordinary legislation. The scope of the covered standard of care is set by statute.
 
 ## See Also
 

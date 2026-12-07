@@ -34,11 +34,11 @@ The [[Continental War]] (1975–1977) was the most direct expression of this con
 
 ## Post-war evolution
 
-After the Flower Revolutions, democratic evangelism became an established position in Susian foreign policy debate, with the post-war decade as its reference case. Its proponents argued that active promotion of democracy had transformed the continent from a contested ideological battleground into a zone of aligned states. The [[ODDN]] evolved from an anti-syndicalist instrument into a broader democratic alliance, and Susian foreign aid increasingly carried democratic reform conditions.
+After the Flower Revolutions, democratic evangelism became an established Susian foreign policy position, with the post-war decade as its reference case. Its proponents argued that active promotion of democracy had transformed the continent from a contested ideological battleground into a zone of aligned states. The [[ODDN]] evolved from an anti-syndicalist instrument into a broader democratic alliance, and Susian foreign aid increasingly carried democratic reform conditions.
 
 Confia, the former adversary, was integrated into a permanent partnership through the ODDN itself (1993) and eventually into the [[Lasman Economic Initiative]] (2000). Proponents of democratic evangelism treat the Confian trajectory as the model for what the position, pursued consistently, can achieve.
 
-Critics noted even in this period that the Flower Revolutions had been produced by military defeat followed by Susian political pressure, and that the durable nature of the resulting democracies owed as much to Confia's own internal conditions as to Susian intervention. The question of whether democracy can be reliably exported, or whether the Confian case was exceptional, has never been resolved in Susian foreign policy thought.
+Critics noted even in this period that the Flower Revolutions had been produced by military defeat followed by Susian political pressure, and that the durable nature of the resulting democracies owed as much to Confia's own internal conditions as to Susian intervention.
 
 ## The Ashgerad era and contemporary form
 

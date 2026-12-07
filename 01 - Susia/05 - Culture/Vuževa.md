@@ -42,7 +42,7 @@ Specialized clinics treating digital withdrawal issue patients a slab of obsidia
 
 ## Contemporary relevance
 
-The term is used in Susian public discussion to refer to citizens who opt out of civic life. The proportion of the population it describes is larger than the proportion resident inside a [[Free Economic Zone]], which stood at approximately 0.25 percent in 2080.
+The proportion of the population it describes is larger than the proportion resident inside a [[Free Economic Zone]], which stood at approximately 0.25 percent in 2080.
 
 ## See also
 

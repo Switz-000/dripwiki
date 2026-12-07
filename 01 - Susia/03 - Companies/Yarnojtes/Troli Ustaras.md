@@ -153,7 +153,7 @@ TU's attempted bribery of a Secretariat of Efficiency member in 2047 resulted in
 
 ## In popular culture
 
-TU is the subject of sustained public ambivalence in Susian culture. The company's products are used by nearly all Susians. Its FEZ is simultaneously aspirational, regarded as the most intellectually serious workplace in the country, and unsettling, regarded as the clearest example of what total corporate integration of daily life produces.
+The company's products are used by nearly all Susians. Its FEZ is simultaneously aspirational, regarded as the most intellectually serious workplace in the country, and unsettling, regarded as the clearest example of what total corporate integration of daily life produces.
 
 TU sponsors the [[TU Innovators]] [[Crolball|crolball]] team in the [[Susian National Crolball League]]. The team occupies the ambivalent position common to corporate-sponsored clubs: it draws a consistent audience from the TU employee community but lacks the civic roots of the league's most popular teams.
 

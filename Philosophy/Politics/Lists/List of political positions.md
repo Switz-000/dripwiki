@@ -75,7 +75,7 @@ The concentration of effective political power in a small group, typically defin
 
 ### Corporatocracy
 
-The position that corporations are legitimate governance actors with territorial authority. The Susian FEZ system is its partial institutional expression; critics apply the label pejoratively to the same arrangement. The [[Modernist Alliance]]'s corporate modernist faction reads [[Yário Kolkov|Kolkov's]] work as justification for expanded corporate autonomy, though whether this represents a faithful reading is contested.
+The position that corporations are legitimate governance actors with territorial authority. The Susian FEZ system is its partial institutional expression; critics apply the label pejoratively to the same arrangement. The [[Modernist Alliance]]'s corporate modernist faction reads [[Yário Kolkov|Kolkov's]] work as justification for expanded corporate autonomy; see [[Yarnojte]].
 
 ### Republicanism
 
@@ -139,7 +139,7 @@ _(Historical)_ The position that national economic strength depends on accumulat
 
 ### Fiscal Conservatism
 
-The position that long-term sustainability of public finances requires restraint on debt and deficits. Associated in Confia with the [[Senjap Kunsekowić|Kunsekowić]] government's stabilization program following the Roškoša failures. In Susia, inflation reached 32% in 1977 during the Continental War after the government printed money to finance the conflict and never re-established the gold standard, making fiscal discipline a recurring theme in Susian economic debate.
+The position that long-term sustainability of public finances requires restraint on debt and deficits. Associated in Confia with the [[Senjap Kunsekowić|Kunsekowić]] government's stabilization program following the Roškoša failures. In Susia, inflation reached 32% in 1977 during the Continental War after the government printed money to finance the conflict and never re-established the gold standard.
 
 ### Industrialism
 
@@ -254,7 +254,7 @@ The expectation that minority communities adopt the dominant national culture ov
 
 ### Tekur Integrationism
 
-_(Susia-specific)_ Full civic and legal integration of the [[Tekur]] people into Susian society on equal terms. Achieved formally by 1997 under the [[Reconciliation Act]]; the debate has since shifted to the pace and depth of economic integration. The delay between 1954 and 1997, which followed from [[Suizo Soites|Soites']] concession to the northern states of [[Nessel]] and [[New Celiolaj]] at the founding, is debated by historians. See [[Tekur Susians]].
+_(Susia-specific)_ Full civic and legal integration of the [[Tekur]] people into Susian society on equal terms. Achieved formally by 1997 under the [[Reconciliation Act]]; Tekur politics since has centred on the pace and depth of economic integration. The delay between 1954 and 1997, which followed from [[Suizo Soites|Soites']] concession to the northern states of [[Nessel]] and [[New Celiolaj]] at the founding, is debated by historians. See [[Tekur Susians]].
 
 ### Tekur Separatism
 

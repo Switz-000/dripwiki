@@ -37,7 +37,7 @@ At the founding of the republic in 1954, [[Suizo Soites]] excluded Tekurs from S
 
 ### Citizenship
 
-The Reconciliation Act granted Tekurs full citizenship in 1997. [[Reconciliation Day]], a federal public holiday, marks the grant and acknowledges historical injustice. Since 1997 the political question has shifted from legal status to the pace and depth of economic integration.
+The Reconciliation Act granted Tekurs full citizenship in 1997. [[Reconciliation Day]], a federal public holiday, marks the grant and acknowledges historical injustice. Since 1997 Tekur politics has centred on the pace and depth of economic integration.
 
 ## Demographics
 

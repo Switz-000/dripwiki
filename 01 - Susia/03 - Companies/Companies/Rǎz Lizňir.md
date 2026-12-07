@@ -61,13 +61,13 @@ The company's [[Velúria]] headquarters is not coincidental. The city's concentr
 
 ## Relationship with Lischev-Verene
 
-Rǎz Lizňir has a publicly adversarial but privately cooperative relationship with [[Lischev-Verene]]. [[Lischev-Verene|LV]] has formally denounced Rǎz Lizňir's activities as incompatible with its corporate philosophy of biological preservation and human dignity, and the two companies compete philosophically on the question of what the body is owed. LV's tissue regeneration services have also suffered reduced demand as Rǎz Lizňir's organ supply has expanded and driven down market prices.
+Rǎz Lizňir has a publicly adversarial but privately cooperative relationship with [[Lischev-Verene]]. [[Lischev-Verene|LV]] has formally denounced Rǎz Lizňir's activities as incompatible with its corporate philosophy of biological preservation and human dignity. LV's tissue regeneration services have also suffered reduced demand as Rǎz Lizňir's organ supply has expanded and driven down market prices.
 
 Despite this, the two companies cooperate occasionally on research, particularly in areas of organ viability, preservation techniques, and post-mortem biological assessment. The commercial incentive to improve organ quality aligns their technical interests even where their ethics diverge.
 
 ## Public Perception
 
-Rǎz Lizňir occupies a uniquely uncomfortable position in Susian public life. The company is legal, regulated, and by most measures fulfills a genuine social function: the [[Bodily Autonomy Act of 2072]] created a market, and Rǎz Lizňir organized it. The organ crisis that preceded the act was real, and the company's supply chain has materially reduced transplant waiting times across [[Susia]].
+The company is legal, regulated, and by most measures fulfills a genuine social function: the [[Bodily Autonomy Act of 2072]] created a market, and Rǎz Lizňir organized it. The organ crisis that preceded the act was real, and the company's supply chain has materially reduced transplant waiting times across [[Susia]].
 
 At the same time, the company's client profile, primarily the desperate and the indebted, and its marketing tone have generated persistent criticism. Advocacy groups argue that the company systematically targets populations with diminished capacity for free choice, effectively monetizing desperation. The guarantor clause, which transfers debt liability to family members upon a breach of contract, has attracted particular scrutiny.
 

@@ -62,7 +62,7 @@ The [[Free Economic Zone]] system was added to the constitution in 2041, three y
 
 Soites publicly supported the construction of the [[Kolkov line]] and contributed to its funding, building and retaining ownership of the line's FFTZ station. The line's opening in 2061 placed the FFTZ within commuting range of [[Duolij]] and [[Neoveli]], and FFTZ business tripled in the years that followed. Rides on the line are free for [[SoitesCard]] holders under an agreement between Soites and the line's operator.
 
-By 2070, approximately 58.2 million people visited the FFTZ annually and 37% of Susian adults carried a SoitesCard. The company has faced continuing scrutiny over its data collection practices, its financial services operations, and the Experimenter Program.
+By 2070, approximately 58.2 million people visited the FFTZ annually and 37% of Susian adults carried a SoitesCard.
 
 ## Operations
 

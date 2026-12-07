@@ -283,7 +283,7 @@ Most Susians practise [[Reformed Armotism]], which developed from the [[Armotism
 
 > *Main articles: [[Armadesh Versij]], [[Susian Exceptionalism]]*
 
-Three bodies of thought are taught in the civics curriculum and recur in political debate: Armadesh Versij's natural rights philosophy, set out in [[Architecture of Freedom]], which holds that rights are discovered by reason and exist without government recognition; Suizo Soites' pragmatic liberalism, which judges institutions by their results; and [[Yário Kolkov]]'s competitive governance theory, which holds that a political system needs competing forms of government to avoid calcifying. [[Susian Exceptionalism]], the belief that Susian institutions are a distinct historical achievement worth defending and spreading, draws on all three and on the Armotist reading of the settlement as a divinely guided refuge.
+Three bodies of thought are taught in the civics curriculum: Armadesh Versij's natural rights philosophy, set out in [[Architecture of Freedom]], which holds that rights are discovered by reason and exist without government recognition; Suizo Soites' pragmatic liberalism, which judges institutions by their results; and [[Yário Kolkov]]'s competitive governance theory, which holds that a political system needs competing forms of government to avoid calcifying. [[Susian Exceptionalism]], the belief that Susian institutions are a distinct historical achievement worth defending and spreading, draws on all three and on the Armotist reading of the settlement as a divinely guided refuge.
 
 ### Civic traditions
 
