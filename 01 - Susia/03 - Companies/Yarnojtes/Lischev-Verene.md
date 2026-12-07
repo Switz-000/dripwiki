@@ -28,7 +28,7 @@ yarnojte_status:
 ---
 **Lischev-Verene Biomedical Corporation** (commonly known as **LV** or **LV Biomedical**) is a [[Susia|Susian]] multinational corporation and one of the nation's six active [[Yarnojte|Yarnojtes]]. Formed in 2065 through the merger of [[Lischev Pharmaceuticals]] and [[Verene Biosciences]], the company operates in cognitive enhancement procedures, life extension programs, pharmaceuticals, and healthcare services. It is headquartered at the [[Garden of Latice FEZ]] in [[Sužielaj]] and employs approximately 880,000 people. Its market capitalization is TĐ3.2 trillion as of 2080. [[Yarnojte]] status was granted in 2073.
 
-Lischev-Verene occupies a distinct position among the Yarnojtes, defined in large part by its philosophical opposition to the post-human trajectory associated with [[Troli Ustaras]]. Where TU treats the human body as a platform to be upgraded, LV treats it as the irreducible substrate of consciousness, to be preserved, optimized, and extended rather than transcended. This distinction is the basis of both the companies' mandated partnership and their sustained institutional hostility.
+Lischev-Verene is philosophically opposed to the post-human trajectory associated with [[Troli Ustaras]]. Where TU treats the human body as a platform to be upgraded, LV treats it as the irreducible substrate of consciousness, to be preserved, optimized, and extended rather than transcended. This distinction is the basis of both the companies' mandated partnership and their sustained institutional hostility.
 
 ## History
 
@@ -50,7 +50,7 @@ The merger was driven by complementary deficiencies. Verene had the research and
 
 ### Yarnojte Status (2073)
 
-Lischev-Verene was granted [[Yarnojte]] status in 2073, eight years after the merger and a decade after TU. The grant followed the company's emergence as the dominant provider of cognitive enhancement procedures and life extension programs in [[Susia]] and recognized its strategic importance in both national healthcare infrastructure and the [[Cognitive enhancement|enhancement sector]]. The [[Garden of Latice FEZ]] in [[Sužielaj]] was established concurrently with the Yarnojte grant.
+Lischev-Verene was granted [[Yarnojte]] status in 2073, eight years after the merger and a decade after TU. The grant followed the company's emergence as the dominant provider of cognitive enhancement procedures and life extension programs in [[Susia]]. The [[Garden of Latice FEZ]] in [[Sužielaj]] was established concurrently with the Yarnojte grant.
 
 ## Operations
 
@@ -62,7 +62,7 @@ Among the company's documented medical achievements as of 2090 are the near-elim
 
 ### Agricultural Biotechnology
 
-Lischev-Verene is [[Susia]]'s largest exporter of genetically modified seeds. As of 2080, 34% of Susian agricultural seeds are licensed directly by the company, and approximately 60% of all Susian seeds in circulation are genetically modified, including both current LV-licensed varieties and older designs whose patents have expired and entered common use through independent biolaboratories and agricultural suppliers. The company exports seeds to [[Confia]], [[Kamino]], [[Zaphonia]], and [[Pierej]], making it a significant presence in the agricultural economies of several [[ODDN]] member and partner states.
+Lischev-Verene is [[Susia]]'s largest exporter of genetically modified seeds. As of 2080, 34% of Susian agricultural seeds are licensed directly by the company, and approximately 60% of all Susian seeds in circulation are genetically modified, including both current LV-licensed varieties and older designs whose patents have expired and entered common use through independent biolaboratories and agricultural suppliers. The company exports seeds to [[Confia]], [[Kamino]], [[Zaphonia]], and [[Pierej]].
 
 The agricultural division operates largely independently of the company's healthcare and enhancement work in terms of day-to-day operations, though it draws on the same underlying genetic research infrastructure. LV's position in the seed market is a consequence of its early investment in genetic modification technology during the [[Verene Biosciences]] period, when agricultural applications were developed alongside medical ones as a commercial hedge.
 
@@ -78,13 +78,13 @@ The compact also includes access to experimental treatments at financial incenti
 
 > *Main article: [[Garden of Latice FEZ]]*
 
-The [[Garden of Latice FEZ]] is located in [[Sužielaj]] and houses approximately 70,000 permanent residents and 50,000 temporary residents, the latter primarily patients receiving treatment. The FEZ's architecture is clinical and minimalist with extensive garden space integrated throughout the built environment, a design choice that reflects both the company's aesthetic sensibility and its interest in documented effects of green space on health outcomes. The name references the [[Garden of Latice]] in [[Armotism|Armotist]] religious tradition, the domain presided over by the goddess [[Verene]].
+The [[Garden of Latice FEZ]] is located in [[Sužielaj]] and houses approximately 70,000 permanent residents and 50,000 temporary residents, the latter primarily patients receiving treatment. The FEZ's architecture is clinical and minimalist with extensive garden space integrated throughout the built environment. The name references the [[Garden of Latice]] in [[Armotism|Armotist]] religious tradition, the domain presided over by the goddess [[Verene]].
 
 ## Corporate Culture
 
 Lischev-Verene's internal culture is described consistently by employees and observers as transactional. The company does not cultivate community among its workforce or its patients. Its stated orientation is professional: services are provided, treatments are administered, relationships end when the clinical interaction ends. This stance is captured in the informal internal phrase attributed to LV management: "You're here to get treatment and then leave. I'm your doctor, not your friend."
 
-The culture reflects the dominance of Lischev's corporate character over Verene's in the merger. Where Verene had operated as a mission-driven PBC with an institutional identity built around the company's purpose, the merged entity prioritizes operational efficiency and professional opacity. Standard medical and legal jargon is used throughout communications. The company does not lie about its practices, but it does not explain them beyond what is required.
+Lischev's corporate character prevailed over Verene's in the merger. Where Verene had operated as a mission-driven PBC with an institutional identity built around the company's purpose, the merged entity prioritizes operational efficiency and professional opacity. Standard medical and legal jargon is used throughout communications. The company does not lie about its practices, but it does not explain them beyond what is required.
 
 Employee turnover is structurally high. The model anticipates that many residents and a significant share of non-FEZ employees will stay for two to five years, receive whatever treatment they sought, and leave. Building institutional relationships is not a priority because the institution does not expect them to persist.
 
@@ -108,7 +108,7 @@ In 2077, a former [[VITAKEI]] developer publicly alleged that Lischev-Verene art
 
 The [[Federal Authority of Commerce and Competition]] launched an investigation, subpoenaed the VITAKEI source code, and interviewed current and former employees. The investigation found no evidence of deliberate manipulation. Lischev-Verene's own defense rested in part on the same conclusion: that VITAKEI operates within an established 20% margin of error, that stress demonstrably affects lifespan projections, and that the company does not have full control over the system's outputs. The case was dismissed in 2079.
 
-The finding that Lischev-Verene was not manipulating VITAKEI resolved the specific allegation while surfacing a more unsettling implication. VITAKEI generates predictions about when residents and employees will die, those predictions demonstrably affect behavior, and neither the company nor any external body has reliable authority over what the system produces. The override capabilities identified by the former developer exist; they are simply not the mechanism by which the outputs are shaped. The outputs are shaped by the system itself, operating on continuous biological surveillance data, within margins that the company acknowledges it cannot fully account for.
+The finding that Lischev-Verene was not manipulating VITAKEI resolved the specific allegation. VITAKEI generates predictions about when residents and employees will die, those predictions demonstrably affect behavior, and neither the company nor any external body has reliable authority over what the system produces. The override capabilities identified by the former developer exist; they are simply not the mechanism by which the outputs are shaped. The outputs are shaped by the system itself, operating on continuous biological surveillance data, within margins that the company acknowledges it cannot fully account for.
 
 ### Seed Patent Litigation
 

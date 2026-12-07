@@ -84,7 +84,7 @@ Doremojism is the majority religion of Nessel. Nesselian Doremojists are West Ga
 
 The retail sale of alcohol has long been prohibited in Nessel. Possession and consumption are legal. Residents may buy alcohol outside the state, bring it into Nessel and transfer it to one another, because the [[Susian Constitution]] protects both imports and the transfer of property between private individuals; the prohibition reaches only commercial sale within the state. Drinking is not regarded as a social problem in Nessel.
 
-Alcohol carries ritual significance in Nesselian custom. Nesselian teenagers mark their coming of age with a celebration that ends with the participants drinking winter's friend, a homemade alcohol.
+Alcohol has a ritual use in Nesselian custom: Nesselian teenagers mark their coming of age with a celebration that ends with the participants drinking winter's friend, a homemade alcohol.
 
 ## Politics
 

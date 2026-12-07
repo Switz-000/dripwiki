@@ -42,7 +42,7 @@ tags:
 
 **Van Ritter Incorporated** is a [[Susia|Susian]] defense and aerospace corporation and one of the nation's six active [[Yarnojte|Yarnojtes]]. Founded in 1923 in [[Lore-Kurji]], [[Misocévia]] as an aerospace engineering firm, it is now Susia's primary defense contractor, producing military hardware, aerospace systems, and government cybersecurity and intelligence technology. The company is headquartered at the [[Eastern Industrial Complex FEZ]] in [[Misocévia]] and employs approximately 680,000 people. Its market capitalization is TĐ1.4 trillion as of 2080. [[Yarnojte]] status was granted in 2044.
 
-Van Ritter occupies a structural position in the Susian state with no equivalent among the other Yarnojtes. Its primary client is the [[Susian Federal Government]], and much of its work is conducted under classification levels that place it outside normal institutional oversight. The company also maintains substantial civilian product lines in transportation, communications, and GPS infrastructure, competing directly with [[Nayotai]] in several sectors. The company's culture, its FEZs, and its employment structure all reflect an organization that treats security as both its core product and its governing logic.
+Van Ritter's primary client is the [[Susian Federal Government]], and much of its work is conducted under classification levels that place it outside normal institutional oversight. The company also maintains substantial civilian product lines in transportation, communications, and GPS infrastructure, competing directly with [[Nayotai]] in several sectors.
 
 ## History
 
@@ -52,11 +52,11 @@ Van Ritter was founded in 1923 in [[Lore-Kurji]], [[Misocévia]], primarily as a
 
 ### Republican Era and the Continental Divide (1954–1977)
 
-The founding of the republic and the onset of the [[Continental Divide]] transformed Van Ritter from a military supplier into a strategic institution. The sustained proxy conflict with [[Confia]] and the creation of the [[ODDN]] drove rapid expansion of Susia's defense industrial base. Van Ritter was the primary beneficiary. The company expanded its product lines from aircraft into missiles, armored vehicles, military satellites, and electronic warfare systems during this period, and secured the federal contracts that would define its position for decades.
+The sustained proxy conflict with [[Confia]] and the creation of the [[ODDN]] drove rapid expansion of Susia's defense industrial base. Van Ritter was the primary beneficiary. The company expanded its product lines from aircraft into missiles, armored vehicles, military satellites, and electronic warfare systems during this period, and secured the federal contracts it held for decades.
 
 ### Post-War and Global Cold War (1977–present)
 
-The end of the [[Continental War]] in 1977 and the subsequent reorientation of Susian foreign policy toward the [[Ashgerad]] cold war shaped Van Ritter's post-war development. Investment shifted toward technologies with direct applicability to a peer adversary: advanced fighter systems, military satellite networks, cyber capabilities, and AI-powered threat detection developed in partnership with [[Troli Ustaras]]. Space nuclear propulsion research, conducted in partnership with [[Atompron]], began during this period as part of the broader push for strategic advantage over [[Ashgerad]].
+The end of the [[Continental War]] in 1977 and the subsequent reorientation of Susian foreign policy toward the [[Ashgerad]] cold war shaped Van Ritter's post-war development. Investment shifted toward technologies with direct applicability to a peer adversary: advanced fighter systems, military satellite networks, cyber capabilities, and AI-powered threat detection developed in partnership with [[Troli Ustaras]]. Space nuclear propulsion research, conducted in partnership with [[Atompron]], began during this period.
 
 The [[Susian Federal Government]] granted Van Ritter [[Yarnojte]] status in 2044, recognizing its strategic indispensability and establishing the [[Eastern Industrial Complex FEZ]] in [[Misocévia]] as its primary operating base. 
 
@@ -150,7 +150,7 @@ All positions require Susian citizenship. Dual nationals are not eligible. Backg
 
 Van Ritter's internal culture is organized around a security-first institutional logic that permeates daily life within its FEZs. Entry checkpoints, bag searches, and continuous surveillance are standard. The workplace operates on a need-to-know basis: employees are not expected to inquire about colleagues' work and compartmentalization is enforced rather than merely encouraged. Social life defaults to coworkers because the restrictions on discussing work with outsiders make external socializing structurally limited.
 
-The company's aesthetic is explicitly patriotic. Susian flags are displayed throughout facilities. National anthems and formal ceremonies mark significant dates. The cultural slang term [[Mejdel]] (literally "flag eater"), used across [[Susia]] to describe performed rather than practiced patriotism, is specifically associated with Van Ritter culture, reflecting a widespread perception that the company's patriotic display is more institutional performance than organic conviction.
+The company's aesthetic is explicitly patriotic. Susian flags are displayed throughout facilities. National anthems and formal ceremonies mark significant dates. The cultural slang term [[Mejdel]] (literally "flag eater"), used across [[Susia]] to describe performed rather than practiced patriotism, is specifically associated with Van Ritter culture.
 
 The military rank structure of the [[Susian Federal Government|Susian military]] influences Van Ritter's civilian organizational hierarchy. The company treats hierarchy as functional rather than ceremonial: clearance level, not seniority or title, is the primary determinant of access and authority.
 
@@ -160,9 +160,9 @@ Cognitive enhancement adoption among Van Ritter employees reached approximately 
 
 ## Public Perception
 
-Van Ritter occupies a stable but ambivalent position in Susian public culture. Supporters treat it as the institutional expression of the [[Fortress complex]]: the company that stands between [[Susia]] and [[Ashgerad]], doing necessary work under necessary conditions. Critics describe it as a surveillance apparatus that has turned employment into a form of monitored captivity and whose black project portfolio operates outside meaningful democratic oversight. Both characterizations reflect accurate observations about different aspects of the same institution.
+Supporters treat it as the institutional expression of the [[Fortress complex]]: the company that stands between [[Susia]] and [[Ashgerad]], doing necessary work under necessary conditions. Critics describe it as a surveillance apparatus that has turned employment into a form of monitored captivity and whose black project portfolio operates outside meaningful democratic oversight.
 
-The [[Van Ritter Patriots]] [[Crolball|crolball]] team participates in the [[Susian National Crolball League]], one of three corporate-sponsored clubs in the league. The team's fanbase is largely concentrated among Van Ritter employees and their families, and it is regarded by the broader Susian public with the same mixture of respect and wariness that attaches to the company itself.
+The [[Van Ritter Patriots]] [[Crolball|crolball]] team participates in the [[Susian National Crolball League]], one of three corporate-sponsored clubs in the league. The team's fanbase is largely concentrated among Van Ritter employees and their families.
 ## Miscellaneous Information
 
 - Susians often joke that Van Ritter loves Susia so they'd turn it into [[Ashgerad]] in order to defend it. 

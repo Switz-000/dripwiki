@@ -171,15 +171,15 @@ meta:
   image: null
 ---
 
-Ňotrič Apaj (1951–2042) was a Susian philosopher, journalist, and war correspondent whose work established the dominant framework for post-scarcity cosmopolitan thought in Susia. Born in [[Yatovarlaj]], [[Misocévia]], he came to prominence following his coverage of the [[Ditanian Civil War]] in 1983, which produced the essay "[[War, Pestilence and Famine]]" and, two years later, the book "[[After Scarcity]]." Both works argued that the defeat of material scarcity had rendered traditional forms of political organization obsolete and that a rational civilization would reorganize itself around universal principles derivable from consciousness and reason alone. Hired by [[Troli Ustaras]] as Philosophical Advisor in 1988, he shaped the company's ethical culture for over five decades from the outside, with very little real contact. He died in [[Neoveli]] in 2042 from [[Kashovne's syndrome]], a progressive neurological disease.
+Ňotrič Apaj (1951–2042) was a Susian philosopher, journalist, and war correspondent known for his post-scarcity cosmopolitan philosophy. Born in [[Yatovarlaj]], [[Misocévia]], he came to prominence following his coverage of the [[Ditanian Civil War]] in 1983, which produced the essay "[[War, Pestilence and Famine]]" and, two years later, the book "[[After Scarcity]]." Both works argued that the defeat of material scarcity had rendered traditional forms of political organization obsolete and that a rational civilization would reorganize itself around universal principles derivable from consciousness and reason alone. Hired by [[Troli Ustaras]] as Philosophical Advisor in 1988, he wrote its ethical documents for over five decades from the outside, with very little real contact. He died in [[Neoveli]] in 2042 from [[Kashovne's syndrome]], a progressive neurological disease.
 
 ### Early Life
 
-Apaj was born in 1951 in [[Yatovarlaj]], a mid-sized city in [[Misocévia]] known for its Cericeiro heritage, its sizable Confian refugee community. He grew up during the [[Continental Divide]], the cold war between Susia and [[Confia]]'s syndicalist bloc that shaped the political atmosphere of his childhood and adolescence.
+Apaj was born in 1951 in [[Yatovarlaj]], a mid-sized city in [[Misocévia]] known for its Cericeiro heritage, its sizable Confian refugee community. He grew up during the [[Continental Divide]], the cold war between Susia and [[Confia]]'s syndicalist bloc.
 
 In 1975 he was drafted into the [[Susian Air Force]] serving in a non-combat administrative role in the [[Continental War]] until his discharge in 1977.
 
-He studied journalism and philosophy at [[Dripia State University]] in [[New Kentu]], graduating into the early years of the post-[[Continental War]] economic boom. The Susia he encountered as a young adult was optimistic and expanding, convinced that the defeat of syndicalism had validated the liberal-capitalist model and that technology and prosperity would continue to reduce the conditions that had historically produced conflict. Apaj absorbed this atmosphere. His early intellectual formation was shaped by the philosophy of [[Armadesh Versij]], particularly the [[Versijian Self-Axiom]], which he would later use as the singular foundation for his cosmopolitan ethics.
+He studied journalism and philosophy at [[Dripia State University]] in [[New Kentu]], graduating into the early years of the post-[[Continental War]] economic boom. He drew early on the philosophy of [[Armadesh Versij]], particularly the [[Versijian Self-Axiom]], which he would later use as the singular foundation for his cosmopolitan ethics.
 
 ### Journalism
 
@@ -200,7 +200,7 @@ Among the factions he documented were the [[Wai Republican Army]], operating und
 
 "[[War, Pestilence and Famine]]" argued that material scarcity had been the primary driver of organized human violence across history. Major institutions, religious, political, and cultural, were in Apaj's account downstream of competition over limited resources. The industrial revolution represented, in his framework, the first point at which material scarcity became solvable rather than inevitable.
 
-The essay used the [[Ditanian Civil War]] as its central case. Apaj argued that the conflict could not be explained by resource competition and that this indicated a broader historical shift: contemporary conflict, unlike its historical predecessors, was produced by human construction rather than material necessity. The essay was published in 1983 and received significant attention in Susian intellectual circles.
+The essay used the [[Ditanian Civil War]] as its central case. Apaj argued that the conflict could not be explained by resource competition and that this indicated a broader historical shift: contemporary conflict, unlike its historical predecessors, was produced by human construction rather than material necessity. The essay was published in 1983 and was widely discussed in Susian intellectual circles.
 
 #### After Scarcity (1985)
 
@@ -212,9 +212,9 @@ Apaj argued that institutions built to manage material scarcity, including the n
 
 ### Troli Ustaras
 
-Apaj wrote the training materials of [[Troli Ustaras]] in 1985 as an independent contractor. TU funded him and promoted After Scarcity, and in 1988 gave him the title of Philosophical Advisor, which was largely honorary and which he held until his death. He was rarely at TU: he visited its offices approximately twice a month and appeared at corporate events and graduation ceremonies. He wrote the documents that shaped the company's ethical framework, including its ethical constitution covering artificial intelligence and speculative future technology, its employee manuals, and its ethics training materials. He did not live within the corporate culture those documents produced.
+Apaj wrote the training materials of [[Troli Ustaras]] in 1985 as an independent contractor. TU funded him and promoted After Scarcity, and in 1988 gave him the title of Philosophical Advisor, which was largely honorary and which he held until his death. He was rarely at TU: he visited its offices approximately twice a month and appeared at corporate events and graduation ceremonies. He wrote the company's ethical documents, including its ethical constitution covering artificial intelligence and speculative future technology, its employee manuals, and its ethics training materials. He did not live within the corporate culture those documents produced.
 
-TU's adoption of his framework gave the company's work civilizational framing: the mission of expanding human knowledge and capability was not simply commercially significant but historically obligatory. Apaj regarded TU's stated mission as consistent with the direction he had proposed in "[[After Scarcity]]" and shaped its institutional language accordingly.
+Under his framework, TU described its mission of expanding human knowledge and capability as historically obligatory rather than simply commercially significant. Apaj regarded TU's stated mission as consistent with the direction he had proposed in "[[After Scarcity]]" and shaped its institutional language accordingly.
 
 [[Yário Kolkov]], who worked at TU as an engineer from 1987 to 1989, held a personal grudge against Apaj as TU's prophet. Apaj congratulated him at the end of his training and spoke before him at a shareholder conference, and retained no memory of either meeting. He learned of Kolkov only after the publication of [[Evolution of Governance]], when a student gave him an annotated copy of the book during a university interview. Apaj read it and wrote to Kolkov, who never replied. The relationship is treated in [[Yário Kolkov#Ňotrič Apaj]].
 
@@ -232,9 +232,9 @@ Apaj donated his body to TU for scientific research prior to his death. His fina
 
 ### Legacy
 
-Apaj's influence on Susian intellectual and institutional life has been substantial and contested in roughly equal measure. [[Apajianism]] as an intellectual current traces its historical framework and moral vocabulary to his writing, but the current is not unified and includes positions he did not hold and conclusions he did not draw.
+[[Apajianism]] as an intellectual current traces its historical framework and moral vocabulary to his writing, but the current is not unified and includes positions he did not hold and conclusions he did not draw.
 
-Within [[Troli Ustaras]], his work occupies a foundational role in the company's self-understanding. The [[Apaj Academy of Sciences and Engineering]], opened within the [[Susian Innovation Center]] in 2046, bears his name. TU received his brain following his death and retained it for research. The remainder of his body was buried in [[Yatovarlaj]].
+The [[Apaj Academy of Sciences and Engineering]], opened within the [[Susian Innovation Center]] in 2046, bears his name. TU received his brain following his death and retained it for research. The remainder of his body was buried in [[Yatovarlaj]].
 
 Following the [[Troli Ustaras Corruption Scandal (2047)]] and the subsequent corporate restructuring, [[Majevire Apaj]], by then an executive within the SIC, was among those involved in the decision to rebury his father within the [[Susian Innovation Center]]. The reburial reunited his remains with the institution he had served. [[Majevire Apaj]] was later diagnosed with [[Kashovne's syndrome]] and received treatment through procedures that became available after his father's death.
 ## Quotes

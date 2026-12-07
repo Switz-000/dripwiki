@@ -152,7 +152,7 @@ Jartes II was the Emperor of the [[Dripstanian Empire]] from 1837 to 1882, son o
 
 ## Early Life
 
-Jartes II was born into the imperial family during his grandmother [[Empress Prazde|Prazde]]'s reign. He lost an older brother during his adolescence and had a distant, cold relationship with his father [[Jartes I]]. He served in the Imperial Army during his father's reign, including in the Kaminoan campaign, an experience that shaped his punitive, unsentimental worldview. He was known throughout his life for being cold, cruel with his court, and opulent in his personal habits.
+Jartes II was born into the imperial family during his grandmother [[Empress Prazde|Prazde]]'s reign. He lost an older brother during his adolescence and had a distant, cold relationship with his father [[Jartes I]]. He served in the Imperial Army during his father's reign, including in the Kaminoan campaign. He was known throughout his life for being cold, cruel with his court, and opulent in his personal habits.
 
 ## Reign (1837–1882)
 
@@ -178,7 +178,7 @@ Jartes II then established the **Public Order Force of the General Government of
 
 ### The Architect Emperor
 
-Jartes II was obsessed with monumental architecture as a display of imperial power. He promoted the electrification of [[Duolij]] and [[Neoveli]]. His defining project was the construction of **St. Mantichev City** (now [[Soiteslaj]]), built for the Empire's 200th anniversary in 1874. The city was designed as the new administrative hub, with wide straight boulevards, parks, gilded monuments, and buildings scaled to make visitors feel small. It included the Incria Palace (an exhibition of the Empire's colonies), the Bicentennial Square with its triumphal arch, and a 2,000-seat royal opera house with a ceiling painted with depictions of the [[Armotism|Armotist]] Voyages.
+Jartes II was obsessed with monumental architecture as a display of imperial power. He promoted the electrification of [[Duolij]] and [[Neoveli]]. His principal project was the construction of **St. Mantichev City** (now [[Soiteslaj]]), built for the Empire's 200th anniversary in 1874. The city was designed as the new administrative hub, with wide straight boulevards, parks, gilded monuments, and buildings scaled to make visitors feel small. It included the Incria Palace (an exhibition of the Empire's colonies), the Bicentennial Square with its triumphal arch, and a 2,000-seat royal opera house with a ceiling painted with depictions of the [[Armotism|Armotist]] Voyages.
 
 ## Death and Legacy
 
@@ -186,7 +186,7 @@ Jartes II died in 1882 and was succeeded by Emperor [[Sallemaj]]. His reign ende
 
 > *Main article: [[War of Confian Secession]]*
 
-In Susian memory, Jartes II is the paradigmatic tyrant. His disarmament campaign is cited as the reason the [[Liberal Revolts]] failed and is the direct historical justification for the [[Right to rebel|constitutional right to rebel]] enshrined in the [[Susian constitution]]. The saying "Pulling a [[Kaichet Satratonie|Satratonie]]" — meaning betraying your principles for personal gain — originated from his successful bribery of [[Kaichet Satratonie|Satratonie]].
+His disarmament campaign is cited as the reason the [[Liberal Revolts]] failed and is the direct historical justification for the [[Right to rebel|constitutional right to rebel]] enshrined in the [[Susian constitution]]. The saying "Pulling a [[Kaichet Satratonie|Satratonie]]", meaning betraying one's principles for personal gain, originated from his successful bribery of [[Kaichet Satratonie|Satratonie]].
 
 [[Armadesh Versij|Versij]] and [[Zagoste Paroska|Paroska]] are remembered as martyrs. Jartes II is remembered as the man who killed them.
 

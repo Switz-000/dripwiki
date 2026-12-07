@@ -51,11 +51,11 @@ Dripia is a state in the central-west region of [[Susia]], the wealthiest state 
 
 ## Identity
 
-Dripia is defined above all by its orientation toward the future. The state has the highest concentration of university graduates in [[Susia]], driven by [[New Kentu]]'s dense academic ecosystem, and its proximity to the [[Susian Innovation Center]] has made [[Troli Ustaras|TU]] employees a distinct and sometimes controversial subculture within Dripian life. The TU resident tends to be wealthier, more cognitively enhanced, and more politically aligned with the [[Modernist Alliance]] than the average Dripian, which generates friction with the state's older liberal and federalist traditions.
+Dripia is defined above all by its orientation toward the future. The state has the highest concentration of university graduates in [[Susia]], driven by [[New Kentu]]'s dense academic ecosystem, and its proximity to the [[Susian Innovation Center]] has made [[Troli Ustaras|TU]] employees a distinct subculture within Dripian life. The TU resident tends to be wealthier, more cognitively enhanced, and more politically aligned with the [[Modernist Alliance]] than the average Dripian, which generates friction with the state's older liberal and federalist traditions.
 
-The long-standing rivalry with [[Postia]] is a central feature of Dripian identity. The two states compete on finance, culture, and politics, with Neoveli and [[Duolij]] functioning as rival poles of Susian economic life. Dripians tend to view Postians as blunter and more transactional; Postians view Dripians as self-satisfied and overly academic.
+Dripia has a long-standing rivalry with [[Postia]]. The two states compete on finance, culture, and politics, and Neoveli and [[Duolij]] are rival economic centers. Dripians tend to view Postians as blunter and more transactional; Postians view Dripians as self-satisfied and overly academic.
 
-Dripia is also the founding home of [[Soites Group]] and [[Nassoj Holdings]], two institutions that shaped the modern Susian economy, and the site of [[Versijian Square]] in Neoveli, where the [[Liberal Revolts]] assembly was proclaimed.
+Dripia is also the founding home of [[Soites Group]] and [[Nassoj Holdings]], and the site of [[Versijian Square]] in Neoveli, where the [[Liberal Revolts]] assembly was proclaimed.
 
 ## Geography
 

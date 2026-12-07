@@ -24,7 +24,7 @@ The Soites FFTZ station was built by [[Soites Group]], which owns it. The statio
 
 > *Main article: [[Nayotai]]*
 
-Construction began in the late 2050s under [[Nayotai]] as primary contractor, in one of the largest federal contracts of the post-transition period. Nayotai built the guideway and manufactured the trainsets. [[Troli Ustaras]] privately opposed the project and declined to bid on its train control systems; Nayotai developed the control and signaling systems internally, adapting its autonomous vehicle technology.
+Construction began in the late 2050s under [[Nayotai]] as primary contractor. Nayotai built the guideway and manufactured the trainsets. [[Troli Ustaras]] privately opposed the project and declined to bid on its train control systems; Nayotai developed the control and signaling systems internally, adapting its autonomous vehicle technology.
 
 The line opened in 2061 with three tracks, two running tracks and a third bidirectional track used for peak-direction express services. A second construction phase, financed through an additional bond series, expanded the line to four tracks in 2070, separating express and local services.
 

@@ -37,7 +37,7 @@ At the founding of the republic in 1954, [[Suizo Soites]] excluded Tekurs from S
 
 ### Citizenship
 
-The Reconciliation Act granted Tekurs full citizenship in 1997. [[Reconciliation Day]], a federal public holiday, marks the grant and acknowledges historical injustice. Since 1997 the political question has shifted from legal status to the pace and depth of economic integration.
+The Reconciliation Act granted Tekurs full citizenship in 1997. [[Reconciliation Day]], a federal public holiday, marks the grant and acknowledges historical injustice. Since 1997 Tekur politics has centred on the pace and depth of economic integration.
 
 ## Demographics
 
@@ -53,7 +53,7 @@ Tekur Susians have higher rates of Sorzenko membership, firearms ownership and e
 
 Historians debate two explanations for the pattern. Most accounts hold that both apply, and the dispute concerns their relative weight.
 
-The first treats Tekur participation as an expression of Susian identity. One version reads it as demonstration: a population admitted to citizenship late, showing its membership through the civic practices by which Susians recognize one another. The other version reads it as belonging rather than display. On this account Tekur communities are more attached to Susian history and its civic institutions than urban western and FEZ populations, and participate as a matter of course rather than as a statement.
+The first treats Tekur participation as an expression of Susian identity. One version reads it as demonstration: a population admitted to citizenship late, showing its membership through common Susian civic practices. The other version reads it as belonging rather than display. On this account Tekur communities are more attached to Susian history and its civic institutions than urban western and FEZ populations, and participate as a matter of course rather than as a statement.
 
 The second traces the pattern to the March Against the Sun. The population of the Kingdom of Tekuria was deported after its armed forces had been absorbed into the imperial army, and Tekur political culture draws from this the conclusion [[Armadesh Versij]] set out in [[Architecture of Freedom]]: rights not backed by the capacity to defend them are privileges contingent on the goodwill of whoever holds power. On this account Sorzenko membership, firearms ownership and service are the practical form of that conclusion.
 

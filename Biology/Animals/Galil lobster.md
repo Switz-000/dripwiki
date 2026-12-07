@@ -20,4 +20,4 @@ The largest *S. Palrej* reach 55-60 cm in total length and can weigh up to 2.2 k
 
 The *S. Palrej* is found throughout the rocky reef and rubble zones of the Galil Sea's coastal upwelling margin, from the intertidal zone to depths of approximately 50m. It is known to be nocturnal. Shelters in reef crevices during daylight and forages actively at night, feeding on sea urchins, mollusks, and encrusting invertebrates. Territorial over shelter sites. Individuals have been observed returning to the same refuge over periods of weeks. Growth is relatively rapid compared to other slipper lobsters, reaching harvestable size in 3 years under favorable upwelling conditions.
 
-The Galil lobster is the most eaten crustacean of the Galil Sea. Fished year-round using trap and trawl method. It it is also the state animal of [[Orlítia]] and has an large religious and cultural significance nationwide.
+The Galil lobster is the most eaten crustacean of the Galil Sea. Fished year-round using trap and trawl method. It is also the state animal of [[Orlítia]].

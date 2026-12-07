@@ -75,7 +75,7 @@ Unable to win the war militarily, Jartes II opened a secret contact with Satrato
 
 The defection began at Jaffnidia, the border town at the mouth of the [[Lasman river]] whose fort controlled the link between the republic's two halves. The fort fell, the republic was split in two, and imperial troops entered Neoveli in 1844.
 
-Versij, Paroska, and the remainder of the republican leadership were publicly executed. Versij was convicted on 43 counts of treason and Paroska on 22, both pleaded not guilty, and both were hanged. A statement attributed to Versij at the execution is the most widely circulated line in Susian civic memory: "You will have me die for treason. So be it. Yet know this: had my fellows not been disarmed you would not now stand to pronounce it." Its authenticity is contested.
+Versij, Paroska, and the remainder of the republican leadership were publicly executed. Versij was convicted on 43 counts of treason and Paroska on 22, both pleaded not guilty, and both were hanged. A statement attributed to Versij at the execution is widely quoted in Susia: "You will have me die for treason. So be it. Yet know this: had my fellows not been disarmed you would not now stand to pronounce it." Its authenticity is contested.
 
 ## Aftermath
 
@@ -87,9 +87,9 @@ The interpretation that became dominant in Susian political memory holds that th
 
 > *Main articles: [[Right to rebel]], [[Gun Culture in Susia]]*
 
-The [[Susian Constitution]] of 1954 enshrined both the right to bear arms and an explicit right of rebellion in direct response to the events of 1840 to 1844, treating organized civilian armed capacity as a structural safeguard against future tyranny. Versij's natural rights philosophy, which the revolt failed to install, became the foundation on which [[Suizo Soites]] founded the republic 110 years later.
+The [[Susian Constitution]] of 1954 enshrined both the right to bear arms and an explicit right of rebellion in direct response to the events of 1840 to 1844. [[Suizo Soites]] founded the republic 110 years later on Versij's natural rights philosophy, which the revolt had failed to install.
 
-The revolt supplied Susian civic culture with three of its fixed reference points. [[Versij Day]] is a federal public holiday marking the 1844 execution. The idiom "pulling a Satratonie" means betraying one's principles for money or status and carries no rehabilitative reading. Jartes II occupies the position of the paradigmatic tyrant, a standing that two centuries of distance have complicated but not displaced.
+[[Versij Day]] is a federal public holiday marking the 1844 execution. The idiom "pulling a Satratonie" means betraying one's principles for money or status and carries no rehabilitative reading.
 
 Jaffnidia keeps a large museum dedicated to the revolts and describes itself as the place where liberty died, temporarily. The wall in the town where Satratonie met the countess is covered in graffiti curses often enough that the city clears it roughly weekly.
 

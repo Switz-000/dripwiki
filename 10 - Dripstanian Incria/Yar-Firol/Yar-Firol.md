@@ -46,7 +46,7 @@ meta:
   image: null
 ---
 
-**Yar-Firol** is a country in [[Incria]], bordering [[Tehtíe]], [[Ashgerad]], [[Bershad]] and [[Sekyo]]. It inherited the capital, civil service and Armotist church infrastructure of the [[General Government of Incria]] and has been a one-party state under the [[Rally for National Salvation]] since 1962. The state carried out the [[Buta genocide]] from 1963, and its official prosperity is substantially funded by illicit extraction from Bershad laundered through state boards. It is the most influential outside actor in Bershadi affairs.
+**Yar-Firol** is a country in [[Incria]], bordering [[Tehtíe]], [[Ashgerad]], [[Bershad]] and [[Sekyo]]. It inherited the capital, civil service and Armotist church infrastructure of the [[General Government of Incria]] and has been a one-party state under the [[Rally for National Salvation]] since 1962. The state carried out the [[Buta genocide]] from 1963, and its official prosperity is substantially funded by illicit extraction from Bershad laundered through state boards. It is the main outside actor in Bershadi affairs.
 
 ## Geography
 

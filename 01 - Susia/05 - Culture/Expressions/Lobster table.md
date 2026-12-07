@@ -16,9 +16,9 @@ The phrase is used both descriptively and critically. Descriptively, it refers t
 
 The expression is one of several established Susian political sayings in common circulation. It appears in political commentary, journalism, and ordinary speech to characterize politicians, executives, or corporate-government relationships perceived as governing through personal network rather than transparent process.
 
-[[Filevir Matri]] is frequently cited as the defining exemplar of the lobster table style in Susian political history. His preference for building coalitions through private meals and informal afternoon conversations, rather than through floor advocacy or public argument, was noted by contemporaries and became central to how his political career has been assessed.
+[[Filevir Matri]] preferred building coalitions through private meals and informal afternoon conversations rather than through floor advocacy or public argument, which contemporaries noted.
 
-The phrase acquires additional resonance in the context of [[Yarnojte]] corporate power, where the proximity of [[Free Economic Zone|FEZ]] executives to federal legislators, and the concentration of upscale restaurants within FEZ-adjacent areas, produces situations that critics describe as lobster-table governance.
+The phrase is also applied to [[Yarnojte]] corporate power, where the proximity of [[Free Economic Zone|FEZ]] executives to federal legislators, and the concentration of upscale restaurants within FEZ-adjacent areas, produces situations that critics describe as lobster-table governance.
 
 ## See Also
 

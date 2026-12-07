@@ -104,4 +104,4 @@ meta:
   verified: false
   image:
 ---
-**Ganzer Nisewić Kieron** was a [[Confia|Confian]] philosopher, writer and politician who is widely credited with the foundation of modern [[Syndicalism|Syndicalist]] thought.
+**Ganzer Nisewić Kieron** was a [[Confia|Confian]] philosopher, writer and politician who founded modern [[Syndicalism|Syndicalist]] thought.

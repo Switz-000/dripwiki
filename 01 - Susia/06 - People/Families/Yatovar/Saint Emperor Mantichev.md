@@ -153,7 +153,7 @@ The settlements the refugees founded along the western coast developed into sepa
 
 > *Main article: [[Convention of Forchev]]*
 
-Twenty years after the landing, Mantichev summoned the other Armotist kings to Forchev. The convention negotiated the foundation of the Dripstanian Empire and established the captaincy system, under which the constituent territories were administered by hereditary lords owing military obligation to the crown. Mantichev was made the first Dripstanian emperor. He was crowned in the cathedral at Forchev, which stands as a protected historical site.
+Twenty years after the landing, Mantichev summoned the other Armotist kings to Forchev. The convention negotiated the foundation of the Dripstanian Empire and established the captaincy system, under which the constituent territories were administered by hereditary lords owing military obligation to the crown. Mantichev was made the first Dripstanian emperor. He was crowned in the cathedral at Forchev, now a protected historical site.
 
 ## Reign
 

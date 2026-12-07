@@ -175,7 +175,7 @@ portrait:
     shirt: "#ebebeb"
     tie: "#ed1c24"
 ---
-**Čalsor Boňár** (1912–1983) was a Susian general and politician who served as the fourth President of [[Susia]] from 1974 to 1983. He led Susia through the [[Continental War]] and the post-war reconstruction, founded the state energy company [[Atompron]], and expanded the powers of the federal government. His presidency realigned the Susian party system and reshaped the [[Susian Democratic Union]] around his political program. He died in office in 1983.
+**Čalsor Boňár** (1912–1983) was a Susian general and politician who served as the fourth President of [[Susia]] from 1974 to 1983. He led Susia through the [[Continental War]] and the post-war reconstruction, founded the state energy company [[Atompron]], and expanded the powers of the federal government. During his presidency the [[Susian Democratic Union]] reorganized around his political program. He died in office in 1983.
 
 ### Early Life
 
@@ -213,7 +213,7 @@ At the war's conclusion Boňár oversaw a lenient peace settlement. The leniency
 
 Boňár retained much of the emergency apparatus established during the Continental Divide and the war. He regarded most of these measures as temporary and others as permanent. The party bans and labor restrictions of the [[MAGEN act]] were treated as temporary and were unwound in stages following the war, a process largely carried out under Matri and [[Filňar Čantij]]. Other expansions, including the enlarged mandate of the [[Frumentarze]], were retained.
 
-In domestic policy Boňár expanded the powers of the federal government, which under the Susian constitution had been deliberately limited. This expansion, the most contested aspect of his domestic record, gave the federal government authority it had not previously held. He pursued a policy of state-directed economic development, of which the founding of the state energy company [[Atompron]] was the principal instance. Atompron was established as a mostly state-owned enterprise during the post-war expansion and the growth of nuclear energy in Susia.
+In domestic policy Boňár expanded the powers of the federal government, which under the Susian constitution had been deliberately limited. This expansion gave the federal government authority it had not previously held. He pursued a policy of state-directed economic development, of which the founding of the state energy company [[Atompron]] was the principal instance. Atompron was established as a mostly state-owned enterprise during the post-war expansion and the growth of nuclear energy in Susia.
 
 Boňár's presidency realigned the Susian party system. The [[Continental War]] and his response to it reorganized the basis of political division in Susia, and the [[Susian Democratic Union]] was reshaped around his program of centralization, foreign-policy assertiveness, and a stronger federal state.
 
@@ -239,11 +239,11 @@ His relationship with [[Filevir Matri]], his vice president across all three ter
 
 Boňár was the longest-serving president in Susian history and the central political figure of the post-war period. The [[Susian Democratic Union]] that followed him was substantially his creation, organized around the program of centralization, federal power, and foreign-policy assertiveness that he had established.
 
-He remains a contested figure. To his critics, particularly within the [[Susian Liberal Party]] and associated with [[Ergagério Sienes]], Boňár represented the blurring of civil and military authority that marked the Continental Divide. A general who had never held civil office, he became president, served longer than any other, expanded the military and the federal state, and retained emergency measures that his critics held had outlasted their justification. The expansion of federal power over a constitutional order designed to limit it was, in this view, a departure from the principles on which the republic was founded.
+To his critics, particularly within the [[Susian Liberal Party]] and associated with [[Ergagério Sienes]], Boňár blurred civil and military authority during the Continental Divide. A general who had never held civil office, he became president, served longer than any other, expanded the military and the federal state, and retained emergency measures that his critics held had outlasted their justification. The expansion of federal power over a constitutional order designed to limit it was, in this view, a departure from the principles on which the republic was founded.
 
 Boňár's conception of Susia as the dominant civilization of the continent later resurfaced in the idea of Susia integrating its former adversaries into a liberal order, a development that took place after his presidency.
 
-Boňár was an influence on the later [[Modernism|modernist movement]], which drew on aspects of his approach to government, including long-horizon planning, the proposal of ten-year presidential terms, and state-directed economic development.
+The later [[Modernism|modernist movement]] drew on aspects of Boňár's approach to government, including long-horizon planning, the proposal of ten-year presidential terms, and state-directed economic development.
 
 %% TODO: Modernist adoption of ten-year terms, long-term planning, and dirigisme as influences from Boňár. Connection established this session; the modernist movement's own article should carry the full account. %%
 ### Miscellaneous

@@ -24,11 +24,11 @@ As of 2080, approximately 0.25% of the Susian population lives inside a FEZ. [[Y
 
 > *Main article: [[The Great Transition]] , [[Kolkovianism]]
 
-The FEZ concept has a contested intellectual genealogy. [[Yário Kolkov]], writing in the 1980s and 1990s, articulated a theory of competitive institutional pluralism in which corporations, traditional democratic governments, and other governance forms would coexist, compete for residents, and adapt or lose population. His framework treated institutional competition as the mechanism by which democracy could evolve rather than calcify. Kolkov never specified a blueprint for corporate governance zones, and he was explicit that competition, federal oversight, and easy exit were conditions without which his framework would collapse into corporate capture rather than institutional evolution.
+[[Yário Kolkov]], writing in the 1980s and 1990s, articulated a theory of competitive institutional pluralism in which corporations, traditional democratic governments, and other governance forms would coexist, compete for residents, and adapt or lose population. His framework treated institutional competition as the mechanism by which democracy could evolve rather than calcify. Kolkov never specified a blueprint for corporate governance zones, and he was explicit that competition, federal oversight, and easy exit were conditions without which his framework would collapse into corporate capture rather than institutional evolution.
 
-The [[Modernist Alliance]], which drove the constitutional convention of 2036 to 2038, formed around Kolkov's ideas but was not ideologically unified. Corporate modernists within the movement, backed by substantial lobbying from [[Troli Ustaras]] and [[Nayotai]], pressed for an interpretation of Kolkov's work that centered corporate FEZ governance as the primary form of institutional competition. The resulting constitutional text reflected this faction's influence. Kolkov himself, who died in 2011, had already identified that TU was stripping his framework of the oversight and exit provisions he considered essential.
+The [[Modernist Alliance]], which drove the constitutional convention of 2036 to 2038, formed around Kolkov's ideas but was not ideologically unified. Corporate modernists within the movement, backed by substantial lobbying from [[Troli Ustaras]] and [[Nayotai]], pressed for an interpretation of Kolkov's work that centered corporate FEZ governance as the primary form of institutional competition. The resulting constitutional text favored this faction's position. Kolkov himself, who died in 2011, had already identified that TU was stripping his framework of the oversight and exit provisions he considered essential.
 
-The FEZ system as adopted narrowed Kolkov's pluralist vision into a specifically corporate model. Whether it constitutes a valid implementation of competitive governance principles or a corporate co-optation of a philosophy that never endorsed it remains a genuine line of debate in Susian political theory.
+The FEZ system as adopted narrowed Kolkov's pluralist vision into a specifically corporate model. Whether this is faithful to Kolkov is treated in [[Yarnojte]].
 
 ## Creation process
 
@@ -46,7 +46,7 @@ FEZs are scarce by design with only a maximum of 12 being allowed constitutional
 
 > *Main articles: [[Yarnojte]], [[Secretariat of Efficiency]]*
 
-Inside a FEZ, the governing Yarnojte holds broad internal autonomy. It sets internal regulations, manages the built environment, provides services, and operates its own internal security. The corporate culture of the Yarnojte shapes the zone's character in practice: living in a [[Troli Ustaras]] FEZ is a substantially different experience from living in a [[Soites Group]] or [[Atompron]] zone.
+Inside a FEZ, the governing Yarnojte holds broad internal autonomy. It sets internal regulations, manages the built environment, provides services, and operates its own internal security. Life differs by Yarnojte: living in a [[Troli Ustaras]] FEZ is a substantially different experience from living in a [[Soites Group]] or [[Atompron]] zone.
 
 Federal constitutional minimums apply regardless of the Yarnojte's governance preferences. Residents retain freedom of speech, freedom of movement, the right to leave the zone at any time, and all other rights enumerated in the constitution. The Secretariat enforces these minimums and retains authority to suspend a FEZ's autonomy in a crisis or void the lease for non-compliance. The [[Federal Authority of Commerce and Competition]] (AFCC) retains jurisdiction over commerce law within FEZs.
 
@@ -54,7 +54,7 @@ States retain formal jurisdictional authority over FEZ territory. Certain state-
 
 ## Right to exit
 
-The right to leave a FEZ at any time, without penalty, is constitutionally protected and treated in Susian legal doctrine as the mechanism that makes voluntary participation meaningful. The dominant Modernist argument for the FEZ system rests on this provision: entry into a FEZ constitutes informed consent to that Yarnojte's governance model, and continued residence constitutes ongoing consent, precisely because departure is always available.
+The right to leave a FEZ at any time, without penalty, is constitutionally protected. Susian legal doctrine treats it as what makes participation voluntary. The dominant Modernist argument for the FEZ system rests on this provision: entry into a FEZ constitutes informed consent to that Yarnojte's governance model, and continued residence constitutes ongoing consent, precisely because departure is always available.
 
 Critics argue that this framing obscures the economic coercion involved. For workers whose skills are specifically sought by a single Yarnojte, or whose housing and healthcare are provided through the FEZ, the practical cost of exit is high enough that "voluntary" participation describes the legal structure rather than the lived experience. This critique is most frequently applied to the higher-clearance FEZs operated by [[Van Ritter]], where workers at the top security tiers face travel restrictions and family surveillance that make exit formally available but practically constrained.
 
@@ -66,11 +66,11 @@ Yarnojtes pay FEZ lease fees in [[Federal Reserve Unit|Federal Reserve Units]] (
 
 ## Scale and public perception
 
-The FEZ population is small relative to Susia as a whole. The zones are prominent in political discourse and cultural life substantially out of proportion to the number of people who live in them. For residents of the central states, contact with FEZ life is common: a significant share of Susians in [[Postia]], [[Dripia]], [[Sužielaj]], and [[Misocévia]] have worked in a FEZ at some point or have family members who have. In the southern states, particularly [[Orlítia]] and [[Vitrika]], the zones are more distant from daily experience, and both states have developed political cultures defined in part by their explicit rejection of the FEZ model.
+The FEZ population is small relative to Susia as a whole. For residents of the central states, contact with FEZ life is common: a significant share of Susians in [[Postia]], [[Dripia]], [[Sužielaj]], and [[Misocévia]] have worked in a FEZ at some point or have family members who have. In the southern states, particularly [[Orlítia]] and [[Vitrika]], the zones are more distant from daily experience, and neither state has a FEZ.
 
 The [[Coalition of State's Rights]] treats the FEZ system with consistent skepticism, viewing concentrated corporate authority over territory as incompatible with both state sovereignty and individual freedom. The [[Democratic-Federalist Party]] accepts the system while pressing for stronger labor protections and broader constitutional minimums within the zones. The [[Modernist Alliance]] treats the FEZ system as a foundational achievement of the Great Transition, pointing to economic productivity, infrastructure development, and technological advancement as validation of the model.
 
-At the cultural level, FEZs are a recurring subject of Susian popular media, treated alternately as aspirational, dystopian, or simply ordinary depending on the source. The saying "It's misocévian good" (mediocre) contrasts implicitly with FEZ standards; the slang term [[Ňotrídulij]] (lit. "servant of capital"), used to describe white-collar Yarnojte workers characterized by exceptional loyalty and long hours, reflects a degree of cultural ambivalence about what FEZ employment produces in the people who do it.
+At the cultural level, The saying "It's misocévian good" (mediocre) contrasts implicitly with FEZ standards; the slang term [[Ňotrídulij]] (lit. "servant of capital") describes white-collar Yarnojte workers characterized by exceptional loyalty and long hours.
 
 ## See Also
 

@@ -283,13 +283,13 @@ Most Susians practise [[Reformed Armotism]], which developed from the [[Armotism
 
 > *Main articles: [[Armadesh Versij]], [[Susian Exceptionalism]]*
 
-Three bodies of thought are taught in the civics curriculum and recur in political debate: Armadesh Versij's natural rights philosophy, set out in [[Architecture of Freedom]], which holds that rights are discovered by reason and exist without government recognition; Suizo Soites' pragmatic liberalism, which judges institutions by their results; and [[Yário Kolkov]]'s competitive governance theory, which holds that a political system needs competing forms of government to avoid calcifying. [[Susian Exceptionalism]], the belief that Susian institutions are a distinct historical achievement worth defending and spreading, draws on all three and on the Armotist reading of the settlement as a divinely guided refuge.
+Three bodies of thought are taught in the civics curriculum: Armadesh Versij's natural rights philosophy, set out in [[Architecture of Freedom]], which holds that rights are discovered by reason and exist without government recognition; Suizo Soites' pragmatic liberalism, which judges institutions by their results; and [[Yário Kolkov]]'s competitive governance theory, which holds that a political system needs competing forms of government to avoid calcifying. [[Susian Exceptionalism]], the belief that Susian institutions are a distinct historical achievement worth defending and spreading, draws on all three and on the Armotist reading of the settlement as a divinely guided refuge.
 
 ### Civic traditions
 
 > *Main articles: [[Sorzenko]], [[Hăjaven]], [[Cericeiro]]*
 
-[[Sorzenko|Sorzenkos]], civic shooting clubs dating from the settlement, remain active across Susia, most of all in rural areas and the eastern states. They provide firearms training and organize communal defense. Gun safety is part of the civics curriculum in every middle and high school. [[Hăjaven]], a federal holiday at the start of winter, began as a Sorzenko hunt followed by a shared meal; rural communities still hold the hunt, and urban households keep the dinner. The [[Cericeiro]] tradition of the frontier horsemen marks the regional identity of Misocévia, Sužielaj and Troli.
+[[Sorzenko|Sorzenkos]], civic shooting clubs dating from the settlement, remain active across Susia, most of all in rural areas and the eastern states. They provide firearms training and organize communal defense. Gun safety is part of the civics curriculum in every middle and high school. [[Hăjaven]], a federal holiday at the start of winter, began as a Sorzenko hunt followed by a shared meal; rural communities still hold the hunt, and urban households keep the dinner.
 
 ### Sport
 

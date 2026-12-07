@@ -60,7 +60,7 @@ Concentrated in low-income areas alongside the city's dockworkers and factory wo
 
 ## Organization and methods
 
-The movement operated on a castle doctrine principle: defense of homes, stores, and neighborhood perimeters, without pursuit or aggression beyond those boundaries. It did not affiliate with any political party or federation, and its leadership deliberately avoided public political statements. Members did not participate in strike actions or labor organizing, a choice that reflected both the community's anti-syndicalist orientation and a strategic effort to distance themselves from the associations that the native working class and state authorities attached to Confian immigrants.
+The movement operated on a castle doctrine principle: defense of homes, stores, and neighborhood perimeters, without pursuit or aggression beyond those boundaries. It did not affiliate with any political party or federation, and its leadership deliberately avoided public political statements. Members did not participate in strike actions or labor organizing. The community was anti-syndicalist, and the movement sought to distance itself from the associations that the native working class and state authorities attached to Confian immigrants.
 
 The movement maintained no formal relationship with the [[Pačese ro Virspruje|PrV]] or its paramilitary wing, the [[Knights of the Republic]], though both organizations were active in the same city during the same period. The PrV leadership regarded the movement with distant respect. The movement regarded Knight retaliations as escalatory and strategically counterproductive.
 
@@ -70,7 +70,7 @@ The movement maintained no formal relationship with the [[Pačese ro Virspruje|P
 
 On 30/09/1957, a veteran of the [[War of Confian Secession]] who lived in the movement's neighborhood disarmed a man who had drawn a pistol on governor [[Filevir Matri]] during the [[Versij Day]] address ([[Matri assassination attempt (1957)]]) in [[Nikuria]]. He was naturalized as a Susian citizen in 1959 and later received the [[Order of the First Guard of the Republic]], its first recipient born outside Susia.
 
-During the [[New Duloc riot (1958)]], the movement's military discipline and the combat experience of its membership produced outcomes distinct from the rest of the city. While surrounding neighborhoods suffered sustained looting and arson over several days, the movement's defended blocks held. Casualties among the Confian community were significantly lower than in comparable areas. The contrast was visible and documented when the [[Postian National Guard]] arrived to restore order.
+During the [[New Duloc riot (1958)]], the movement's military discipline and the combat experience of its membership produced outcomes distinct from the rest of the city. While surrounding neighborhoods suffered sustained looting and arson over several days, the movement's defended blocks held. Casualties among the Confian community were significantly lower than in comparable areas. The contrast was documented when the [[Postian National Guard]] arrived to restore order.
 
 The performance did not translate into political protection. [[Filevir Matri|Matri's]] subsequent crackdown under the state of emergency swept the movement into its surveillance and arrest operations alongside syndicalist organizations, despite its explicitly non-political character and its record during the riot.
 

@@ -48,9 +48,9 @@ Two [[White Stork Party]] officials standing near the podium and the security of
 
 ## Aftermath
 
-Matri's recovery was prolonged, and the abdominal wound had lasting physical consequences he managed privately for the remainder of his life. Because Tečlan was killed at the scene, there was no trial and no public account of his reasoning. The narrative of the attack was shaped substantially by Matri and the subsequent investigation, and it served to validate the anti-syndicalist crackdown of the [[Ant wars]] in public memory.
+Matri's recovery was prolonged, and the abdominal wound had lasting physical consequences he managed privately for the remainder of his life. Because Tečlan was killed at the scene, there was no trial and no public account of his reasoning. The narrative of the attack was shaped substantially by Matri and the subsequent investigation, and it was used to justify the anti-syndicalist crackdown of the [[Ant wars]].
 
-The attack strengthened Matri's political standing. Surviving a recorded assassination attempt by an anarchist consolidated his anti-syndicalist credentials and contributed to the trajectory that carried him to the Senate, the office of [[Secretary of Justice]], the vice presidency under [[Čalsor Boňár]], and ultimately the presidency. The footage of the attack remained in circulation for decades.
+The attack strengthened Matri's political standing. Surviving a recorded assassination attempt by an anarchist consolidated his anti-syndicalist credentials. He later served in the Senate, as [[Secretary of Justice]], as vice president under [[Čalsor Boňár]] and as president. The footage of the attack remained in circulation for decades.
 
 ## See also
 

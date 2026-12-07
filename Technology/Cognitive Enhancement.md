@@ -14,7 +14,7 @@ tags:
   - economy/corporate
 type: technology
 ---
-**Cognitive enhancement** refers to a set of medical technologies and procedures developed in [[Susia]] that modify neural pathways to improve cognitive function, including memory, focus, learning capacity, and specific skill acquisition. First developed in the 2030s through a partnership between the [[Soites Group]] and [[Troli Ustaras]] (TU), cognitive enhancement became commercially available in the 2060s and has since become one of the most significant technological and social developments in Susian society.
+**Cognitive enhancement** refers to a set of medical technologies and procedures developed in [[Susia]] that modify neural pathways to improve cognitive function, including memory, focus, learning capacity, and specific skill acquisition. First developed in the 2030s through a partnership between the [[Soites Group]] and [[Troli Ustaras]] (TU), cognitive enhancement became commercially available in the 2060s.
 
 As of the 2080s, approximately 17% of the Susian population has undergone cognitive enhancement procedures, though adoption rates vary significantly across [[Free Economic Zone|Free Economic Zones]](FEZs), ranging from 98% in the [[Susian Innovation Center]] to 16% in independent Susia.
 
@@ -51,7 +51,7 @@ During this period, a growing black market emerged as individuals sought enhance
 
 ### Cognitive Rights Act (2061)
 
-The [[Cognitive Rights Act of 2061]] fundamentally transformed the legal and social landscape of cognitive enhancement in Susia. The legislation established several key principles:
+The [[Cognitive Rights Act of 2061]] established several principles for cognitive enhancement in Susia:
 
 **Core Rights:**
 - Right to cognitive autonomy (protection from forced enhancement)
@@ -71,7 +71,7 @@ The [[Cognitive Rights Act of 2061]] fundamentally transformed the legal and soc
 - One quarter Rule limiting Sanctuary Zone designations to 25% of a state's counties
 - Prohibition on state-level bans of enhancement clinics or procedures
 
-The Act represented an attempt to manage the rapid adoption of enhancement technology while protecting both individual autonomy and community cohesion.
+The Act was meant to regulate the adoption of enhancement technology while protecting individual autonomy and community cohesion.
 
 ### Enhancement Revolution (2060s-2090s)
 
@@ -143,7 +143,7 @@ The early federal program (2040-2046) resulted in 9 deaths, 23 cases of permanen
 
 ## Long-Term Effects
 
-The long-term effects of cognitive enhancement remain a subject of ongoing research and debate. Independent research suggests potential long-term effects on personality, mood, emotional attachment, and sense of self. Troli Ustaras contests these findings, while Lischev-Verene has suggested that any long-term effects may be reversible, though scientific consensus has not been reached on either position.
+Independent research suggests potential long-term effects on personality, mood, emotional attachment, and sense of self. Troli Ustaras contests these findings, while Lischev-Verene has suggested that any long-term effects may be reversible, though scientific consensus has not been reached on either position.
 
 The most extensive data on long-term effects comes from early prototype testers in the 2030s, particularly participants in the Soites Experimenter Program. However, this data is considered methodologically limited, as these individuals lived under significantly different circumstances than current enhanced individuals, and the research was discontinued following the 2049 scandal. Many early experimenters either relocated to Velúria or are believed to have died by suicide.
 
@@ -167,7 +167,7 @@ As of 2085, cognitive enhancement adoption varies dramatically across Susian soc
 
 ### Economic Effects
 
-Enhanced individuals earn between 200% and 300% more than unenhanced individuals performing similar work, creating significant economic stratification. This wage differential has become a central element in political debates about enhancement policy and has contributed to economic pressure on unenhanced workers to undergo enhancement procedures despite legal protections against coercion.
+Enhanced individuals earn between 200% and 300% more than unenhanced individuals performing similar work, creating significant economic stratification. This wage differential adds to the economic pressure on unenhanced workers to undergo enhancement procedures despite legal protections against coercion.
 
 ### Social Stratification
 
@@ -175,7 +175,7 @@ The disparity in enhancement rates and economic outcomes has created distinct so
 
 ## Political Debates
 
-Cognitive enhancement represents one of the most significant political divisions in contemporary Susian society, with major political parties advocating substantially different approaches:
+Major political parties advocate substantially different approaches to cognitive enhancement:
 
 ### Enhancement Subsidies
 
@@ -221,11 +221,11 @@ Lischev-Verene maintains a philosophical position emphasizing biological approac
 Federal regulations require Troli Ustaras and Lischev-Verene to cooperate on enhancement technology under threat of forfeiture of other contracts. The companies maintain cross-licensing agreements for relevant patents. Despite the mandated partnership, the relationship is characterized by significant tensions, including aggressive recruitment of each other's researchers and competing academic publications challenging each other's philosophical approaches.
 ### Soites Group
 
-The [[Soites Group]]'s early [[Soites Experimenter Program|Experimenter Program]] provided the foundational behavioral research that led to the development of enhancement technology. While not directly involved in current enhancement procedures, the company's historical role remains significant. The early experimenters who participated in prototype testing during the 2030s faced significant health risks, and many experienced adverse outcomes following the termination of the program.
+The [[Soites Group]]'s early [[Soites Experimenter Program|Experimenter Program]] provided the foundational behavioral research that led to the development of enhancement technology. The company is not directly involved in current enhancement procedures. The early experimenters who participated in prototype testing during the 2030s faced significant health risks, and many experienced adverse outcomes following the termination of the program.
 
 ## Future Directions
 
-As of the 2090s, cognitive enhancement technology continues to advance, with research ongoing into more sophisticated forms of cognitive modification. Experimental work on consciousness transfer and collective minds has not yet achieved practical implementation. The long-term trajectory of enhancement adoption, the resolution of uncertainties regarding long-term effects, and the evolution of social and political responses to cognitive diversity remain subjects of ongoing debate and research.
+As of 2088, cognitive enhancement technology continues to advance, with research ongoing into more sophisticated forms of cognitive modification. Experimental work on consciousness transfer and collective minds has not yet achieved practical implementation.
 
 ## See Also
 

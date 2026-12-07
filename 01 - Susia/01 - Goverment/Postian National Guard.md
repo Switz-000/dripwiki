@@ -40,7 +40,7 @@ The **Postian National Guard** is the [[National Guard]] of the state of [[Posti
 
 ## History
 
-The Postian National Guard exists within the framework of the Susian [[National Guard]] system, which ties state militia capacity to the republic's founding institutions and the constitutional [[Right to rebel|right to rebel]]. Its most significant early deployment came during the [[Ant wars]] of 1954 to 1959, the period of eossaj violence centered on [[Postia|Postia's]] industrial cities.
+The Postian National Guard exists within the framework of the Susian [[National Guard]] system. It was deployed during the [[Ant wars]] of 1954 to 1959, the period of eossaj violence centered on [[Postia|Postia's]] industrial cities.
 
 During the [[New Duloc riot (1958)]], [[Filevir Matri]] activated the Guard after police containment of the riot collapsed. The Guard deployed across [[New Duloc]] and parts of [[Duolij]], enforcing the curfews and state of emergency Matri declared. Following the [[Supreme Court of Susia|Supreme Court]] ruling that dissolved the eossajs, the Guard was central to the crackdown that ended the eossaj period.
 
@@ -58,7 +58,7 @@ As with the national [[National Guard]] system, service in the Postian Guard dra
 
 ## Controversies
 
-The Guard's role during the [[Ant wars]] is the central point of contention in its early history. Because the [[White Stork Party]] maintained no eossaj of its own, the Guard functioned in practice as the governing party's instrument of force. Critics of [[Filevir Matri]] held that his activation of the Guard, and his use of it during the post-ruling crackdown, applied state power selectively against political rivals while the party that controlled it remained formally outside the street violence of the period.
+Because the [[White Stork Party]] maintained no eossaj of its own, the Guard functioned in practice as the governing party's instrument of force. Critics of [[Filevir Matri]] held that his activation of the Guard, and his use of it during the post-ruling crackdown, applied state power selectively against political rivals while the party that controlled it remained formally outside the street violence of the period.
 
 ## See Also
 

@@ -34,7 +34,7 @@ Versij held that citizens retain the right to overthrow a government that system
 
 The constitution permits citizens to take up arms to resist a government that systematically violates the natural rights it recognizes, including freedom of speech, the right to self-defense, the right to own and use property, and the right to life. It confers a right and imposes no obligation.
 
-The provision sits alongside the constitutional protection of open and concealed carry. Susian constitutional scholars regard the combination of these protections, [[Military Service in Susia|mandatory military service]] and the Sorzenko system as making the right practically credible rather than symbolic, since organized militia capacity exists at the level of the civilian population.
+The provision sits alongside the constitutional protection of open and concealed carry. Together with [[Military Service in Susia|mandatory military service]] and the Sorzenko system, these protections mean that organized militia capacity exists at the level of the civilian population.
 
 ## Civic reading
 

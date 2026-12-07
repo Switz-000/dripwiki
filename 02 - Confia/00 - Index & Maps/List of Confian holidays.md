@@ -14,7 +14,7 @@ meta:
 ---
 ## National holidays:
 
-**[[Confian National Day]]**: Celebrates the fall of the Confian Fort and the beginning of the [[War of Confian Secession]]. The single most important Confian holiday. All businesses, schools and non-essential services close down, and thousands travel to [[Imgospalje]] for the yearly parade. 21/08.
+**[[Confian National Day]]**: Celebrates the fall of the Confian Fort and the beginning of the [[War of Confian Secession]]. The main national holiday. All businesses, schools and non-essential services close down, and thousands travel to [[Imgospalje]] for the yearly parade. 21/08.
 **[[Saint Mantichev Day]]**: Celebrates the birthday of [[Saint Emperor Mantichev]]. Shared with formerly Dripstanian countries. 08/06.
 **[[Veteran’s Day]]**: Commemorates the lives of those who fell in the [[Continental War]]. Shared with [[Susia]].
 **[[National Democracy Day]]**: Celebrates the [[List of Confian elections#1977 Confian general election|1977 Confian elections]], the first fully democratic elections in the country's history. Replaced [[Revolution Day]].

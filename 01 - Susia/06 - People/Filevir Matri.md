@@ -213,7 +213,7 @@ After the death of [[Čalsor Boňár]] in 1983, Matri assumed the presidency bec
 
 ### Confian diplomatic groundwork
 
-Beginning in 1985, Matri opened diplomatic contact with [[Confia]]'s government under [[Boris Serec]], with the aim of establishing economic normalization between the two countries. The negotiations were conducted largely out of public view, through trade officials and legal representatives, and produced no signed agreement during his term. The framework developed during this period contributed to the [[Lasman Economic Initiative]], signed in 2000 under a subsequent administration.
+Beginning in 1985, Matri opened diplomatic contact with [[Confia]]'s government under [[Boris Serec]], with the aim of establishing economic normalization between the two countries. The negotiations were conducted largely out of public view, through trade officials and legal representatives, and produced no signed agreement during his term. The [[Lasman Economic Initiative]], signed in 2000 under a subsequent administration, built on the framework developed during this period.
 
 Matri met Serec at the [[Presidential Palace (Soiteslaj)|presidential palace]] on at least one occasion during this period.
 
@@ -233,7 +233,7 @@ Matri lost the 1986 presidential election to [[Filňar Čantij]] and returned to
 
 ## Legacy
 
-Matri's political reputation has been shaped in part by the difficulty of assessing his record in isolation from the administrations that surrounded him. His early Confian diplomacy is infrequently credited in public memory despite its contribution to the [[Lasman Economic Initiative|Lasman Initiative]]. The [[Ditanian Intervention]] is generally recalled as inconclusive. His anti-syndicalist tenure in [[Postia]] remains contested in assessments of his overall record.
+His early Confian diplomacy, which prepared the [[Lasman Economic Initiative|Lasman Initiative]], is rarely credited in public memory. The [[Ditanian Intervention]] is generally recalled as inconclusive.
 
 He is consistently cited as a practitioner of the [[Lobster table|lobster table]] style of politics, conducting his political work through private meals and informal arrangements rather than floor advocacy or public argument.
 

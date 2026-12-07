@@ -62,7 +62,7 @@ The [[Free Economic Zone]] system was added to the constitution in 2041, three y
 
 Soites publicly supported the construction of the [[Kolkov line]] and contributed to its funding, building and retaining ownership of the line's FFTZ station. The line's opening in 2061 placed the FFTZ within commuting range of [[Duolij]] and [[Neoveli]], and FFTZ business tripled in the years that followed. Rides on the line are free for [[SoitesCard]] holders under an agreement between Soites and the line's operator.
 
-By 2070, approximately 58.2 million people visited the FFTZ annually and 37% of Susian adults carried a SoitesCard. The company has faced continuing scrutiny over its data collection practices, its financial services operations, and the Experimenter Program.
+By 2070, approximately 58.2 million people visited the FFTZ annually and 37% of Susian adults carried a SoitesCard.
 
 ## Operations
 
@@ -80,7 +80,7 @@ Soites operates one FEZ, the Soites Federal Free Trade Zone in Postia, which ser
 
 ## Corporate Culture
 
-Soites positions itself against the paternalism of other Yarnojtes under the motto "Your life, Your way," presenting its services as expansions of consumer choice rather than guidance. Company marketing states: "In a world where everyone tells you how to be, think, and do, we at Soites believe that you're foremost, an adult. We give you the options, you decide." In contrast to the exclusivity cultivated by [[Troli Ustaras]] and [[Van Ritter]], Soites emphasizes mass accessibility, a positioning reflected in the open class mixing of the FFTZ's central cafeteria.
+Soites positions itself against the paternalism of other Yarnojtes under the motto "Your life, Your way," presenting its services as expansions of consumer choice rather than guidance. Company marketing states: "In a world where everyone tells you how to be, think, and do, we at Soites believe that you're foremost, an adult. We give you the options, you decide." In contrast to the exclusivity cultivated by [[Troli Ustaras]] and [[Van Ritter]], Soites emphasizes mass accessibility.
 
 All Soites retail locations are scented with the company's signature tangerine fragrance.
 

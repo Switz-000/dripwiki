@@ -22,7 +22,7 @@ A **Yarnojte** is a corporation granted strategic status by the [[Susian Federal
 
 > *Main article: [[The Great Transition]]*
 
-The Yarnojte system emerged from the constitutional reforms of 2036 to 2038 and the amendment of 2041, but its relationship to its supposed intellectual foundation is contested and substantially distorted.
+The Yarnojte system emerged from the constitutional reforms of 2036 to 2038 and the amendment of 2041.
 
 ### Kolkov's Philosophy
 
@@ -44,7 +44,7 @@ Major corporations, particularly [[Troli Ustaras]] and [[Nayotai]], had actively
 
 The Yarnojte system as adopted in 2041 was the product of negotiation between these competing factions, further compromised by the practical demands of constitutional consensus. The result bore a recognizable family resemblance to Kolkov's ideas: institutional competition, structured autonomy, oversight mechanisms, and easy exit. But the system narrowed his pluralist vision considerably, centering corporate FEZ governance as the primary alternative model rather than one among many. The competition, oversight, and exit provisions Kolkov considered non-negotiable were present in the final text but diluted from what more reform-oriented factions had proposed.
 
-Whether the Yarnojte system represents a reasonable implementation of competitive governance principles or a corporate co-optation of a philosophy that never endorsed it remains a subject of genuine debate in Susian political theory.
+Whether the Yarnojte system represents a reasonable implementation of competitive governance principles or a corporate co-optation of a philosophy that never endorsed it is disputed.
 
 ## Requirements for Status
 
@@ -110,7 +110,7 @@ Susian attitudes toward Yarnojtes vary substantially by state and political alig
 
 At a cultural level, each Yarnojte carries a distinct public image. [[Troli Ustaras]] is associated with elite technocratic ambition and a cult-like corporate culture. [[Soites Group]] is seen as populist and omnipresent. [[Nayotai]] is respected for reliability and distrusted for its treatment of workers. [[Van Ritter]] commands a mixture of patriotic respect and wariness about its security apparatus. [[Lischev-Verene]] is admired for its medical achievements and regarded with unease for its surveillance model. [[Atompron]] is the most invisible of the Yarnojtes to most Susians, essential to everything and rarely thought about.
 
-States without FEZs, particularly [[Orlítia]] and [[Vitrika]], have developed political cultures explicitly defined by their rejection of the Yarnojte model, viewing FEZ-free status as a point of identity rather than merely an economic choice.
+[[Orlítia]] and [[Vitrika]] are among the states without FEZs.
 
 ## See Also
 

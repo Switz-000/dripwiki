@@ -75,11 +75,11 @@ The concentration of effective political power in a small group, typically defin
 
 ### Corporatocracy
 
-The position that corporations are legitimate governance actors with territorial authority. The Susian FEZ system is its partial institutional expression; critics apply the label pejoratively to the same arrangement. The [[Modernist Alliance]]'s corporate modernist faction reads [[Yário Kolkov|Kolkov's]] work as justification for expanded corporate autonomy, though whether this represents a faithful reading is contested.
+The position that corporations are legitimate governance actors with territorial authority. The Susian FEZ system is its partial institutional expression; critics apply the label pejoratively to the same arrangement. The [[Modernist Alliance]]'s corporate modernist faction reads [[Yário Kolkov|Kolkov's]] work as justification for expanded corporate autonomy; see [[Yarnojte]].
 
 ### Republicanism
 
-Government as a public trust, not the property of any faction, class, or dynasty. The foundational constitutional commitment of Susia since 1954 and of post-war Confia since 1977.
+Government as a public trust, not the property of any faction, class, or dynasty. A constitutional commitment of Susia since 1954 and of post-war Confia since 1977.
 
 ### Constitutionalism
 
@@ -139,11 +139,11 @@ _(Historical)_ The position that national economic strength depends on accumulat
 
 ### Fiscal Conservatism
 
-The position that long-term sustainability of public finances requires restraint on debt and deficits. Associated in Confia with the [[Senjap Kunsekowić|Kunsekowić]] government's stabilization program following the Roškoša failures. In Susia, inflation reached 32% in 1977 during the Continental War after the government printed money to finance the conflict and never re-established the gold standard, making fiscal discipline a recurring theme in Susian economic debate.
+The position that long-term sustainability of public finances requires restraint on debt and deficits. Associated in Confia with the [[Senjap Kunsekowić|Kunsekowić]] government's stabilization program following the Roškoša failures. In Susia, inflation reached 32% in 1977 during the Continental War after the government printed money to finance the conflict and never re-established the gold standard.
 
 ### Industrialism
 
-The position that industrial production is the foundation of national wealth, power, and social progress, and that policy should actively promote it. Distinct from developmentalism in that it does not require state leadership; private industrial expansion is equally acceptable. The background economic assumption of the Dripstanian Empire and of most Dripstanian states through the new century.
+The position that industrial production is the foundation of national wealth, power, and social progress, and that policy should actively promote it. Distinct from developmentalism in that it does not require state leadership; private industrial expansion is equally acceptable. The prevailing economic view of the Dripstanian Empire and of most Dripstanian states through the new century.
 
 ### Dirigisme
 
@@ -177,7 +177,7 @@ Worker ownership and management of the means of production through syndicates. T
 
 ### Anti-Syndicalism
 
-The position that syndicalist governance and economics represent a fundamental threat to individual liberty and economic prosperity, and should be opposed both domestically and abroad. The defining foreign policy orientation of Susia during the [[Continental Divide]] (1956–1977), when syndicalism spreading across the continent was treated as an existential threat. Domestically, the stance justified the [[MAGEN act]] of 1975, which restricted left-wing parties, and the [[Federal Loyalty Act]]. Present as an explicit ideology of Susian conservative parties such as the [[White Stork Party]] and historically across the [[Susian Democratic Union]]. The stance lost its primary target after the [[Continental War]] but its institutional legacy, including the [[ODDN]], the [[Frumentarze]]'s expanded powers, and the [[Fortress complex]] orientation, persisted well beyond the conflict.
+The position that syndicalist governance and economics represent a fundamental threat to individual liberty and economic prosperity, and should be opposed both domestically and abroad. The foreign policy orientation of Susia during the [[Continental Divide]] (1956–1977), when syndicalism spreading across the continent was treated as an existential threat. Domestically, the stance justified the [[MAGEN act]] of 1975, which restricted left-wing parties, and the [[Federal Loyalty Act]]. Present as an explicit ideology of Susian conservative parties such as the [[White Stork Party]] and historically across the [[Susian Democratic Union]]. The stance lost its primary target after the [[Continental War]].
 
 ### Cooperativism
 
@@ -230,7 +230,7 @@ Explicit rejection of modernity in favor of pre-industrial or pre-republican soc
 
 ### Communitarianism
 
-Priority of community bonds and collective obligation over individual autonomy. A common undercurrent in Sorzenko culture and Cericeiro identity in Susia; also present in the glysan tradition of [[Kamino]].
+Priority of community bonds and collective obligation over individual autonomy. Present in Sorzenko culture and Cericeiro identity in Susia; also present in the glysan tradition of [[Kamino]].
 
 ### Individualism
 
@@ -254,7 +254,7 @@ The expectation that minority communities adopt the dominant national culture ov
 
 ### Tekur Integrationism
 
-_(Susia-specific)_ Full civic and legal integration of the [[Tekur]] people into Susian society on equal terms. Achieved formally by 1997 under the [[Reconciliation Act]]; the debate has since shifted to the pace and depth of economic integration. The delay between 1954 and 1997, which followed from [[Suizo Soites|Soites']] concession to the northern states of [[Nessel]] and [[New Celiolaj]] at the founding, is the subject of significant historical debate. See [[Tekur Susians]].
+_(Susia-specific)_ Full civic and legal integration of the [[Tekur]] people into Susian society on equal terms. Achieved formally by 1997 under the [[Reconciliation Act]]; Tekur politics since has centred on the pace and depth of economic integration. The delay between 1954 and 1997, which followed from [[Suizo Soites|Soites']] concession to the northern states of [[Nessel]] and [[New Celiolaj]] at the founding, is debated by historians. See [[Tekur Susians]].
 
 ### Tekur Separatism
 
@@ -310,7 +310,7 @@ _(Susia-specific)_ The position that Susia represents a superior form of civiliz
 
 > _Main article: [[Democratic evangelism]]_
 
-_(Susia-specific)_ The position that Susia has a moral duty to actively spread democracy and liberal values beyond its borders, through support for pro-democracy movements, conditional aid, and where necessary regime change. Rooted in [[Susian Exceptionalism|Susian exceptionalist]] ideology and the Versijian argument that natural rights are universal and their denial abroad is a wrong Susia has standing to address. Evolved from anti-syndicalist interventionism during the [[Continental Divide]], when Susia funded opposition movements, ran covert operations, and organized the [[ODDN]] in 1961 as the vehicle for its anti-syndicalist alliance. The [[Continental War]] (1975–1977) was the most direct expression. In the Ashgerad era, the stance operates primarily through softer instruments: funding civil society organizations, conditioning trade agreements on governance reforms, and maintaining the ODDN as a demonstration that the democratic model produces stable alliances. The [[Frumentarze]]'s [[Foreign Operations Division]] runs covert support programs for democratic movements in states where Ashgeradi influence is growing. Retains support across most of the Susian spectrum, though interventionist and cautious wings disagree on its scope. Sits in tension with the [[Fortress complex]], which orients toward defense rather than expansion.
+_(Susia-specific)_ The position that Susia has a moral duty to actively spread democracy and liberal values beyond its borders, through support for pro-democracy movements, conditional aid, and where necessary regime change. Rooted in [[Susian Exceptionalism|Susian exceptionalist]] ideology and the Versijian argument that natural rights are universal and their denial abroad is a wrong Susia has standing to address. Evolved from anti-syndicalist interventionism during the [[Continental Divide]], when Susia funded opposition movements, ran covert operations, and organized the [[ODDN]] in 1961 as the vehicle for its anti-syndicalist alliance. It was applied by force in the [[Continental War]] (1975–1977). In the Ashgerad era, the stance operates primarily through softer instruments: funding civil society organizations, conditioning trade agreements on governance reforms, and maintaining the ODDN as a demonstration that the democratic model produces stable alliances. The [[Frumentarze]]'s [[Foreign Operations Division]] runs covert support programs for democratic movements in states where Ashgeradi influence is growing. Retains support across most of the Susian spectrum, though interventionist and cautious wings disagree on its scope. Sits in tension with the [[Fortress complex]], which orients toward defense rather than expansion.
 
 ### Reconciliationism
 
@@ -338,7 +338,7 @@ The position that a nation should actively involve itself in the affairs of othe
 
 ### Colonialism
 
-_(Historical)_ The position that a nation has the right or duty to extend authority over foreign territories and peoples, governing them as subjects rather than citizens. The foundational foreign policy of the Dripstanian Empire; the institutional logic behind the General Governments of Confia and Kamino.
+_(Historical)_ The position that a nation has the right or duty to extend authority over foreign territories and peoples, governing them as subjects rather than citizens. The foreign policy of the Dripstanian Empire; the institutional logic behind the General Governments of Confia and Kamino.
 
 ### Neo-Colonialism
 

@@ -14,11 +14,11 @@ meta:
   image:
 ---
 
-**Sacoitism** is a religion originating on the continent of [[Gaiyan]], centered on the worship of [[Sacoites]], whom its adherents regard as the supreme being and creator of the universe. Its core doctrine holds that consciousness is neither created nor destroyed but transformed continuously through the [[Cycle of Souls]], a process overseen by Sacoites and administered by four subordinate divinities. Sacoitism served as the state religion of the [[Kingdom of Duloc]] and provided the theological foundation for its theocratic monarchy. It is the parent tradition from which [[Armotism]] emerged following the [[Armotist Revolution]].
+**Sacoitism** is a religion originating on the continent of [[Gaiyan]], centered on the worship of [[Sacoites]], whom its adherents regard as the supreme being and creator of the universe. Its core doctrine holds that consciousness is neither created nor destroyed but transformed continuously through the [[Cycle of Souls]], a process overseen by Sacoites and administered by four subordinate divinities. Sacoitism served as the state religion of the [[Kingdom of Duloc]] and the basis of its theocratic monarchy. It is the parent tradition from which [[Armotism]] emerged following the [[Armotist Revolution]].
 
 ### Origins
 
-The origins of Sacoitism are traced to the prophet [[Olod]], a commoner from the [[Kingdom of Duloc]] on the continent of [[Gaiyan]]. According to the [[Ladan]], Sacoitism's primary scripture, Olod received a vision in which [[Sacoites]] transported him to [[Zion]], the divine realm, and charged him with spreading Sacoites' word throughout Duloc and restoring the kingdom to righteousness. Olod descended from Zion and transcribed the laws and teachings he had received, establishing the doctrinal foundation of the religion.
+The origins of Sacoitism are traced to the prophet [[Olod]], a commoner from the [[Kingdom of Duloc]] on the continent of [[Gaiyan]]. According to the [[Ladan]], Sacoitism's primary scripture, Olod received a vision in which [[Sacoites]] transported him to [[Zion]], the divine realm, and charged him with spreading Sacoites' word throughout Duloc and restoring the kingdom to righteousness. Olod descended from Zion and transcribed the laws and teachings he had received.
 
 The Ladan does not record a precise date for Olod's vision. Sacoitism subsequently became the dominant religion of Duloc and the theological basis for its system of government, in which the monarch ruled as Sacoites' representative on the world. 
 ### Scripture
@@ -31,7 +31,7 @@ The Caput ro Sacoites contains the foundational theological claims of the religi
 
 The Caput ro Armotos, which records the life and teachings of [[Armotos]] and culminates in his sacrifice and confrontation with Sacoites in Zion, is not recognized as canonical within Sacoitism. The Caput ro Zion, which describes the end of the world, is accepted as canonical in its Sacoitist recension, in which Sacoites governs the final judgment. Sacoitism does not recognize the Armotist recension of the Caput ro Zion, in which that role is attributed to Armotos.
 
-The relationship between the Sacoitist and Armotist versions of the Ladan is a point of ongoing doctrinal dispute between the two traditions. Sacoitism holds that the Armotist books represent a corruption of the original scripture rather than a legitimate continuation of it.
+The relationship between the Sacoitist and Armotist versions of the Ladan is disputed: Sacoitism holds that the Armotist books represent a corruption of the original scripture rather than a legitimate continuation of it.
 ### Theology
 
 #### Sacoites
@@ -86,7 +86,7 @@ Armotos fled Duloc following the announcement of a new king whose selection he o
 
 With the support of Racpalia's government, Armotos led a armed revolt against Duloc. The revolution was suppressed by the Knights of Olod. Armotos performed a sacrificial ritual and is held by Armotist tradition to have fought Sacoites in Zion, winning safe passage for his surviving followers to the continent of [[Dripstan]]. Sacoitism does not recognize this account.
 
-The departure of the Armotist refugees marked the effective end of organized Armotist presence on Gaiyan and the beginning of the tradition's development on Dripstan. %% TODO: the status of Sacoitism on Gaiyan following the revolution and in the contemporary period is not established in available sources %%
+After the departure of the Armotist refugees, organized Armotism effectively ceased on Gaiyan and continued on Dripstan. %% TODO: the status of Sacoitism on Gaiyan following the revolution and in the contemporary period is not established in available sources %%
 ### See Also
 
 - [[Armotism]]
