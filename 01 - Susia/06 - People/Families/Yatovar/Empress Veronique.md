@@ -182,9 +182,9 @@ The reform was received favourably across most of the population and particularl
 
 > *Main article: [[Babalist Revolt]]*
 
-The Babalists treated the Senate reform as an attack on the imperial structure, which they held to have been ordained by the Spirit of [[Armotism|Armotos]]. In 1750 they raised an armed revolt to depose Veronique in favour of Babal. Around 2,000 rebels occupied [[Kloshijie]], in [[Nessel]], and took the daughter of the Marquis of Kloshijie hostage.
+The Babalists treated the Senate reform as an attack on the imperial structure, which they held to have been ordained by the Spirit of [[Armotism|Armotos]]. In 1750 they raised an armed revolt to depose Veronique in favour of Babal. Around 2,000 rebels occupied [[Hortei]], in [[Dripia]], and took the daughter of the Marquis of Hortei hostage.
 
-Veronique ordered the recruitment of peasants across the captaincies and assembled an army of more than 50,000 men, a force without precedent on the continent. The mobilization took eight months. The rebels laid down their arms when the army entered Kloshijie. Veronique ordered her soldiers to fire on anyone wearing the green hoods of the Babalists, and 680 men were killed on the first day. A week of searching the city produced 387 further captives, who were promised amnesty and land on the island of [[Povebe]] and directed onto a barge bound for it.
+Veronique ordered the recruitment of peasants across the captaincies and assembled an army of more than 50,000 men, a force without precedent on the continent. The mobilization took eight months. The rebels laid down their arms when the army entered Hortei. Veronique ordered her soldiers to fire on anyone wearing the green hoods of the Babalists, and 680 men were killed on the first day. A week of searching the city produced 387 further captives, who were promised amnesty and land on the island of [[Povebe]] and directed onto a barge bound for it.
 
 Povebe did not exist. When the barge lay roughly 100 meters off the port of [[Duolij]], Veronique ordered the shore batteries to fire incendiary shot into it. None aboard survived. Accounts record the assembled crowd cheering as the barge burned.
 

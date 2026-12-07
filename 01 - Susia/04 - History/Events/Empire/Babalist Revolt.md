@@ -3,7 +3,8 @@ type: event
 date_end: 1750
 date_start: 1750
 location:
-  - "[[Nessel]]"
+  - "[[Hortei]]"
+  - "[[Dripia]]"
 rebellious_participants:
   - Babalist pretenders
 legalist_participants:

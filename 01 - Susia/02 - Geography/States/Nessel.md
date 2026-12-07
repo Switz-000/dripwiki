@@ -8,6 +8,7 @@ capital: "[[Kloshijie]]"
 largest_city: "[[Kloshijie]]"
 cities:
   - "[[Kloshijie]]"
+  - "[[Olodkeslaj]]"
 population_2080: 8300000
 population_2000:
 population_1970:
@@ -100,6 +101,7 @@ Nessel is characterized by conservatism, religiosity and skepticism of [[Free Ec
 - [[Tekur Susians]]
 - [[Sorzenko]]
 - [[Coalition of State's Rights]]
+- [[Politics in Nessel]]
 - [[List of political positions]]
 
 %% FLAGS:
