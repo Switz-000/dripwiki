@@ -34,5 +34,11 @@ yarnojtes_fez:
   - "[[Lischev-Verene]]"
   - "[[Nayotai]]"
 ---
-Druing the mid 1800s, Suzielaj had a diamond rush on its western part bordering postia. TODO
+## History
+
+%% TODO: expand. %%
+
+During the mid-1800s, Sužielaj had a diamond rush in its western part, bordering [[Postia]].
+
+The state had coal and iron fields, worked by miners who were members of [[Sorzenko|Sorzenkos]]. The [[Sužielaj State Police]] was formed during the imperial era to suppress the armed labor movements in those fields.
 

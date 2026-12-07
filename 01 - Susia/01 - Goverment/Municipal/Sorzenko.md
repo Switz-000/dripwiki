@@ -2,79 +2,98 @@
 type: institution
 aliases:
   - Sorzenkos
+summary: Susian civic shooting club combining firearms training, communal defense and social functions. Sorzenkos predate the Empire, organize the Hăjaven hunt and are strongest in the eastern states.
+nature: Civic association
+era:
+  - settlement
+  - imperial-era
+  - liberal-revolts
+  - republican-era
+  - techno-federative-era
+meta:
+  stub: false
+  verified: false
+  image: null
 tags:
   - culture/firearms
   - culture/tradition
   - politics/governance
 ---
-A **Sorzenko** is a civic shooting club in [[Susia]], combining firearms training, communal defense, recreational shooting, and social functions under a single institution. Sorzenkos are among the oldest continuous civic institutions in Susian history, predating the [[Dripstanian Empire|Empire]] itself, and remain active throughout the country as of 2080. They are particularly prevalent in rural areas, smaller towns, and the eastern states of [[Misocévia]], [[Sužielaj]], and [[Troli]]. In Susian civic life, membership in a Sorzenko carries mutual obligations: members are expected to be capable of defending one another, and the bonds formed within them frequently cross class lines in ways that few other institutions produce.
+A **Sorzenko** is a civic shooting club in [[Susia]] that combines firearms training, communal defense, recreational shooting and social functions. Sorzenkos predate the [[Dripstanian Empire|Empire]] and remain active across the country, most of all in rural areas, small towns and the eastern states of [[Misocévia]], [[Sužielaj]] and [[Troli]]. Membership carries an obligation of mutual defense.
 
 ## History
 
-### Settlement Era Origins
+### Settlement era
 
-Sorzenkos emerged among the earliest [[Armotism|Armotist]] settlers on the Dripstan continent, formed out of practical necessity rather than ideology. Settler communities faced persistent conflict with indigenous populations, and the need for organized, trained civilian defense was immediate. The early Sorzenko was a community shooting club whose primary purpose was to ensure that enough members of a settlement could handle firearms competently and coordinate a defense if attacked. Associated militias formed around most Sorzenkos, providing the organizational structure for communal defense.
+Sorzenkos formed among the earliest [[Armotism|Armotist]] settlers on the Dripstan continent, who were in persistent conflict with indigenous peoples. The early Sorzenko was a community shooting club that kept enough members of a settlement competent with firearms to coordinate a defense, and a militia formed around most of them. The [[Hăjaven]] hunt began within this tradition.
 
-The [[Hăjaven]] festival also originated within this early Sorzenko tradition, as a communal hunt organized by the militia that concluded with a shared meal distributed to the wider town.
+### Eastward expansion
 
-### Eastward Expansion
+The [[Cericeiro|Cericeiros]] who led the imperial expansion into what are now Misocévia, Sužielaj and Troli carried the Sorzenko with them. Sorzenko culture remains strongest in those states.
 
-During the imperial eastward expansion into the territories now comprising [[Misocévia]], [[Sužielaj]], and [[Troli]], the [[Cericeiro|Cericeiros]], the skilled frontier horsemen who led and populated the expansion, carried Sorzenko culture with them. The institution spread rapidly across the eastern states, adapting to frontier conditions. Sorzenko culture remains strongest in those states today.
+### Imperial centralization
 
-### Imperial Centralization
+> *Main article: [[Army Structuring Act]]*
 
-> *Main article: [[Empress Veronique]]*
+[[Empress Veronique]]'s [[Army Structuring Act]] brought the Sorzenkos under imperial authority as part of the creation of a permanent professional army. They kept their local organization.
 
-[[Empress Veronique]]'s **Army Structuring Act** centralized the Sorzenkos under imperial authority as part of her broader military reforms, creating a permanent professional army from the previously decentralized militia system. The act brought Sorzenkos into a formal relationship with the imperial state for the first time, though they retained their civic character and local organization. The reform also introduced civil examinations for officer promotion.
-
-### The Liberal Revolts and Jartes II's Suppression
+### Suppression under Jartes II
 
 > *Main article: [[Liberal Revolts]]*
 
-[[Jartes II]] banned them and restricted civilian gun ownership as part of a broader campaign to stabilize growing unrest. Disarming the population removed the organized civic infrastructure through which resistance could be coordinated.
+[[Jartes II]] banned the Sorzenkos and restricted civilian firearms ownership. When the [[Liberal Revolts]] broke out in 1840, smaller towns organized around surviving or reconstituted Sorzenkos, declared for the [[Federated Provinces of Galil]] and sent militia to the republican army. The [[Right to rebel|right to rebel]] in the constitution of 1954 answers the ban.
 
-When the [[Liberal Revolts]] broke out in 1840, smaller towns organized around surviving or reconstituted Sorzenkos, declared allegiance to the [[Federated Provinces of Galil]], and contributed militia forces to the republican army. The revolts ultimately failed, in part because the suppression had been effective enough to prevent the coordinated armed resistance that Sorzenkos would otherwise have enabled. A statement attributed to [[Armadesh Versij|Versij]] at his execution holds that he could not have been sentenced had his fellows not been disarmed. Historians debate whether the revolts could have succeeded regardless.
+### Republic
 
-The [[Susian Federal Government|Susian constitution]] enshrined the [[Right to rebel|right to rebel]] partly in direct response to Jartes II's disarmament campaign, treating armed civic capacity as a structural guarantee against future tyranny.
+During the [[Continental War]], Sorzenkos and towns bought war bonds as a civic duty. Inflation reached 32 percent by 1977, and the bonds were repaid in [[Susian monetary system|drips]] worth less than those that bought them.
 
-### The Techno-Federative Era
+### Techno-Federative era
 
-Sorzenkos survived the [[The Great Transition|Great Transition]] of 2038 without significant institutional disruption, continuing to operate under state and local jurisdiction. Their relationship with the [[Free Economic Zone|FEZ]] system is complicated: FEZs may not prohibit firearm ownership entirely, but gun culture is informally discouraged within many of them. [[Troli Ustaras]] and [[Atompron]] in particular have promoted virtual shooting ranges as a sanitized alternative to traditional Sorzenko culture, framing firearms as a relic of a less sophisticated era. Uptake among FEZ residents has been limited, and Sorzenko membership in FEZ-adjacent independent communities has not declined noticeably as a result.
+Sorzenkos continued to operate under state and local jurisdiction after the [[The Great Transition|Great Transition]] of 2038. [[Free Economic Zone|FEZs]] may not prohibit firearm ownership, but gun culture is informally discouraged in many of them. [[Troli Ustaras]] and [[Atompron]] have promoted virtual shooting ranges as an alternative. Uptake among FEZ residents has been limited, and Sorzenko membership in communities next to FEZs has not declined noticeably.
 
-## Structure and Function
+## Structure and function
 
-Sorzenkos vary considerably in size and formality, from small rural clubs of a few dozen members to larger urban organizations with hundreds. Most share a common set of functions:
+Sorzenkos range from rural clubs of a few dozen members to urban organizations with hundreds. A Sorzenko may hold firearms as institutional property and, with a separate state license, keep an armory; the rules are in [[Firearm regulation in Susia]].
 
-**Firearms training** is the main activity. Members practice marksmanship, firearm safety, and maintenance. In rural Sorzenkos this often extends to hunting skills and wilderness competence. Gun safety is also taught in all Susian middle and high schools as part of the civics curriculum, and many students encounter Sorzenko culture through this channel before joining as adults.
+**Firearms training** is the main activity: marksmanship, safety and maintenance, and in rural Sorzenkos also hunting and wilderness skills. Many students first meet Sorzenko culture through the gun-safety unit of the school civics course.
 
-**Communal defense capacity** remains a formal or informal expectation in most Sorzenkos. Membership creates mutual obligations: members are expected to be capable of defending their shooting partners and, by extension, the community. After mandatory military service, many Susians join the [[National Guard]] of their state and continue their Sorzenko membership in parallel, creating overlap between the two institutions.
+**Communal defense** remains a formal or informal expectation. Members are expected to be able to defend their shooting partners and, by extension, the community. Many Susians join their state's [[National Guard]] after [[Military Service in Susia|mandatory service]] and keep their Sorzenko membership.
 
-**Social functions** are central to what distinguishes a Sorzenko from a simple shooting range. Membership cuts across class lines in a way that is relatively unusual in Susian civic life. A factory worker and a local business owner may shoot alongside each other weekly, share meals at [[Hăjaven]], and carry a mutual obligation of defense that does not exist between them in any other context. This cross-class bonding is recognized in Susian political culture as one of the institution's more valuable social functions.
+**Social functions** set a Sorzenko apart from a shooting range. Membership crosses class lines: a factory worker and a local business owner may shoot together weekly, share the meal at Hăjaven and owe each other the same obligation of defense.
 
-**[[Hăjaven]]** is the main annual Sorzenko event, particularly in rural communities, where the communal hunt and shared meal are organized through the local Sorzenko.
+**Hăjaven** is the main annual Sorzenko event. In rural communities the local Sorzenko organizes the hunt and the shared meal.
 
-## Regional Variation
+## Regional variation
 
-Sorzenko culture is not uniform across [[Susia]]. In the eastern states, [[Misocévia]], [[Sužielaj]], and [[Troli]], Sorzenkos are linked to [[Cericeiro]] heritage and frontier tradition. Open carry is more common in these states generally, and Sorzenko membership rates are higher.
+In the eastern states, Sorzenkos are tied to Cericeiro heritage, open carry is more common and membership rates are higher. In the western states, particularly [[Dripia]] and [[Postia]], ownership is usually treated as a private matter, firearms are kept at home, and urban Sorzenkos are more recreational than civic.
 
-In the western states, particularly [[Dripia]] and [[Postia]], Sorzenkos exist but urban gun culture is more reserved. Gun ownership is normal but treated as a private matter by most city dwellers, who keep weapons at home rather than carrying openly. Urban Sorzenkos tend to be more recreational than civic in character.
+[[Tekur Susians]] have higher rates of Sorzenko membership, firearm ownership and military enlistment than the Susian average. One explanation historians give is the conclusion Tekur political culture draws from the [[March Against the Sun]], whose victims had been left without an armed force of their own before they were deported.
 
-[[Tekur Susians]] have notably higher rates of Sorzenko membership, weapon ownership, and military enlistment than the Susian average. Among the explanations historians give is the conclusion Tekur political culture draws from the [[March Against the Sun]], whose victims had been left without an armed force of their own before they were deported.
+In [[Nessel]], Sorzenkos operate within the state's [[Doremojism|Doremojist]] religious culture.
 
-In [[Nessel]], Sorzenkos exist but operate within the state's distinct [[Doremojism|Doremojist]] religious culture, giving them a somewhat different character from those in the [[Armotism|Armotist]] mainstream.
+## Status
 
-## Contemporary Status
-
-As of 2080, Sorzenkos remain active civic institutions across [[Susia]], with the strongest presence in rural areas and the eastern states. They are not government bodies and receive no federal funding, operating as private civic associations under state and local law. [[Hăjaven]] is a federal public holiday, giving the institution an indirect form of national recognition without formal incorporation into the state apparatus.
-
-The institution's long-term trajectory within FEZ territories is uncertain. As FEZ populations grow and the balance between FEZ and independent Susia shifts, the cultural norms that sustain Sorzenko membership in those communities face pressure from corporate governance models that are, at best, indifferent to the tradition.
+Sorzenkos are private civic associations under state and local law. They are not government bodies and receive no federal funding. Hăjaven is a federal public holiday.
 
 ## See Also
 
 - [[Hăjaven]]
 - [[Gun Culture in Susia]]
+- [[Firearm regulation in Susia]]
 - [[Right to rebel]]
 - [[Cericeiro]]
 - [[Liberal Revolts]]
 - [[National Guard]]
-- [[Armadesh Versij]]
+- [[Military Service in Susia]]
+- [[Sužielaj State Police]]
+
+%% FLAGS:
+
+- Rewritten for neutral register. Removed: "among the oldest continuous civic institutions", the cross-class bonding as "one of the institution's more valuable social functions", the closing paragraph on an uncertain long-term trajectory in FEZ territories, and "Historians debate whether the revolts could have succeeded regardless" (the debate lives in [[Gun Culture in Susia]]).
+- Moved out: the Versij execution quote (lives in [[Liberal Revolts]] and [[Armadesh Versij]]); the civil examinations of the Army Structuring Act (live in [[Military Service in Susia]]).
+- "As of 2080" removed; the article now speaks of the present (2088).
+- SESSION CANON, set by the author 07/12/2026 from the fun-facts drafts: Sorzenkos and towns held Continental War bonds as a civic duty and were repaid in inflated drips. The size of the war debt and the share held by Sorzenkos are not established.
+- The return of Continental War veterans through their towns' Sorzenkos lives in [[Military Service in Susia]].
+- The vested deer custom of Sužielaj lives in [[Hăjaven]]. The carry practice of the two banks of [[Lore-Kurji]] lives in Lore-Kurji.
+- Frontmatter: added summary, nature, era and meta. founded is blank: the settlement era gives no year.
+- Links to pages that do not exist: [[Susian monetary system]] (the 32 percent figure lives in [[Susia]]), [[Army Structuring Act]] (the act is described in [[Military Service in Susia]]). %%

@@ -171,38 +171,37 @@ meta:
   image: null
 ---
 
-Ňotrič Apaj (1951–2042) was a Susian philosopher, journalist, and war correspondent known for his post-scarcity cosmopolitan philosophy. Born in [[Yatovarlaj]], [[Misocévia]], he came to prominence following his coverage of the [[Ditanian Civil War]] in 1983, which produced the essay "[[War, Pestilence and Famine]]" and, two years later, the book "[[After Scarcity]]." Both works argued that the defeat of material scarcity had rendered traditional forms of political organization obsolete and that a rational civilization would reorganize itself around universal principles derivable from consciousness and reason alone. Hired by [[Troli Ustaras]] as Philosophical Advisor in 1988, he wrote its ethical documents for over five decades from the outside, with very little real contact. He died in [[Neoveli]] in 2042 from [[Kashovne's syndrome]], a progressive neurological disease.
+Ňotrič Apaj (1951–2042) was a Susian philosopher, journalist, and war correspondent known for his post-scarcity cosmopolitan philosophy. Born in [[Yatovarlaj]], [[Misocévia]], he came to prominence following his coverage of the [[Ditanian Civil War]] in 1983, which produced the essay "[[War, Pestilence and Famine]]" and, two years later, the book "[[After Scarcity]]." Both works argued that the defeat of material scarcity had rendered traditional forms of political organization obsolete and that a rational civilization would reorganize itself around universal principles derivable from consciousness and reason alone. Hired by [[Troli Ustaras]] as Philosophical Advisor in 1988, he wrote its ethical documents for over five decades while having little contact with the company. He died in [[Neoveli]] in 2042 from [[Kashovne's syndrome]], a progressive neurological disease.
 
-### Early Life
+## Early life
 
-Apaj was born in 1951 in [[Yatovarlaj]], a mid-sized city in [[Misocévia]] known for its Cericeiro heritage, its sizable Confian refugee community. He grew up during the [[Continental Divide]], the cold war between Susia and [[Confia]]'s syndicalist bloc.
+Apaj was born in 1951 in [[Yatovarlaj]], a mid-sized city in [[Misocévia]] with a Cericeiro heritage and a large Confian refugee community. He grew up during the [[Continental Divide]], the cold war between Susia and [[Confia]]'s syndicalist bloc.
 
-In 1975 he was drafted into the [[Susian Air Force]] serving in a non-combat administrative role in the [[Continental War]] until his discharge in 1977.
+In 1975 he was drafted into the [[Susian Air Force]] and served in a non-combat administrative role in the [[Continental War]] until his discharge in 1977.
 
 He studied journalism and philosophy at [[Dripia State University]] in [[New Kentu]], graduating into the early years of the post-[[Continental War]] economic boom. He drew early on the philosophy of [[Armadesh Versij]], particularly the [[Versijian Self-Axiom]], which he would later use as the singular foundation for his cosmopolitan ethics.
 
-### Journalism
+## Journalism
 
-Apaj joined the [[Dripia State University Press]] in 1977, covering economics, social policy, and domestic politics during the post-war boom years. He covered the Susian technology sector's early expansion and the political landscape of the [[Čalsor Boňár]] administration. His work from this period focused on domestic affairs. 
+Apaj joined the [[Dripia State University Press]] in 1977, covering economics, social policy, and domestic politics during the post-war boom years. He covered the Susian technology sector's early expansion and the political landscape of the [[Čalsor Boňár]] administration. His work from this period was on domestic affairs.
 
-#### War correspondent
-
+### War correspondent
 
 In 1983 Apaj traveled to [[Ditania]] as a war correspondent, covering the collapse that had followed the failed [[Tulip Revolution]] of 1981. The central government had dissolved. Former military officers held territory across the country. Separatist regions had declared independence. The internationally recognized [[Government of National Salvation]], backed by Susia and its allies under the [[Tekuri Ljas Accord]], had not consolidated power.
 
 Among the factions he documented were the [[Wai Republican Army]], operating under radical [[Jaikaism]]; the [[Jadir Front]], pursuing ethnic unification; the [[Alsei Liberation Army]], seeking independence for a minority population; and the [[Alliance for the Self-Defence of Communities and Traditions]]. He remained in Ditania through the early years of the multinational intervention. He met [[Veska Apaj|Veska]], a Zaphonian aid worker, during this period. His observations in Ditania became the primary material for "[[War, Pestilence and Famine]]," published upon his return.
 
-### Philosophy
+## Philosophy
 
 > _Main article: [[Apajian Analysis of History]], [[Apajianism]]_
 
-#### War, Pestilence and Famine (1983)
+### War, Pestilence and Famine (1983)
 
 "[[War, Pestilence and Famine]]" argued that material scarcity had been the primary driver of organized human violence across history. Major institutions, religious, political, and cultural, were in Apaj's account downstream of competition over limited resources. The industrial revolution represented, in his framework, the first point at which material scarcity became solvable rather than inevitable.
 
-The essay used the [[Ditanian Civil War]] as its central case. Apaj argued that the conflict could not be explained by resource competition and that this indicated a broader historical shift: contemporary conflict, unlike its historical predecessors, was produced by human construction rather than material necessity. The essay was published in 1983 and was widely discussed in Susian intellectual circles.
+The essay used the [[Ditanian Civil War]] as its central case. Apaj argued that the conflict could not be explained by resource competition and that this indicated a broader historical shift: contemporary conflict, unlike its historical predecessors, was produced by human construction rather than material necessity.
 
-#### After Scarcity (1985)
+### After Scarcity (1985)
 
 "[[After Scarcity]]" expanded the essay's argument into a framework organized around what Apaj called the [[Scarcity Ladder]]. Scarcity, he proposed, operates in layers. Material scarcity, covering food, shelter, and medicine, had been largely addressed in developed societies. Security scarcity, meaning freedom from arbitrary violence, had been partially addressed by rule of law. What remained was existential scarcity: meaning, identity, belonging, and purpose.
 
@@ -210,11 +209,11 @@ Apaj argued that institutions built to manage material scarcity, including the n
 
 "After Scarcity" became associated with the [[Modernist Alliance]]'s utopian faction and was adopted as the primary ethical framework by [[Troli Ustaras]].
 
-### Troli Ustaras
+## Troli Ustaras
 
 Apaj wrote the training materials of [[Troli Ustaras]] in 1985 as an independent contractor. TU funded him and promoted After Scarcity, and in 1988 gave him the title of Philosophical Advisor, which was largely honorary and which he held until his death. He was rarely at TU: he visited its offices approximately twice a month and appeared at corporate events and graduation ceremonies. He wrote the company's ethical documents, including its ethical constitution covering artificial intelligence and speculative future technology, its employee manuals, and its ethics training materials. He did not live within the corporate culture those documents produced.
 
-Under his framework, TU described its mission of expanding human knowledge and capability as historically obligatory rather than simply commercially significant. Apaj regarded TU's stated mission as consistent with the direction he had proposed in "[[After Scarcity]]" and shaped its institutional language accordingly.
+In the language he wrote for it, TU described its mission of expanding human knowledge and capability as historically obligatory. Apaj regarded TU's stated mission as consistent with the direction he had proposed in "[[After Scarcity]]" and shaped its institutional language accordingly.
 
 [[Yário Kolkov]], who worked at TU as an engineer from 1987 to 1989, held a personal grudge against Apaj as TU's prophet. Apaj congratulated him at the end of his training and spoke before him at a shareholder conference, and retained no memory of either meeting. He learned of Kolkov only after the publication of [[Evolution of Governance]], when a student gave him an annotated copy of the book during a university interview. Apaj read it and wrote to Kolkov, who never replied. The relationship is treated in [[Yário Kolkov#Ňotrič Apaj]].
 
@@ -228,15 +227,16 @@ In 2038, Apaj was diagnosed with [[Kashovne's syndrome]], a rare progressive neu
 
 TU's [[Federal Cognitive Enhancement Program]] trials, which ran from 2040, coincided with his decline. Apaj requested enrollment. TU declined, citing the risk the trials carried during this period. The treatment that might have stabilized his condition became clinically available in the mid-2050s.
 
-Apaj donated his body to TU for scientific research prior to his death. His final years were quieter. He received visitors and wrote less. He died in [[Neoveli]] in 2042. [[Veska Apaj|Veska]] died within a short period after him, of old age.
+Apaj donated his body to TU for scientific research before his death. In his last years he received visitors and wrote less. He died in [[Neoveli]] in 2042. [[Veska Apaj|Veska]] died within a short period after him, of old age.
 
-### Legacy
+## Legacy
 
 [[Apajianism]] as an intellectual current traces its historical framework and moral vocabulary to his writing, but the current is not unified and includes positions he did not hold and conclusions he did not draw.
 
 The [[Apaj Academy of Sciences and Engineering]], opened within the [[Susian Innovation Center]] in 2046, bears his name. TU received his brain following his death and retained it for research. The remainder of his body was buried in [[Yatovarlaj]].
 
-Following the [[Troli Ustaras Corruption Scandal (2047)]] and the subsequent corporate restructuring, [[Majevire Apaj]], by then an executive within the SIC, was among those involved in the decision to rebury his father within the [[Susian Innovation Center]]. The reburial reunited his remains with the institution he had served. [[Majevire Apaj]] was later diagnosed with [[Kashovne's syndrome]] and received treatment through procedures that became available after his father's death.
+Following the [[Troli Ustaras Corruption Scandal (2047)]] and the subsequent corporate restructuring, [[Majevire Apaj]], by then an executive within the SIC, was among those involved in the decision to rebury his father within the [[Susian Innovation Center]]. [[Majevire Apaj]] was later diagnosed with [[Kashovne's syndrome]] and received treatment through procedures that became available after his father's death.
+
 ## Quotes
 
 *"For four thousand years the engine beneath our suffering was the same: there was not enough. Not enough land, not enough food, not enough water. Not enough of whatever it was that the man across the valley had and you did not."*
@@ -252,6 +252,7 @@ Following the [[Troli Ustaras Corruption Scandal (2047)]] and the subsequent cor
 — Ňotrič Apaj, "[[After Scarcity]]" (1985)
 
 %% FLAGS:
+- REWRITE 07/12/2026: heading levels corrected (body sections were ### and ####). Fixed the broken sentence on Yatovarlaj. Removed: "widely discussed in Susian intellectual circles", "rather than simply commercially significant", "His final years were quieter", and "The reburial reunited his remains with the institution he had served".
 - Reburial date: post-2051, after TU restructuring. Exact year not established. Left vague deliberately.
 - Second child: unnamed, specific TU role undeveloped. Flagged for expansion when relevant.
 - SESSION CANON, set by the author in a later session: Apaj wrote TU's training materials in 1985 as an independent contractor; TU funded him and promoted After Scarcity; the Philosophical Advisor title of 1988 was largely honorary and he was rarely at TU. RESOLVED: the frontmatter previously dated the advisor post from 1985 and the body from 1988; the contract now carries 1985 and the title 1988. The end of the contract is not established.
