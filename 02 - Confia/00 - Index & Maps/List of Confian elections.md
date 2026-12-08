@@ -119,7 +119,16 @@ It was won by [[Boris Serec]] following [[Mariana Torres]]' resignation due to c
 
 ## 1989 Confian general election
 
+Standard election. Produced a SF minority government with LjF toleration.
 
+|                  Party                  |               Leader               | Seats (%) | Votes (%) |   Status   |
+| :-------------------------------------: | :--------------------------------: | :-------: | :-------: | :--------: |
+|         [[Syndicalist League]]          | [[Katerina Armoljubca Nožeslawna]] |           |           | Government |
+|      [[Armotist Democratic Party]]      |          [[Japlen Razol]]          |           |           | Opposition |
+|             [[Ljudewlaš!]]              |          [[Laus Darizel]]          |           |           | Opposition |
+|          [[Democratic League]]          |        [[Sataria Terhalja]]        |           |           | Toleration |
+|        [[Confian Liberal Party]]        |        [[Saserna Kašdunna]]        |           |           | Opposition |
+| [[Movement for Syndicalist Renovation]] |        [[Genrih Maskernie]]        |           |           | Opposition |
 ## 1993 Confian general election
 
 Standard election. Produced a SF minority government with LjF toleration.
@@ -128,10 +137,10 @@ Standard election. Produced a SF minority government with LjF toleration.
 | :-------------------------------------: | :--------------------------------: | :-------: | :-------: | :--------: |
 |         [[Syndicalist League]]          | [[Katerina Armoljubca Nožeslawna]] |           |           | Government |
 |      [[Armotist Democratic Party]]      |        [[Panož Zastranni]]         |           |           | Opposition |
-|             [[Ljudewlaš!]]              |                                    |           |           | Opposition |
-|          [[Democratic League]]          |                                    |           |           | Toleration |
-|        [[Confian Liberal Party]]        |                                    |           |           | Opposition |
-| [[Movement for Syndicalist Renovation]] |                                    |           |           | Opposition |
+|             [[Ljudewlaš!]]              |          [[Laus Darizel]]          |           |           | Opposition |
+|          [[Democratic League]]          |        [[Sataria Terhalja]]        |           |           | Toleration |
+|   [[Mi, Niteraljci!\|Us, Liberals!]]    |        [[Saserna Kašdunna]]        |           |           | Opposition |
+| [[Movement for Syndicalist Renovation]] |        [[Genrih Maskernie]]        |           |           | Opposition |
 ## 1993 Confian presidential election
 
 Standard election. It was won by [[Boris Serec]].
