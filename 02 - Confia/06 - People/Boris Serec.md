@@ -218,7 +218,7 @@ In 1999, Serec was sentenced to 87 years and 3 months in prison for 11 counts of
 ## Quotes
 
 
->"I am, of course, a [[Čalsor Boňár|Boňárist]]."
+>"I am, of course, a [[Čalsor Boňár#Legacy|Boňárist]]."
 >― Boris Serec, press conference (1983)
 
 >"My name is now [[Pierej]]."
