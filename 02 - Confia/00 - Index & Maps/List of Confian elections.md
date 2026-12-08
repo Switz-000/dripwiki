@@ -77,9 +77,7 @@ A standard general election. It produced an ALjP majority government.
 |             [[Democratic League]]              |        [[Sataria Terhalja]]        |           |           | Opposition |
 |           [[Confian Liberal Party]]            |       [[Senjap Kunsekowić]]        |           |           | Opposition |
 |    [[Movement for Syndicalist Renovation]]     |        [[Genrih Maskernie]]        |           |           | Opposition |
-## 1985 Confian general election
 
-A standard general election, the first under Serec's 1983 electoral reform, which transitioned the electoral system of Confia from First Past The Post to Mixed Proportional Representation, with two-round voting for local constituencies. It produced an ALjP-LjF coalition.
 ## 1985 Confian presidential election
 
 It was won by [[Mariana Torres]].
@@ -99,6 +97,18 @@ Second round:
 |  [[Boris Serec]]   |      [[Armotist Democratic Party]]      |   44.7%   | Defeated |
 
 ## 1985 Confian general election
+
+A standard general election, the first under Serec's 1983 electoral reform, which transitioned the electoral system of Confia from First Past The Post to Mixed Proportional Representation, with two-round voting for local constituencies. It produced an ALjP-LjF coalition.
+
+|                  Party                  |               Leader               | Seats (%) | Votes (%) |   Status   |
+| :-------------------------------------: | :--------------------------------: | :-------: | :-------: | :--------: |
+|      [[Armotist Democratic Party]]      |          [[Japlen Razol]]          |           |           | Government |
+|         [[Syndicalist League]]          | [[Katerina Armoljubca Nožeslawna]] |           |           | Opposition |
+|             [[Ljudewlaš!]]              |          [[Laus Darizel]]          |           |           | Opposition |
+|          [[Democratic League]]          |        [[Sataria Terhalja]]        |           |           | Toleration |
+|        [[Confian Liberal Party]]        |        [[Saserna Kašdunna]]        |           |           | Opposition |
+| [[Movement for Syndicalist Renovation]] |        [[Genrih Maskernie]]        |           |           | Opposition |
+|    [[Progressive Republican Party]]     |      [[Lenseka Japlenowina]]       |           |           | Opposition |
 
 ## 1986 Confian presidential election
 It was won by [[Boris Serec]] following [[Mariana Torres]]' resignation due to cognitive decline.
