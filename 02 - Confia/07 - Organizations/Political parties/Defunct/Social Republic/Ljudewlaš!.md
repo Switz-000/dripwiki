@@ -35,4 +35,4 @@ regional_affiliation:
 tags:
   - politics/elections
 ---
-**Democracy!** (Confian: Ljudewlaš!), known until 1991 as the **Democratic Right Consolidation** (Confian: Ljudewlašna Lista Jorsana), was a Confian right-wing political party led by former governor of [[Ewenogia]] and National Representative [[Laus Darizel]].
+**Democracy!** (Confian: Ljudewlaš!), known until 1991 as the **Democratic Right Consolidation** (Confian: Ljudewlašna Listaja Jorsańa), was a Confian right-wing political party led by former governor of [[Ewenogia]] and National Representative [[Laus Darizel]]. After the collapse of the [[Armotist Democratic Party]], it emerged as the strongest party in the right
