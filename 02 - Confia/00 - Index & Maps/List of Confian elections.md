@@ -129,6 +129,7 @@ Standard election. Produced a SF minority government with LjF toleration.
 |          [[Democratic League]]          |        [[Sataria Terhalja]]        |           |           | Toleration |
 |        [[Confian Liberal Party]]        |        [[Saserna Kašdunna]]        |           |           | Opposition |
 | [[Movement for Syndicalist Renovation]] |        [[Genrih Maskernie]]        |           |           | Opposition |
+|    [[Progressive Republican Party]]     |      [[Lenseka Japlenowina]]       |           |           | Opposition |
 ## 1993 Confian general election
 
 Standard election. Produced a SF minority government with LjF toleration.
@@ -139,7 +140,7 @@ Standard election. Produced a SF minority government with LjF toleration.
 |      [[Armotist Democratic Party]]      |        [[Panož Zastranni]]         |           |           | Opposition |
 |             [[Ljudewlaš!]]              |          [[Laus Darizel]]          |           |           | Opposition |
 |          [[Democratic League]]          |        [[Sataria Terhalja]]        |           |           | Toleration |
-|   [[Mi, Niteraljci!\|Us, Liberals!]]    |        [[Saserna Kašdunna]]        |           |           | Opposition |
+|           [[Mi, Niteraljci!]]           |        [[Saserna Kašdunna]]        |           |           | Opposition |
 | [[Movement for Syndicalist Renovation]] |        [[Genrih Maskernie]]        |           |           | Opposition |
 ## 1993 Confian presidential election
 
