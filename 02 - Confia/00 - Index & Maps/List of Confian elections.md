@@ -197,7 +197,7 @@ Snap election called after Boris Serec's resignation.
 |          [[Genrih Maskernie]]           | [[Movement for Syndicalist Renovation]] |   0.8%    |        Defeated        |
 |          [[Saserna Kašdunna]]           |           [[Mi, Niteraljci!]]           |     -     | Withdrew, endorsed KAN |
 
-## 2001 Confian general election
+## 2000 Confian general election
 
 Standard election. First election after the collapse of the [[Armotist Democratic Party]]. Produced an SF-MN-KLjP coalition.
 
