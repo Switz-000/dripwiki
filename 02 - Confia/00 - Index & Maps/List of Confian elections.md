@@ -124,14 +124,14 @@ It was won by [[Boris Serec]] following [[Mariana Torres]]' resignation due to c
 
 Standard election. Produced a SF minority government with LjF toleration.
 
-|                  Party                  | Leader | Seats (%) | Votes (%) |   Status   |
-| :-------------------------------------: | :----: | :-------: | :-------: | :--------: |
-|         [[Syndicalist League]]          |        |           |           | Government |
-|      [[Armotist Democratic Party]]      |        |           |           | Opposition |
-|             [[Ljudewlaš!]]              |        |           |           | Opposition |
-|          [[Democratic League]]          |        |           |           | Toleration |
-|        [[Confian Liberal Party]]        |        |           |           | Opposition |
-| [[Movement for Syndicalist Renovation]] |        |           |           | Opposition |
+|                  Party                  |               Leader               | Seats (%) | Votes (%) |   Status   |
+| :-------------------------------------: | :--------------------------------: | :-------: | :-------: | :--------: |
+|         [[Syndicalist League]]          | [[Katerina Armoljubca Nožeslawna]] |           |           | Government |
+|      [[Armotist Democratic Party]]      |        [[Panož Zastranni]]         |           |           | Opposition |
+|             [[Ljudewlaš!]]              |                                    |           |           | Opposition |
+|          [[Democratic League]]          |                                    |           |           | Toleration |
+|        [[Confian Liberal Party]]        |                                    |           |           | Opposition |
+| [[Movement for Syndicalist Renovation]] |                                    |           |           | Opposition |
 ## 1993 Confian presidential election
 
 Standard election. It was won by [[Boris Serec]].
