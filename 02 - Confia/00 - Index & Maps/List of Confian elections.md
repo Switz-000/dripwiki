@@ -201,6 +201,9 @@ Snap election called after Boris Serec's resignation.
 
 Standard election. First election after the collapse of the [[Armotist Democratic Party]]. Produced an SF-MN-KLjP coalition.
 
+
+
+
 See also
 [[List of Confian leaders]]
 [[List of Confian parties]]
