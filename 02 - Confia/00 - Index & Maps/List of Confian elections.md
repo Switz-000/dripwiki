@@ -173,7 +173,7 @@ Standard election. It was won by [[Boris Serec]].
 
 ## 1996 Confian confidence vote
 
-Called after the [[Democratic League]] broke the tolerance agreement. Often called the 1996 coup, particularly by [[Syndicalist League]] supporters, due to its 
+Called after the [[Democratic League]] broke the tolerance agreement. Often called the 1996 coup, particularly by [[Syndicalist League]] supporters, due to the role of [[Ragged-sleeve|ragged-sleeve]] bribes to the LjF whip [[Pismon Istan]]
 
 ## 1996 Confian general election
 
