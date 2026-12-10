@@ -107,7 +107,7 @@ meta:
 ---
 **Laus Kunsekowić Karnej** was a [[Confia|Confian]] developmentalist economist, university professor and politician. Karnej, who served multiple ministerial posts from 1982 to 1988 under the [[Boris Serec]] and [[Japlen Razol]] governments, is considered one of the most important Confian intellectuals of the post-independence period.
 Karnej focused his research on the search for a path for Confian development, emphasizing the strategic role of the state in infrastructure investments, exchange rate administration, and monetary-fiscal policy coordination. 
-Ideologically an [[Armotist democracy (disambiguation)|Armotist democrat]], Karnej developed a great liking for [[Alfrin Žobran]]'s government in [[Pierej]], to where he fled following the 1955 [[Resolution On Bourgeois Ideology]]. During his tenure as Commissar of Planning, he was one of the chief designers of the [[Sturdy Industry]] program. He broke with the [[Armotist Democratic Party|ALjP]] politically after the [[1988 Confian credit crunch]] and the accompanying political crisis
+Ideologically an [[Armotist democracy (disambiguation)|Armotist democrat]], Karnej developed a great liking for [[Alfrin Žobran]]'s government in [[Pierej]], to where he fled following the 1955 [[Resolution On Bourgeois Ideology]]. During his tenure as Commissar of Planning, he was one of the chief designers of the [[Sturdy Industry]] program. He broke with the [[Armotist Democratic Party|ALjP]] politically after the [[1988 Confian credit crunch]] and the accompanying political crisis.
 Towards the end of his life, Karnej took interest in the early [[Modernism|Modernist]] movement and commended [[Yário Kolkov]]'s writing in [[Evolution of Governance]].
 
 ## Quotes
@@ -115,7 +115,7 @@ Towards the end of his life, Karnej took interest in the early [[Modernism|Moder
 
 >I am Karnej, I am not red.
 >Laus Karnej (1990)
->*Note: the quote is a pun. In Confian: "Jaz săm Karnej, nesăm Karnejăn."*
+>*Note: the quote is a pun. In Confian: "Jaz săm Karnej, nesăm karnejăn."*
 
 >I asked [[Boris Serec|Serec]] for an administered exchange rate, he gave me a peg with a backchannel for his cronies. I asked for industrial policy, he gave me a slush fund program. I asked for a developed Confian economy, he handed it to [[Katerina Armoljubca Nožeslawna|KAN]] concentrated, inefficient, and with [[1988 Confian credit crunch|in crisis]].
 >Laus Karnej (1995)
