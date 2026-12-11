@@ -23,7 +23,7 @@ paramilitary:
 ideology:
   - "[[Wanašer Gerzăn|Gerzanian nationalism]]"
 political_position:
-  - Right
+  - Far-right
 wings:
   - 
 area_served:
