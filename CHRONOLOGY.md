@@ -391,7 +391,7 @@ meta:
 
 ## 1927
 
-- **Birth**: [[Urgiri Tečlan]] born in [[Postia]], [[Dripstanian Empire]]
+- **Birth**: [[Urgiri Tečlan]] born in [[Piyejňe]], [[Postia]], [[Dripstanian Empire]]
 - **Event begins**: [[War of Confian Secession]]
 
 ## 1930
