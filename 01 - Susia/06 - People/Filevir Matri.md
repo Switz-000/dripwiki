@@ -177,6 +177,35 @@ meta:
   stub: true
   verified: false
   image: null
+
+portrait:
+  eyes: dot
+  eyeliner: none
+  brows: heavy
+  nose: straight
+  mouth: wavy
+  hair: curtain
+  hat: none
+  facial: [walrus]
+  eyewear: none
+  outfit: suit-messy
+  prop: cigarette
+  extras: [forehead]
+  shape:
+    headW: 0.92
+    headH: 1.02
+    bodyW: 0.90
+    bodyH: 1.03
+  palette:
+    skin: "#ffffff"
+    hair: "#300707"
+    facial: "#4d1100"
+    frames: "#41230a"
+    outfit: "#ffffff"
+    suit: "#4a3322"
+    shirt: "#f6ecd2"
+    tie: "#00a2e8"
+    hat: "#4b5320"
 ---
 
 **Filevir Matri** (1924–2002) was a Susian lawyer and politician who served as the fifth President of [[Susia]] from 1983 to 1986. Before the presidency, he held office as Governor of [[Postia]], Senator for Postia twice, [[Secretary of Justice]] under [[Serčev Fimžer]], and Vice President under [[Čalsor Boňár]]. He lost the 1986 election to [[Filňar Čantij]] and returned to private legal practice in [[Duolij]], where he remained until his death in 2002.
