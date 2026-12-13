@@ -49,12 +49,12 @@ Every election of the decade returned the same parties to the seats contested.
 
 | Party | Federation | 1970 | 1972 | 1974 | 1976 |
 | --- | --- | :-: | :-: | :-: | :-: |
-| [[Modern Cericeiro Movement]] | [[Susian Liberal Party]] | 2 | 2 | 1 | 1 |
-| [[The Republicans]] | [[Susian Democratic Union]] | 2 | 2 | 3 | 4 |
+| [[Modern Cericeiro Movement]] | [[Susian Liberal Party]]; [[Susian Democratic Union]] from 1973 | 2 | 2 | 2 | 2 |
+| [[The Republicans]] | [[Susian Democratic Union]] | 2 | 2 | 2 | 3 |
 | [[Freemen League of Misocévia]] | None | 1 | 0 | 0 | 0 |
 | [[Lasman Valley League]] | None | 0 | 1 | 1 | 0 |
 
-In 1972 the Lasman Valley League won back a seat, taking it from the Freemen League. In 1974, the year of the Democratic Union's Senate landslide, the Republicans won both seats contested, taking one from the Modern Cericeiro Movement. The League dissolved in 1975 and the Freemen League was banned under the [[MAGEN act]] the same year. In 1976 the Republicans won two of the three seats contested.
+In 1972 the Lasman Valley League won back a seat, taking it from the Freemen League. In 1973 the Modern Cericeiro Movement left the Liberal federation for the Democratic Union, which then held all of Misocévia's seats but the League's, and the 1974 election returned the same parties to the two seats contested. The League dissolved in 1975 and the Freemen League was banned under the [[MAGEN act]] the same year. In 1976 the Republicans won two of the three seats contested, taking the League's seat.
 
 %% TODO: results from 1978 onward. %%
 
@@ -75,4 +75,5 @@ In 1972 the Lasman Valley League won back a seat, taking it from the Freemen Lea
 - The seat allocation formula is unestablished. The senators are unnamed.
 - The 1972 to 1976 results and the 1974 landslide's distribution by state: session proposals, 06/12/2026, written at the author's request. The 1974 Senate landslide for the Democratic Union is from [[Continental Divide]].
 - SESSION CANON, author decision 06/12/2026: the seats of a party banned under the [[MAGEN act]] pass at once to the next list in the state's last result, so the Senate stays at 50 seats.
+- The Modern Cericeiro Movement's move to the Democratic Union in 1973: author, 06/12/2026. From 1973 the Liberal federation has no affiliate in Misocévia.
 %%

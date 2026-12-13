@@ -48,10 +48,10 @@ Every election of the decade returned the same parties to the seats contested.
 
 | Party | Federation | 1970 | 1972 | 1974 | 1976 |
 | --- | --- | :-: | :-: | :-: | :-: |
-| [[For the Republic!]] | None; [[Susian Democratic Union]] from 1974 | 3 | 3 | 4 | 4 |
+| [[For the Republic!]] | None; [[Susian Democratic Union]] from 1973 | 3 | 3 | 4 | 4 |
 | Unnamed party | [[Susian Liberal Party]] | 2 | 2 | 1 | 1 |
 
-For the Republic! joined the Democratic Union with [[Čalsor Boňár]] in 1974, and in that year's Senate landslide won both seats contested, taking one from the Liberal affiliate.
+For the Republic! joined the Democratic Union in 1973, as [[Čalsor Boňár]] rose to its nomination, and in the 1974 Senate landslide won both seats contested, taking one from the Liberal affiliate.
 
 %% TODO: results from 1978 onward. %%
 

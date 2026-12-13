@@ -34,7 +34,13 @@ wings:
   - 
 area_served: "[[Misocévia]]"
 international_affiliation:
-national_affiliation: "[[Susian Liberal Party]]"
+national_affiliation:
+  - federation: "[[Susian Liberal Party]]"
+    start_year: 1954
+    end_year: 1973
+  - federation: "[[Susian Democratic Union]]"
+    start_year: 1973
+    end_year:
 regional_affiliation:
 era:
   - republican-era
@@ -65,4 +71,5 @@ In the first [[Susian Senate]] election of 1954 the party won two of Misocévia'
 - political_position and headquarters: proposed in session and confirmed by the author, 06/12/2026.
 - Party, name and ideologies: author, 06/12/2026. Federation and 1954 seats: proposed in session and confirmed by the author, 06/12/2026.
 - political_position changed by author decision, 06/12/2026: Right to Centre-right.
+- Author, 06/12/2026: the party leaves the Liberal federation for the [[Susian Democratic Union]] in 1973, after the [[Sutsa-Fuhu]] outcome, during the presidency of [[Ergagério Sienes]]. Parties can change federation at any time.
 %%
