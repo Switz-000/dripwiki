@@ -12,7 +12,7 @@ known_for:
 sex: Male
 birth:
   year: 1927
-  city:
+  city: "[[Piyejňe]]"
   state: "[[Postia]]"
   country: "[[Dripstanian Empire]]"
 death:
