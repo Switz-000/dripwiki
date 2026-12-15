@@ -27,7 +27,7 @@ President of the Nation (President)
 |  5  |  [[Pismon Goltanni]]  | 2029-2031 |       [[The Confian Home]]       | [[Kunsek Aljerni]] |                           Impeached                           |                 Populist right                  |
 |  6  |  [[Kunsek Aljerni]]   | 2031-2032 | [[Liberty! with Kunsek Aljerni]] |  *Office vacant*   |            Took office as vice-president; resigned            |           Libertarian (Neo-Versijian)           |
 |  7  |   [[Japlen Razol]]    | 2032-2033 |   [[Confian Democratic Party]]   |                    |  Took office as pro tempore speaker of the National Assembly  |                  Centre-right                   |
-|  8  | [[Kalsaper Jasretej]] | 2033-2037 |          [[Atom Party]]          |                    |                                                               |            [[Modernism\|Modernist]]             |
+|  8  | [[Kalsaper Jasretej]] | 2034-2038 |          [[Atom Party]]          |                    |                                                               |            [[Modernism\|Modernist]]             |
 |  9  |                       | 2038-2042 |                                  |                    |                                                               |                                                 |
 | 10  | [[Kalsaper Jasretej]] | 2043-2047 |          [[Atom Party]]          |                    |                                                               |            [[Modernism\|Modernist]]             |
 | 11  |                       | 2048-2052 |                                  |                    |                                                               |                                                 |
@@ -48,7 +48,7 @@ Presidents of the Council of Commissars of the United Syndicates of Confia (Prim
 |  -  |   *[[Noljež Teššan]]* (interim)    |    1996     |         [[Syndicalist League]]          |                                            [[List of Confian elections#1996 coup\|1996 coup]]                                             |
 |  7  |         [[Noljež Teššan]]          | 1996 - 1998 |         [[Syndicalist League]]          | [[List of Confian elections#1996 Confian general election\|1996 snap]], [[List of Confian elections#1997 Confian general election\|1997]] |
 |  8  |       [[Grawolja Lasmanna]]        | 1998 - 2000 |              *Independent*              |                                  [[List of Confian elections#1998 Confian general election\|1998 snap]]                                   |
-|  9  |        [[Ganzer Teahowić]]         | 2001 - 2009 |         [[Syndicalist League]]          |   [[List of Confian elections#2000 Confian general election\|2000]], [[List of Confian elections#2000 Confian general election\|2000]]    |
+|  9  |        [[Ganzer Teahowić]]         | 2001 - 2009 |         [[Syndicalist League]]          |   [[List of Confian elections#2000 Confian general election\|2000]], [[List of Confian elections#2000 Confian general election\|2003]]    |
 Presidents of the Confian Nation (President of the Nation/President)
 
 | No. |                Name                |    Term     |                                                                                Party                                                                                 |                                Election                                |             Reason for leaving office             |

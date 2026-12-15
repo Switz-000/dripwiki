@@ -212,7 +212,15 @@ Standard election. Produced an SF-MN-KLjP coalition.
 
 ## 2006 Confian general election
 
+## 2008 Confian presidential election
 
+## 2013 Confian presidential election
+
+## 2018 Confian presidential election
+
+## 2023 Confian presidential election
+
+## 2028 Confian presidential election
 
 
 See also
