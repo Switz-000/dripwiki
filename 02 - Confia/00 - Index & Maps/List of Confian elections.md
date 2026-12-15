@@ -14,11 +14,13 @@ meta:
 ---
 This is a list of [[Confia|Confian]] elections. 
 ## 1956 Confian general election
+Low turnout
 
-|              Party               |        Leader        | Seats (%) | Votes (%) |   Status   |
-| :------------------------------: | :------------------: | :-------: | :-------: | :--------: |
-|  [[Confian Syndicalist Union]]   | [[Lorelaj Paulowić]] |  228/354  |           | Government |
-| [[Progressive Republican Party]] |  [[Mariana Torres]]  |  126/354  |           | Opposition |
+|              Party               |        Leader        |     Seats (%)      |        Votes (%)        |   Status   |
+| :------------------------------: | :------------------: | :----------------: | :---------------------: | :--------: |
+|  [[Confian Syndicalist Union]]   | [[Lorelaj Paulowić]] |  228/354 (66.4%)   |                         | Government |
+| [[Progressive Republican Party]] |  [[Mariana Torres]]  |  126/354 (35.6%)   |                         | Opposition |
+|            **Total**             |       **N/A**        | **354/354 (100%)** | **14.3 million (100%)** |  **N/A**   |
 
 ## 1956 Confian presidential election
 The first election for head of state in the history of independent Confia. It was also the only presidential election in Confian history to be held indirectly, citing lack of civilian infrastructure for vote collecting for an universal suffrage vote. The only two candidates were [[Lorelaj Paulowić]] of the [[Confian Syndicalist Union]] and [[Mariana Torres]] of the [[Progressive Republican Party]]. The former was victorious and went on to institute the [[Presidential Empowerment Amendment]].
