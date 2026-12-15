@@ -40,7 +40,7 @@ Advocates: [[Modernist Alliance]], [[Lischev-Verene]]
 
 Positions:
 Advocates: [[Atom Party]] (2013-2033), [[Nis Soler]], [[Kurki Sirol]]
-#### Technocracy Modernism
+#### Technocratic Modernism
 
 Positions:
 Advocates: [[Atom Party]] (2033-), [[Kalsaper Jasretej]], [[Armoljub Janić Zinrijan]]
