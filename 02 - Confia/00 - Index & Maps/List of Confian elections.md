@@ -159,13 +159,14 @@ Standard election. Produced a SF minority government with LjF toleration.
 
 Standard election. It was won by [[Boris Serec]].
 
-|                Candidate                |                  Party                  | Votes (%) |  Status   |
-| :-------------------------------------: | :-------------------------------------: | :-------: | :-------: |
-| [[Katerina Armoljubca Nožeslawna\|KAN]] |         [[Syndicalist League]]          |  (34.1%)  | 2nd round |
-|             [[Boris Serec]]             |      [[Armotist Democratic Party]]      |  (30.4%)  | 2nd round |
-|            [[Laus Darizel]]             |             [[Ljudewlaš!]]              |  (15.2%)  | Defeated  |
-|          [[Saserna Kašdunna]]           |           [[Mi, Niteraljci!]]           |  (5.2%)   | Defeated  |
-|          [[Genrih Maskernie]]           | [[Movement for Syndicalist Renovation]] |  (0.5%)   | Defeated  |
+|                Candidate                |                  Party                  | Votes (%)  |  Status   |
+| :-------------------------------------: | :-------------------------------------: | :--------: | :-------: |
+| [[Katerina Armoljubca Nožeslawna\|KAN]] |         [[Syndicalist League]]          |  (34.1%)   | 2nd round |
+|             [[Boris Serec]]             |      [[Armotist Democratic Party]]      |  (30.4%)   | 2nd round |
+|            [[Laus Darizel]]             |             [[Ljudewlaš!]]              |  (15.2%)   | Defeated  |
+|          [[Saserna Kašdunna]]           |           [[Mi, Niteraljci!]]           |   (5.2%)   | Defeated  |
+|          [[Genrih Maskernie]]           | [[Movement for Syndicalist Renovation]] |   (0.5%)   | Defeated  |
+|                **Total**                |                 **N/A**                 | **(100%)** |  **N/A**  |
 
 2nd round
 
@@ -173,6 +174,7 @@ Standard election. It was won by [[Boris Serec]].
 | :-------------------------------------: | :---------------------------: | :-------: | :------: |
 |             [[Boris Serec]]             | [[Armotist Democratic Party]] |  (52.2%)  | Elected  |
 | [[Katerina Armoljubca Nožeslawna\|KAN]] |    [[Syndicalist League]]     |  (47.8%)  | Defeated |
+|                  **Total**                  |              **N/A**              |  **(100%)**   |   **N/A**    |
 
 ## 1996 Confian confidence vote
 
@@ -203,6 +205,12 @@ Snap election called after Boris Serec's resignation.
 ## 2000 Confian general election
 
 Standard election. First election after the collapse of the [[Armotist Democratic Party]]. Produced an SF-MN-KLjP coalition.
+
+## 2003 Confian general election
+
+Standard election. Produced an SF-MN-KLjP coalition.
+
+## 2006 Confian general election
 
 
 
