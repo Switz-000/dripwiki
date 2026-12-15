@@ -28,9 +28,9 @@ President of the Nation (President)
 |  6  |  [[Kunsek Aljerni]]   | 2031-2032 | [[Liberty! with Kunsek Aljerni]] |  *Office vacant*   |            Took office as vice-president; resigned            |           Libertarian (Neo-Versijian)           |
 |  7  |   [[Japlen Razol]]    | 2032-2033 |   [[Confian Democratic Party]]   |                    |  Took office as pro tempore speaker of the National Assembly  |                  Centre-right                   |
 |  8  | [[Kalsaper Jasretej]] | 2034-2038 |          [[Atom Party]]          |                    |                                                               |            [[Modernism\|Modernist]]             |
-|  9  |                       | 2038-2042 |                                  |                    |                                                               |                                                 |
-| 10  | [[Kalsaper Jasretej]] | 2043-2047 |          [[Atom Party]]          |                    |                                                               |            [[Modernism\|Modernist]]             |
-| 11  |                       | 2048-2052 |                                  |                    |                                                               |                                                 |
+|  9  |                       | 2039-2043 |                                  |                    |                                                               |                                                 |
+| 10  | [[Kalsaper Jasretej]] | 2044-2048 |          [[Atom Party]]          |                    |                                                               |            [[Modernism\|Modernist]]             |
+| 11  |                       | 2049-2053 |                                  |                    |                                                               |                                                 |
 # Syndicalist Republic (1977-2009)
 
 Presidents of the Council of Commissars of the United Syndicates of Confia (Prime Minister)
