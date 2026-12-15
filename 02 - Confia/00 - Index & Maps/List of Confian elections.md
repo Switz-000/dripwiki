@@ -18,17 +18,18 @@ Low turnout
 
 |              Party               |        Leader        |     Seats (%)      |        Votes (%)        |   Status   |
 | :------------------------------: | :------------------: | :----------------: | :---------------------: | :--------: |
-|  [[Confian Syndicalist Union]]   | [[Lorelaj Paulowić]] |  228/354 (66.4%)   |                         | Government |
-| [[Progressive Republican Party]] |  [[Mariana Torres]]  |  126/354 (35.6%)   |                         | Opposition |
+|  [[Confian Syndicalist Union]]   | [[Lorelaj Paulowić]] |  228/354 (66.4%)   |  10.4 million (72.7%)   | Government |
+| [[Progressive Republican Party]] |  [[Mariana Torres]]  |  126/354 (35.6%)   |  3.90 million (27.3%)   | Opposition |
 |            **Total**             |       **N/A**        | **354/354 (100%)** | **14.3 million (100%)** |  **N/A**   |
 
 ## 1956 Confian presidential election
 The first election for head of state in the history of independent Confia. It was also the only presidential election in Confian history to be held indirectly, citing lack of civilian infrastructure for vote collecting for an universal suffrage vote. The only two candidates were [[Lorelaj Paulowić]] of the [[Confian Syndicalist Union]] and [[Mariana Torres]] of the [[Progressive Republican Party]]. The former was victorious and went on to institute the [[Presidential Empowerment Amendment]].
 
-|      Candidate       |              Party               |  Votes (%)  |  Status  |
-| :------------------: | :------------------------------: | :---------: | :------: |
-| [[Lorelaj Paulowić]] |  [[Confian Syndicalist Union]]   | *228 seats* | Elected  |
-|  [[Mariana Torres]]  | [[Progressive Republican Party]] | *126 seats* | Defeated |
+|      Candidate       |              Party               |    Votes (%)    |  Status  |
+| :------------------: | :------------------------------: | :-------------: | :------: |
+| [[Lorelaj Paulowić]] |  [[Confian Syndicalist Union]]   |   *228 seats*   | Elected  |
+|  [[Mariana Torres]]  | [[Progressive Republican Party]] |   *126 seats*   | Defeated |
+|      **Total**       |             **N/A**              | ***354 seats*** | **N/A**  |
 ## 1977 Confian general election
 
 The first nationwide democratic parliamentary election with universal suffrage in Confian history, following the [[Bayonet Revolution]]. It produced a KNP-LjWP coalition. Turnout was 85.1%
@@ -160,18 +161,18 @@ Standard election. It was won by [[Boris Serec]].
 
 |                Candidate                |                  Party                  | Votes (%) |  Status   |
 | :-------------------------------------: | :-------------------------------------: | :-------: | :-------: |
-| [[Katerina Armoljubca Nožeslawna\|KAN]] |         [[Syndicalist League]]          |   34.1%   | 2nd round |
-|             [[Boris Serec]]             |      [[Armotist Democratic Party]]      |   30.4%   | 2nd round |
-|            [[Laus Darizel]]             |             [[Ljudewlaš!]]              |   15.2%   |           |
-|          [[Saserna Kašdunna]]           |           [[Mi, Niteraljci!]]           |   5.2%    | Defeated  |
-|          [[Genrih Maskernie]]           | [[Movement for Syndicalist Renovation]] |   0.5%    | Defeated  |
+| [[Katerina Armoljubca Nožeslawna\|KAN]] |         [[Syndicalist League]]          |  (34.1%)  | 2nd round |
+|             [[Boris Serec]]             |      [[Armotist Democratic Party]]      |  (30.4%)  | 2nd round |
+|            [[Laus Darizel]]             |             [[Ljudewlaš!]]              |  (15.2%)  | Defeated  |
+|          [[Saserna Kašdunna]]           |           [[Mi, Niteraljci!]]           |  (5.2%)   | Defeated  |
+|          [[Genrih Maskernie]]           | [[Movement for Syndicalist Renovation]] |  (0.5%)   | Defeated  |
 
 2nd round
 
 |                Candidate                |             Party             | Votes (%) |  Status  |
 | :-------------------------------------: | :---------------------------: | :-------: | :------: |
-|             [[Boris Serec]]             | [[Armotist Democratic Party]] |   52.2%   | Elected  |
-| [[Katerina Armoljubca Nožeslawna\|KAN]] |    [[Syndicalist League]]     |   47.8%   | Defeated |
+|             [[Boris Serec]]             | [[Armotist Democratic Party]] |  (52.2%)  | Elected  |
+| [[Katerina Armoljubca Nožeslawna\|KAN]] |    [[Syndicalist League]]     |  (47.8%)  | Defeated |
 
 ## 1996 Confian confidence vote
 
