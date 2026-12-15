@@ -27,8 +27,8 @@ The first election for head of state in the history of independent Confia. It wa
 
 |      Candidate       |              Party               |    Votes (%)    |  Status  |
 | :------------------: | :------------------------------: | :-------------: | :------: |
-| [[Lorelaj Paulowić]] |  [[Confian Syndicalist Union]]   |   *228 seats*   | Elected  |
-|  [[Mariana Torres]]  | [[Progressive Republican Party]] |   *126 seats*   | Defeated |
+| [[Lorelaj Paulowić]] |  [[Confian Syndicalist Union]]   |  *228 (66.4%)*  | Elected  |
+|  [[Mariana Torres]]  | [[Progressive Republican Party]] |  *126 (35.6%)*  | Defeated |
 |      **Total**       |             **N/A**              | ***354 seats*** | **N/A**  |
 ## 1977 Confian general election
 
