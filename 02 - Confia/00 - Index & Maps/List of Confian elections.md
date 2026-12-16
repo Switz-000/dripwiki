@@ -224,8 +224,7 @@ The first elections under the 2008 constitution. [[Ganzer Teahowić]] was electe
 [[Nisa Peskilonna]] was reelected.
 ## 2023 Confian presidential election
 
-[[Pawlăn Listewi]] was elected. Listewi ran on a campaign of overcoming political polarization
-
+[[Pawlăn Listewi]] was elected. Listewi, a former general who served in the [[War of Arempur]], ran as an independent on a platform of overcoming political polarization.
 ## 2028 Confian presidential election
 
 [[Pismon Goltanni]] was elected.
