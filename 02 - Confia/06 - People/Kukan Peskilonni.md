@@ -98,4 +98,4 @@ meta:
   verified: false
   image:
 ---
-Kukan Jaganowić Peskilonni
+**Kukan Jaganowić Peskilonni** was a [[Confia|Confian]] politician and landowner.
