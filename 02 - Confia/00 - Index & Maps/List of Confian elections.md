@@ -212,16 +212,23 @@ Standard election. Produced an SF-MN-KLjP coalition.
 
 ## 2006 Confian general election
 
+Standard election. Produced an SF-MN coalition.
 ## 2008 Confian presidential election
 
+The first elections under the 2008 constitution. [[Ganzer Teahowić]] was elected.
 ## 2013 Confian presidential election
 
+[[Nisa Peskilonna]] was elected.
 ## 2018 Confian presidential election
 
+[[Nisa Peskilonna]] was reelected.
 ## 2023 Confian presidential election
+
+[[Pawlăn Listewi]] was elected. Listewi ran on a campaign of overcoming political polarization
 
 ## 2028 Confian presidential election
 
+[[Pismon Goltanni]] was elected.
 
 See also
 [[List of Confian leaders]]
