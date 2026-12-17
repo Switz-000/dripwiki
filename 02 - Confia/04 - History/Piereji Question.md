@@ -1,3 +1,13 @@
+---
+type: concept
+era:
+  - paulowic-regime
+  - syndicalist-republic
+tags:
+  - politics/diplomacy
+  - politics/governance
+  - belief/ideology
+---
 Until 1986, the first article of the [[Confia|Confian]] constitution read as follows:
 >"Confia is the Racpalian nation located in the  [[Dripstanian Continent]] whose religion is the [[Armotist Church of the Confian Synod]]. Its government is democratic and [[Syndicalism|syndicalist]]."
 
