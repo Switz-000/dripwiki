@@ -98,4 +98,4 @@ meta:
   verified: false
   image:
 ---
-**Kukan Jaganowić Peskilonni** was a [[Confia|Confian]] politician and landowner.
+**Kukan Jaganowić Peskilonni** was a [[Confia|Confian]] politician and landowner. A member of the influential Peskilonni family, he was the brother of [[Nisa Peskilonna]]. Peskilonni controversially served as Director of the [[Central Bank of the Confian Nation]] after it was subjugated by [[Boris Serec]].

@@ -23,7 +23,7 @@ think_tank:
 youth_wing:
 paramilitary:
 ideology:
-  -
+  - National conservatism
 political_position:
   - Right
 wings:
