@@ -12,7 +12,7 @@ meta:
   verified: false
   image: null
 ---
-This is a list of [[Confia|Confian]] elections. 
+	This is a list of [[Confia|Confian]] elections. 
 ## 1956 Confian general election
 Low turnout
 
