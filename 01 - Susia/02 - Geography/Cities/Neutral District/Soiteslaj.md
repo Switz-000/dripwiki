@@ -4,8 +4,8 @@ country: "[[Susia]]"
 state: "[[Neutral District]]"
 founded: 1874
 founded_by: "[[Jartes II]]"
-population_2080: 2500000
-population_2000:
+population_2080:
+population_2000: 4359843
 population_1970:
 landlocked: true
 aliases:

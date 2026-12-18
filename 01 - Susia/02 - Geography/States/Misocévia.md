@@ -10,8 +10,8 @@ cities:
   - "[[Niqueparj]]"
   - "[[Yatovarlaj]]"
   - "[[Lore-Kurji]]"
-population_2080: 25000000
-population_2000:
+population_2080:
+population_2000: 43709040
 population_1970:
 hemisphere: eastern
 latitude_region: center

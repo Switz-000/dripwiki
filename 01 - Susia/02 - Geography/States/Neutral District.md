@@ -9,8 +9,8 @@ capital: "[[Soiteslaj]]"
 largest_city: "[[Soiteslaj]]"
 cities:
   - "[[Soiteslaj]]"
-population_2080: 2800000
-population_2000:
+population_2080:
+population_2000: 4800000
 population_1970:
 hemisphere: eastern
 latitude_region: center
