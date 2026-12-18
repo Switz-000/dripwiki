@@ -8,8 +8,8 @@ capital: "[[Donetruže]]"
 largest_city: "[[Donetruže]]"
 cities:
   - "[[Donetruže]]"
-population_2080: 35000000
-population_2000:
+population_2080:
+population_2000: 35490960
 population_1970:
 hemisphere: eastern
 latitude_region: south

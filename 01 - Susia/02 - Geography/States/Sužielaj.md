@@ -9,8 +9,8 @@ largest_city: "[[Sužielaj city]]"
 cities:
   - "[[Sužielaj city]]"
   - "[[Damčev]]"
-population_2080: 36000000
-population_2000:
+population_2080:
+population_2000: 46350216
 population_1970:
 hemisphere: eastern
 latitude_region: center

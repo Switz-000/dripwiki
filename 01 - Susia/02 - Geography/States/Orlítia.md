@@ -10,8 +10,8 @@ cities:
   - "[[Hǎvesna]]"
   - "[[Velúria]]"
   - "[[Razrij]]"
-population_2080: 27000000
-population_2000:
+population_2080:
+population_2000: 22691556
 population_1970:
 hemisphere: western
 latitude_region: south

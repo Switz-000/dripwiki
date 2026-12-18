@@ -8,8 +8,8 @@ capital: "[[Kruie ro Yietre]]"
 largest_city: "[[Kruie ro Yietre]]"
 cities:
   - "[[Kruie ro Yietre]]"
-population_2080: 15000000
-population_2000:
+population_2080:
+population_2000: 17781984
 population_1970:
 hemisphere: western
 latitude_region: south
