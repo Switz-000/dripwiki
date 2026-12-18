@@ -15,7 +15,7 @@ cities:
   - "[[Forchev]]"
   - "[[Jaffnidia]]"
 population_2080:
-population_2000: 46350216
+population_2000: 48340195
 population_1970:
 hemisphere: western
 latitude_region: center
