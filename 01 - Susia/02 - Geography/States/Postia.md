@@ -11,8 +11,8 @@ cities:
   - "[[Nikuria]]"
   - "[[New Duloc]]"
   - "[[Noňofriye]]"
-population_2080: 45000000
-population_2000:
+population_2080:
+population_2000: 48324799
 population_1970:
 hemisphere: western
 latitude_region: center

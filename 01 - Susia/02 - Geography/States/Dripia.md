@@ -14,7 +14,7 @@ cities:
   - "[[Poremoj]]"
   - "[[Forchev]]"
   - "[[Jaffnidia]]"
-population_2080: 40000000
+population_2080: 46930489
 population_2000:
 population_1970:
 hemisphere: western
