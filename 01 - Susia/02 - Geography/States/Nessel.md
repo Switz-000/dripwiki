@@ -9,8 +9,8 @@ largest_city: "[[Kloshijie]]"
 cities:
   - "[[Kloshijie]]"
   - "[[Olodkeslaj]]"
-population_2080: 8300000
-population_2000:
+population_2080:
+population_2000: 3135672
 population_1970:
 hemisphere: western
 latitude_region: north
@@ -43,7 +43,7 @@ tags:
 meta:
   stub: false
   verified: false
-  image: null
+  image:
 ---
 
 **Nessel** is a state in northern [[Susia]], bordered by the [[Sea of Galil]] to the north and west, [[New Celiolaj]] to the east and [[Dripia]] to the south. Its capital and largest city is [[Kloshijie]]. It is the only Susian state in which [[Doremojism]] rather than [[Reformed Armotism]] is the majority religion, and it held greater autonomy under the empire than the other provinces.

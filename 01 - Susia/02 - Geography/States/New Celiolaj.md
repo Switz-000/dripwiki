@@ -9,8 +9,8 @@ capital: "[[Unarete]]"
 largest_city: "[[Unarete]]"
 cities:
   - "[[Unarete]]"
-population_2080: 5500000
-population_2000:
+population_2080:
+population_2000: 2041776
 population_1970:
 hemisphere: eastern
 latitude_region: north
@@ -48,7 +48,7 @@ tags:
 meta:
   stub: false
   verified: false
-  image: null
+  image:
 ---
 
 **New Celiolaj** (Susian: *Rǎz Celiolaj*) is a state in northern [[Susia]], bordered by [[Nessel]] to the west, [[Dripia]] and [[Misocévia]] to the south, [[Drippalia]] to the east and the [[Sea of Galil]] to the north. Its capital and largest city is [[Unarete]]. The state is the former Tekur Territory, into which the Tekur population of the [[Kingdom of Tekuria]] was deported in the [[March Against the Sun]], and [[Tekur Susians]] make up approximately 40% of its population.
