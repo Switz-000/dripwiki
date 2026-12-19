@@ -88,5 +88,3 @@ Kaminoan cigars are renowned for their distinct flavor and are popular with elit
 ### Other facts
 
 - The [[Huttivia]] region is the region where the [[Khetre river]] flows into the ocean and was a source for dispute between the Zaphonians and Bakuro peoples for millenia. The [[Jertele-Glann Dam]] in Kamino is located in this region, an important source of energy for Kamino.
-    
-- Kaminoan cigars are very renowned having a distinct flavor and being popular with the elites
