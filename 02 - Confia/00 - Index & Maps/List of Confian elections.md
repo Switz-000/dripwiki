@@ -12,7 +12,7 @@ meta:
   verified: false
   image: null
 ---
-	This is a list of [[Confia|Confian]] elections. 
+This is a list of [[Confia|Confian]] elections. 
 ## 1956 Confian general election
 Low turnout
 
@@ -27,8 +27,8 @@ The first election for head of state in the history of independent Confia. It wa
 
 |      Candidate       |              Party               |    Votes (%)    |  Status  |
 | :------------------: | :------------------------------: | :-------------: | :------: |
-| [[Lorelaj Paulowić]] |  [[Confian Syndicalist Union]]   |  *228 (66.4%)*  | Elected  |
-|  [[Mariana Torres]]  | [[Progressive Republican Party]] |  *126 (35.6%)*  | Defeated |
+| [[Lorelaj Paulowić]] |  [[Confian Syndicalist Union]]   |  *270 (76.2%)*  | Elected  |
+|  [[Mariana Torres]]  | [[Progressive Republican Party]] |  *144 (40.7%)*  | Defeated |
 |      **Total**       |             **N/A**              | ***354 seats*** | **N/A**  |
 ## 1977 Confian general election
 
@@ -170,11 +170,11 @@ Standard election. It was won by [[Boris Serec]].
 
 2nd round
 
-|                Candidate                |             Party             | Votes (%) |  Status  |
-| :-------------------------------------: | :---------------------------: | :-------: | :------: |
-|             [[Boris Serec]]             | [[Armotist Democratic Party]] |  (52.2%)  | Elected  |
-| [[Katerina Armoljubca Nožeslawna\|KAN]] |    [[Syndicalist League]]     |  (47.8%)  | Defeated |
-|                  **Total**                  |              **N/A**              |  **(100%)**   |   **N/A**    |
+|                Candidate                |             Party             | Votes (%)  |  Status  |
+| :-------------------------------------: | :---------------------------: | :--------: | :------: |
+|             [[Boris Serec]]             | [[Armotist Democratic Party]] |  (52.2%)   | Elected  |
+| [[Katerina Armoljubca Nožeslawna\|KAN]] |    [[Syndicalist League]]     |  (47.8%)   | Defeated |
+|                **Total**                |            **N/A**            | **(100%)** | **N/A**  |
 
 ## 1996 Confian confidence vote
 
@@ -230,7 +230,7 @@ The first elections under the 2008 constitution. [[Ganzer Teahowić]] was electe
 [[Pismon Goltanni]] was elected, with [[Kunsek Aljerni]] as his running mate.
 ## 2032 Confian presidential election
 
-[[Kalsaper Jasretej]] was elected
+[[Kalsaper Jasretej]] was elected, with [[Kurki Sirol]] as their running mate.
 
 See also
 [[List of Confian leaders]]
