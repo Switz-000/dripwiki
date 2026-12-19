@@ -112,6 +112,8 @@ Towards the end of his life, Karnej took interest in the early [[Modernism|Moder
 
 ## Quotes
 
+>Tell me, is there any proposal [[Boris Serec|your]] [[Ragged-sleeve|cronies]] will not turn into an open-air orgy?
+>Laus Karnej (1988, alleged by [[Japlen Razol]] in the latter's memoir)
 
 >I am Karnej, I am not red.
 >Laus Karnej (1990)

@@ -227,7 +227,10 @@ The first elections under the 2008 constitution. [[Ganzer Teahowić]] was electe
 [[Pawlăn Listewi]] was elected. Listewi, a former general who served in the [[War of Arempur]], ran as an independent on a platform of overcoming political polarization.
 ## 2028 Confian presidential election
 
-[[Pismon Goltanni]] was elected.
+[[Pismon Goltanni]] was elected, with [[Kunsek Aljerni]] as his running mate.
+## 2032 Confian presidential election
+
+[[Kalsaper Jasretej]] was elected
 
 See also
 [[List of Confian leaders]]
