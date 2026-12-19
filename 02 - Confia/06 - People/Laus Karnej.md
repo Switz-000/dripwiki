@@ -113,11 +113,11 @@ Towards the end of his life, Karnej took interest in the early [[Modernism|Moder
 ## Quotes
 
 >Tell me, is there any proposal [[Boris Serec|your]] [[Ragged-sleeve|cronies]] will not turn into an open-air orgy?
->Laus Karnej (1988, alleged by [[Japlen Razol]] in the latter's memoir)
+>― Laus Karnej (1988, alleged by [[Japlen Razol]] in the latter's memoir)
 
 >I am Karnej, I am not red.
->Laus Karnej (1990)
+>― Laus Karnej (1990)
 >*Note: the quote is a pun. In Confian: "Jaz săm Karnej, nesăm karnejăn."*
 
 >I asked [[Boris Serec|Serec]] for an administered exchange rate, he gave me a peg with a backchannel for his cronies. I asked for industrial policy, he gave me a slush fund program. I asked for a developed Confian economy, he handed it to [[Katerina Armoljubca Nožeslawna|KAN]] concentrated, inefficient, and with [[1988 Confian credit crunch|in crisis]].
->Laus Karnej (1995)
+>― Laus Karnej (1995)
