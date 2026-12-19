@@ -65,7 +65,7 @@ After the death of Perrilon Algyn in 1976, his son [[Jedre Algyn]] took power.
 
 In 1979, Kamino was forced to float the Juffan due to lack of foreign currency to support its currency peg to the Drip, devaluing the currency in 30/07/1979 from D$ 1,00 = KMJ 5,00 to D$ 1,00 = KMJ 17,53 overnight.
 
-He started a war with [[Macoshill]], for which the [[ODDN]] imposed severe sanctions on Kamino. The invasion failed, and Jedre Algyn was deposed in the [[Lily Revolution]] of 1979.
+To fight the government's impopularity following the crisis,  started a war with [[Macoshill]], for which the [[ODDN]] imposed severe sanctions on Kamino. The invasion failed, and Jedre Algyn was deposed in the [[Lily Revolution]] of 1979.
 
 ### Lily Republic
 
