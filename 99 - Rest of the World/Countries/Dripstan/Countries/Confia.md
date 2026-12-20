@@ -126,7 +126,7 @@ The snap elections of 1980 produced a [[Confian Liberal Party]] majority governm
 
 The Confian economy is the second largest in the Dripstanian continent both nominal (TĐ2.2 trillion) and per-capita terms, at about TĐ17,900 per person in 2003. Its most prominent sectors are electronics, green manufacturing, technology and services. Confia's currency is the New Swobo (Н¢), established in 1980 during the [[New Torch Plan]]. The country's monetary authority, the [[Central Bank of the Confian Nation]], is constitutionally autonomous.
 
-Confia's economy was historically concentrated in [[Ragged-sleeve|ragged-sleeve]] conglomerates such as [[PIKW]], [[Ražaw]], and [[Žošewoš Machinery]]. During the 1980s and 1990s, Confia engaged in market-based reforms that reduced and modernized its regulatory apparatus, as well as the process of "desyndicalization" of the political and economic scene, which saw syndicates turn from vectors for ragged-sleeve control to vehicles for sectoral bargaining.
+Confia's economy was historically concentrated in [[Ragged-sleeve|ragged-sleeve]] conglomerates such as [[PIKW]], [[Ražaw]], and [[Žošewoš Machinery]]. During the 1990s and 2000s, Confia engaged in market-based reforms that reduced and modernized its regulatory apparatus, as well as the process of "desyndicalization" of the political and economic scene, which saw syndicates turn from vectors for ragged-sleeve control to vehicles for sectoral bargaining.
 
 # Military
 
@@ -138,7 +138,7 @@ Confia abolished mandatory military service in 1978.
 Confia is a member of the [[ODDN|Organization of the Democratic Dripstanian Nations]], having joined it in 1993. It signed the [[Lasman Economic Initiative]] with [[Susia]] in 1995 and ratified it in 2000.
 # Culture and society
 
-Confian culture is influenced by [[Racpalia|Racpalian]] philosophies, which put an emphasis on communitarianism, steadiness and self-realization through study and meditation. 
+Confian culture is influenced by [[Racpalia|Racpalian]] philosophies, which put an emphasis on communitarianism, steadiness and self-realization through study and meditation. The Confian national identity has its basis in [[Wanašer Gerzăn]]'s nationalist works.
 ### Religion 
 
 The vast majority of Confians are part of the [[Armotist Church of the Confian Synod]], an [[Armotism|Armotist]] synod which developed from the traditionalist tradition, influenced by [[Racpalia|Racpalian]] mysticism.
