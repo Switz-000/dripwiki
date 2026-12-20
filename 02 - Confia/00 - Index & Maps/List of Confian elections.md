@@ -30,6 +30,16 @@ The first election for head of state in the history of independent Confia. It wa
 | [[Lorelaj Paulowić]] |  [[Confian Syndicalist Union]]   |  *270 (76.2%)*  | Elected  |
 |  [[Mariana Torres]]  | [[Progressive Republican Party]] |  *144 (40.7%)*  | Defeated |
 |      **Total**       |             **N/A**              | ***354 seats*** | **N/A**  |
+## 1960 Confian general election
+
+The first election held after the Presidential Empowerment Amendment and the institution of the [[Confian Syndicalist Union]] as the only legal party. This election allowed the regime to fuse the party's institution with the country's own.
+
+|             Party             |        Leader        |     Seats (%)      |        Votes (%)        |   Status   |
+| :---------------------------: | :------------------: | :----------------: | :---------------------: | :--------: |
+| [[Confian Syndicalist Union]] | [[Lorelaj Paulowić]] |   354/354 (100%)   |   15.1 million (100%)   | Government |
+|           **Total**           |       **N/A**        | **354/354 (100%)** | **15.1 million (100%)** |  **N/A**   |
+
+
 ## 1977 Confian general election
 
 The first nationwide democratic parliamentary election with universal suffrage in Confian history, following the [[Bayonet Revolution]]. It produced a KNP-LjWP coalition. Turnout was 85.1%

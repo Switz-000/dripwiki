@@ -65,7 +65,9 @@ After the death of Perrilon Algyn in 1976, his son [[Jedre Algyn]] took power.
 
 In 1979, the Bank of Kamino was forced to float the Juffan due to lack of foreign currency to support its currency peg to the Drip, devaluing the currency in 30/07/1979 from D$ 1,00 = KMJ 5,00 to D$ 1,00 = KMJ 17,53 overnight. This allowed Kamino's external debt, particularly that with Susian creditors, to baloon from 82% of the GDP in early 1979 to 230% by mid-year, and the cost of servicing the debt to reach 6.4% of the GDP from 1.9% before the crisis..
 
-To fight the government's lack of popularity following the crisis, Jedre started a war with [[Macoshill]] in an attempt to recover the disputed Kosril strip, a fertile piece of land occupied by the kingdom since 19. for which the [[ODDN]] imposed severe sanctions on Kamino. The invasion failed, and Jedre Algyn was deposed in the [[Lily Revolution]] of 1979.
+To fight the government's lack of popularity following the crisis, Jedre started a war with [[Macoshill]] in an attempt to recover the disputed Kosril strip, a fertile piece of land occupied by the kingdom since 1941. The [[ODDN]] imposed severe sanctions on Kamino due to the aggression. The invasion failed, with the Macoshillean army reaching Huttivia in two months. 
+
+Jedre Algyn was deposed in the [[Lily Revolution]] of 1979.
 
 ### Lily Republic
 
