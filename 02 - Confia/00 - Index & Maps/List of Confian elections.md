@@ -38,8 +38,27 @@ The first election held after the Presidential Empowerment Amendment and the ins
 | :---------------------------: | :------------------: | :----------------: | :---------------------: | :--------: |
 | [[Confian Syndicalist Union]] | [[Lorelaj Paulowić]] |   354/354 (100%)   |   15.1 million (100%)   | Government |
 |           **Total**           |       **N/A**        | **354/354 (100%)** | **15.1 million (100%)** |  **N/A**   |
+## 1965 Confian general election
 
+An ordinary election under the [[Paulowić regime]].
 
+|             Party             |        Leader        |     Seats (%)      |        Votes (%)        |   Status   |
+| :---------------------------: | :------------------: | :----------------: | :---------------------: | :--------: |
+| [[Confian Syndicalist Union]] | [[Lorelaj Paulowić]] |   354/354 (100%)   |   19.2 million (100%)   | Government |
+|           **Total**           |       **N/A**        | **354/354 (100%)** | **19.2 million (100%)** |  **N/A**   |
+
+## 1970 Confian general election
+
+An ordinary election under the [[Paulowić regime]].
+
+|             Party             |        Leader        |     Seats (%)      |        Votes (%)        |   Status   |
+| :---------------------------: | :------------------: | :----------------: | :---------------------: | :--------: |
+| [[Confian Syndicalist Union]] | [[Lorelaj Paulowić]] |   354/354 (100%)   |   13.9 million (100%)   | Government |
+|           **Total**           |       **N/A**        | **354/354 (100%)** | **13.9 million (100%)** |  **N/A**   |
+
+## 1975 Confian general election
+
+Cancelled due to the [[Continental War]].
 ## 1977 Confian general election
 
 The first nationwide democratic parliamentary election with universal suffrage in Confian history, following the [[Bayonet Revolution]]. It produced a KNP-LjWP coalition. Turnout was 85.1%
@@ -50,6 +69,7 @@ The first nationwide democratic parliamentary election with universal suffrage i
 |           [[Progressive Republican Party]]            |  [[Mariana Torres]]   |           |           | Government |
 | [[Confian Nation Party (1977)\|Confian Nation Party]] |   [[Kariz Jalnet]]    |           |           | Opposition |
 |             [[Confian Syndicalist Union]]             |  [[Kara Sirtolanna]]  |           |           | Opposition |
+|                                                       |                       |           |           |            |
 ## 1977 Confian presidential election
 It followed the [[Bayonet Revolution]]. It was won by [[Mariana Torres]].
 
