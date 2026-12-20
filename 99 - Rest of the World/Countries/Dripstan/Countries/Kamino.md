@@ -39,7 +39,7 @@ The Bakurian Campaign, one of the four major conquests of [[Jartes I]], began in
 
 After the capture of the fort in [[Imgospalje]] in 1936, [[Emperor Sallemaj]] agreed to grant independence to the Kamino garrison on the condition that it fight the Confianist rebels. The combined armies of [[Confia]] and [[Zaphonia]] nonetheless launched a northern campaign through [[Cadack]] and forced Kamino to capitulate before [[Hutivia]] fell.
 
-From 1944 to 1950, Kamino existed as the [[Free Bakurian Republic]], which joined the [[Free Confian Republic]] under the [[Treaty of Hutivia]]. During this period, 50,000 Bakuro soldiers were sent to fight on the Susian fronts in support of the rebels.
+From 1944 to 1950, Kamino existed as the [[Free Bakurian Republic]], which joined the [[Free Confian Republic]] under the [[Treaty of Huttivia]]. During this period, 50,000 Bakuro soldiers were sent to fight on the Susian fronts in support of the rebels.
     
 
 ### Algyn period (1953-1979)
