@@ -164,4 +164,7 @@ portrait:
 ---
 **Katerina Armoljubca Graljeewina Nožeslawna** (Racpalian Alphabet: Катѣрина Армољубца Граљеевіна Ножеславна), better known by the acronym **KAN**, is a Confian agricultural engineer and politician who served as the 8th Prime Minister and 4th President of the [[Confia|United Syndicates of Confia]]. A staunch [[Syndicalism#New Syndicalism|New Syndicalist]], Nožeslawna was a founding member of the [[Syndicalist League]], and sought to apply its ideals during her political tenure.
 
+## Early life
+
+Nožeslawna was born in [[St Meshon]], [[Karlotopol']] on 12/04 1946 to a middle class family. As a teenager, she joined the [[Organization of the Syndicalist Youth of the Confian Nation]], where membership was mandatory for those between 10 and 18 years old.
 ## Quotes
