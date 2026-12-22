@@ -32,7 +32,7 @@ The first election for head of state in the history of independent Confia. It wa
 |      **Total**       |             **N/A**              | ***354 seats*** | **N/A**  |
 ## 1960 Confian general election
 
-The first election held after the Presidential Empowerment Amendment and the institution of the [[Confian Syndicalist Union]] as the only legal party. This election allowed the regime to fuse the party's institution with the country's own.
+The first election held after the Presidential Empowerment Amendment and the institution of the [[Confian Syndicalist Union]] as the only legal party. This election allowed the regime to fuse the party's institutions with the country's own.
 
 |             Party             |        Leader        |     Seats (%)      |        Votes (%)        |   Status   |
 | :---------------------------: | :------------------: | :----------------: | :---------------------: | :--------: |
