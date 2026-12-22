@@ -67,11 +67,12 @@ The first nationwide democratic parliamentary election with universal suffrage i
 | :---------------------------------------------------: | :-------------------: | :----------------: | :-----------------: | :--------: |
 |           [[Progressive Republican Party]]            |  [[Mariana Torres]]   |    143/354 (%)     |     million (%)     | Government |
 |               [[Confian Liberal Party]]               | [[Senjap Kunsekowić]] |     91/354 (%)     |     million (%)     | Government |
-| [[Confian Nation Party (1977)\|Confian Nation Party]] |   [[Kariz Jalnet]]    |      /354 (%)      |     million (%)     | Opposition |
 | [[Confian Syndicalist Union\|National Labour Party]]  |  [[Kara Sirtolanna]]  |     12/354 (%)     |     million (%)     | Opposition |
+| [[Confian Nation Party (1977)\|Confian Nation Party]] |   [[Kariz Jalnet]]    |     10/354 (%)     |     million (%)     | Opposition |
 |                 [[Democratic League]]                 | [[Sataria Terhalja]]  |     6/354 (%)      |     million (%)     | Opposition |
-|                     Independents                      |          *—*          |      /354 (%)      |     million (%)     | Opposition |
+|                     Independents                      |          *—*          |   12/354 (2.6%)    |     million (%)     | Opposition |
 |                       **Total**                       |        **N/A**        | **354/354 (100%)** | ** million (100%)** |  **N/A**   |
+
 ## 1977 Confian presidential election
 It followed the [[Bayonet Revolution]]. It was won by [[Mariana Torres]].
 
