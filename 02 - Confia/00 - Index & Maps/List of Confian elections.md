@@ -65,13 +65,13 @@ The first nationwide democratic parliamentary election with universal suffrage i
 
 |                         Party                         |        Leader         |     Seats (%)      |      Votes (%)      |   Status   |
 | :---------------------------------------------------: | :-------------------: | :----------------: | :-----------------: | :--------: |
-|           [[Progressive Republican Party]]            |  [[Mariana Torres]]   |    143/354 (%)     |     million (%)     | Government |
-|               [[Confian Liberal Party]]               | [[Senjap Kunsekowić]] |    101/354 (%)     |     million (%)     | Government |
-| [[Confian Syndicalist Union\|National Labour Party]]  |  [[Kara Sirtolanna]]  |     12/354 (%)     |     million (%)     | Opposition |
+|           [[Progressive Republican Party]]            |  [[Mariana Torres]]   |  143/354 (40.4%)   |     million (%)     | Government |
+|               [[Confian Liberal Party]]               | [[Senjap Kunsekowić]] |  111/354 (31.7%)   |     million (%)     | Government |
+| [[Confian Syndicalist Union\|National Labour Party]]  |  [[Kara Sirtolanna]]  |   17/354 (4.8%)    |     million (%)     | Opposition |
 | [[Confian Nation Party (1977)\|Confian Nation Party]] |   [[Kariz Jalnet]]    |     8/354 (%)      |     million (%)     | Opposition |
-|                 [[Confia Rightwards]]                 |   [[Laus Darizel]]    |     24/354 (%)     |                     | Opposition |
+|                 [[Confia Rightwards]]                 |   [[Laus Darizel]]    |     26/354 (%)     |                     | Opposition |
 |              [[Agrarian Defense League]]              |                       |     18/354 (%)     |                     | Opposition |
-|                     Independents                      |          *—*          |     30/354 (%)     |     million (%)     | Opposition |
+|                     Independents                      |          *—*          |     31/354 (%)     |     million (%)     | Opposition |
 |                       **Total**                       |        **N/A**        | **354/354 (100%)** | ** million (100%)** |  **N/A**   |
 
 ## 1977 Confian presidential election
