@@ -69,10 +69,8 @@ The first nationwide democratic parliamentary election with universal suffrage i
 |               [[Confian Liberal Party]]               | [[Senjap Kunsekowić]] |    101/354 (%)     |     million (%)     | Government |
 | [[Confian Syndicalist Union\|National Labour Party]]  |  [[Kara Sirtolanna]]  |     12/354 (%)     |     million (%)     | Opposition |
 | [[Confian Nation Party (1977)\|Confian Nation Party]] |   [[Kariz Jalnet]]    |     8/354 (%)      |     million (%)     | Opposition |
-|                     Independents                      |          *—*          |     30/354 (%)     |     million (%)     | Opposition |
-|                       **Total**                       |        **N/A**        | **354/354 (100%)** | ** million (100%)** |  **N/A**   |
 |                 [[Confia Rightwards]]                 |   [[Laus Darizel]]    |     24/354 (%)     |                     | Opposition |
-|              [[Agrarian Defense League]]              |                       |                    |                     | Opposition |
+|              [[Agrarian Defense League]]              |                       |     18/354 (%)     |                     | Opposition |
 |                     Independents                      |          *—*          |     30/354 (%)     |     million (%)     | Opposition |
 |                       **Total**                       |        **N/A**        | **354/354 (100%)** | ** million (100%)** |  **N/A**   |
 
