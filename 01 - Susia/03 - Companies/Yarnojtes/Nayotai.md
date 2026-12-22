@@ -42,7 +42,7 @@ Nayotai was established in 1909 in [[Duolij]] through the consolidation of three
 
 Following the dissolution of the empire and the founding of [[Susia]] in 1954, Nayotai transitioned toward civilian and [[Susian Federal Government|federal government]] contracting while retaining its military vehicle manufacturing capacity. During the [[Continental Divide]] (1957–1977), the company continued supplying military transport under federal contract through the proxy conflict period and the [[Continental War]] (1975–1977).
 
-The post-war economic boom brought sustained federal infrastructure investment, and Nayotai expanded to become the country's primary infrastructure contractor. Among its major projects from this period is the [[Arkaime Bridge]] (1993), a 47-kilometer span across the [[Sea of Galil]] connecting [[Arkaime]] to [[Duolij]], the longest bridge in the world at the time of its completion.
+The post-war economic boom brought sustained federal infrastructure investment, and Nayotai expanded to become the country's primary infrastructure contractor. Among its major projects from this period is the [[Arkaime Bridge]] (1993), a 36-kilometer span across the [[Sea of Galil]] connecting [[Arkaime]] to [[Duolij]], the longest bridge on the continent of [[Dripstan]] at the time of its completion. The project was notable for its cost and for the depth of the water it crosses more than for its length.
 
 In the years preceding the [[The Great Transition|Great Transition]], Nayotai was among the corporations that financially supported and politically advocated for the [[Modernist Alliance]], alongside [[Troli Ustaras]]. The company sought structured corporate autonomy within the reformed constitutional framework and was granted [[Yarnojte]] status in 2050 following the transition's implementation.
 
@@ -145,3 +145,4 @@ Nayotai sponsors the [[Nayotai Motors (Crolball team)|Nayotai Motors]] [[Crolbal
 %%
 FLAGS:
 - Incria operations: scope and nation list left deliberately vague per author direction. Stub candidate when Incria is developed further.
+- Arkaime Bridge: author statement, 22/12/2026. Length corrected from 47 km to 36 km, measured on the game map; record changed from the world to the continent; noted for depth and cost rather than length.
