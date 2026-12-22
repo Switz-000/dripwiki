@@ -78,7 +78,7 @@ It followed the [[Bayonet Revolution]]. It was won by [[Mariana Torres]].
 |        [[Mariana Torres]]         |           [[Progressive Republican Party]]            |  (61.4%)   | Elected  |
 |       [[Senjap Kunsekowić]]       |               [[Confian Liberal Party]]               |  (21.1%)   | Defeated |
 |         [[Kariz Jalnet]]          | [[Confian Nation Party (1977)\|Confian Nation Party]] |   (7.8%)   | Defeated |
-|         [[Lensek Bӑrboz]]         |             [[Confian Syndicalist Union]]             |   (6.4%)   | Defeated |
+|        [[Kara Sirtolanna]]        |             [[Confian Syndicalist Union]]             |   (6.4%)   | Defeated |
 |          [[Laus Karnej]]          |                     *Independent*                     |   (2.3%)   | Defeated |
 | *"None of the above" and spoiled* |                         *N/A*                         |  *(1.0%)*  |  *N/A*   |
 |             **Total**             |                        **N/A**                        | **(100%)** | **N/A**  |
