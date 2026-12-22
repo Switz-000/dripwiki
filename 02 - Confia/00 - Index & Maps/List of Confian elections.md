@@ -65,11 +65,11 @@ The first nationwide democratic parliamentary election with universal suffrage i
 
 |                         Party                         |        Leader         |     Seats (%)      |      Votes (%)      |   Status   |
 | :---------------------------------------------------: | :-------------------: | :----------------: | :-----------------: | :--------: |
-|               [[Confian Liberal Party]]               | [[Senjap Kunsekowić]] |      /354 (%)      |     million (%)     | Government |
-|           [[Progressive Republican Party]]            |  [[Mariana Torres]]   |      /354 (%)      |     million (%)     | Government |
+|           [[Progressive Republican Party]]            |  [[Mariana Torres]]   |    143/354 (%)     |     million (%)     | Government |
+|               [[Confian Liberal Party]]               | [[Senjap Kunsekowić]] |     91/354 (%)     |     million (%)     | Government |
 | [[Confian Nation Party (1977)\|Confian Nation Party]] |   [[Kariz Jalnet]]    |      /354 (%)      |     million (%)     | Opposition |
-|             [[Confian Syndicalist Union]]             |  [[Kara Sirtolanna]]  |      /354 (%)      |     million (%)     | Opposition |
-|                 [[Democratic League]]                 | [[Sataria Terhalja]]  |      /354 (%)      |     million (%)     | Opposition |
+| [[Confian Syndicalist Union\|National Labour Party]]  |  [[Kara Sirtolanna]]  |     12/354 (%)     |     million (%)     | Opposition |
+|                 [[Democratic League]]                 | [[Sataria Terhalja]]  |     6/354 (%)      |     million (%)     | Opposition |
 |                     Independents                      |          *—*          |      /354 (%)      |     million (%)     | Opposition |
 |                       **Total**                       |        **N/A**        | **354/354 (100%)** | ** million (100%)** |  **N/A**   |
 ## 1977 Confian presidential election
