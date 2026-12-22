@@ -63,13 +63,15 @@ Cancelled due to the [[Continental War]].
 
 The first nationwide democratic parliamentary election with universal suffrage in Confian history, following the [[Bayonet Revolution]]. It produced a KNP-LjWP coalition. Turnout was 85.1%.
 
-|                         Party                         |        Leader         | Seats (%) | Votes (%) |   Status   |
-| :---------------------------------------------------: | :-------------------: | :-------: | :-------: | :--------: |
-|               [[Confian Liberal Party]]               | [[Senjap Kunsekowić]] |           |           | Government |
-|           [[Progressive Republican Party]]            |  [[Mariana Torres]]   |           |           | Government |
-| [[Confian Nation Party (1977)\|Confian Nation Party]] |   [[Kariz Jalnet]]    |           |           | Opposition |
-|             [[Confian Syndicalist Union]]             |  [[Kara Sirtolanna]]  |           |           | Opposition |
-|                                                       |                       |           |           |            |
+|                         Party                         |        Leader         |     Seats (%)      |      Votes (%)      |   Status   |
+| :---------------------------------------------------: | :-------------------: | :----------------: | :-----------------: | :--------: |
+|               [[Confian Liberal Party]]               | [[Senjap Kunsekowić]] |      /354 (%)      |     million (%)     | Government |
+|           [[Progressive Republican Party]]            |  [[Mariana Torres]]   |      /354 (%)      |     million (%)     | Government |
+| [[Confian Nation Party (1977)\|Confian Nation Party]] |   [[Kariz Jalnet]]    |      /354 (%)      |     million (%)     | Opposition |
+|             [[Confian Syndicalist Union]]             |  [[Kara Sirtolanna]]  |      /354 (%)      |     million (%)     | Opposition |
+|                 [[Democratic League]]                 | [[Sataria Terhalja]]  |      /354 (%)      |     million (%)     | Opposition |
+|                     Independents                      |          *—*          |      /354 (%)      |     million (%)     | Opposition |
+|                       **Total**                       |        **N/A**        | **354/354 (100%)** | ** million (100%)** |  **N/A**   |
 ## 1977 Confian presidential election
 It followed the [[Bayonet Revolution]]. It was won by [[Mariana Torres]].
 
