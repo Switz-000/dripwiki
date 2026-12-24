@@ -19,4 +19,4 @@ In 1986, Article One was amended as such:
 
 >"Confia is **a** Racpalian nation located in the **heart of the** Dripstanian Continent whose religion is **[[Armotism]]**. Its government is democratic and syndicalist."
 
-Thus 
+Thus removing the implicit negation of Pierej as a separate nation from Confia.
