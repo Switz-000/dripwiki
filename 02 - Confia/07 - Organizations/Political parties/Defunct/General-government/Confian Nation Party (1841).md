@@ -24,9 +24,10 @@ ideology:
 political_position:
   - Nationalist
 wings:
-  -
+  - 
 area_served:
 international_affiliation:
 national_affiliation:
 regional_affiliation:
 ---
+The **Confian Nation Party** was a [[Wanašer Gerzăn|Gerzănian]] nationalist 
