@@ -12,8 +12,9 @@ population_1954:
 religion: Bakuro faith
 languages:
   - Kaminoan
-currency:
+currency: New Juffan
 international_organizations:
+  - "[[ODDN]]"
 capital:
 major_cities:
 continent:
