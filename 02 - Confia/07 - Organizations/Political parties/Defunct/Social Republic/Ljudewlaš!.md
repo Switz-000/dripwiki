@@ -6,6 +6,7 @@ abbreviation: Lj
 aliases:
   - Ljudewlaš
   - Democracy!
+  - Democratic Right Consolidation
 status: Active
 founded_by:
   - Laus Darizel
@@ -27,7 +28,7 @@ ideology:
 political_position:
   - Right
 wings:
-  -
+  - 
 area_served:
 international_affiliation:
 national_affiliation:

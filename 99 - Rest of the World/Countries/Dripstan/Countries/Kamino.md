@@ -17,15 +17,18 @@ international_organizations:
   - "[[ODDN]]"
 capital:
 major_cities:
-continent:
+  - "[[Huttivia]]"
+  - "[[Kaddak]]"
+continent: Dripstan
 borders_east:
+  - Ocean
 borders_west:
+  - "[[Zaphonia]]"
 borders_north:
+  - "[[Pierej]]"
 borders_south:
+  - "[[Macoshill]]"
 ---
-
-
-
 **Kamino** (Kaminoan: Yrtezik), officially the **Democratic Republic of Kamino** (Kaminoan: Zejaran Vikrotoi z-Yrtezik) is a country located in the [[Dripstanian Continent]], north of the [[Replid Forest]]. 
 
 ## Geography
