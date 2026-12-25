@@ -30,4 +30,4 @@ international_affiliation:
 national_affiliation:
 regional_affiliation:
 ---
-The **Confian Nation Party** was a [[Wanašer Gerzăn|Gerzănian]] nationalist 
+The **Confian Nation Party** was a [[Wanašer Gerzăn|Gerzănian]] nationalist political party in the [[General Government of Confia]]. 
