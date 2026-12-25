@@ -1,19 +1,30 @@
 ---
+official_name: Democratic Republic of Pierej
 type: country
-summary:
-aliases:
-  -
-era:
-  -
-tags:
-  - land/colonial
-  - economy/agriculture
-  - society/demographics
-meta:
-  stub: true
-  verified: false
-  image: null
+goverment_type:
+  - Presidential
+  - Republic
+  - Unitary
+population_2080:
+population_2000:
+population_1970:
+population_1954:
+religion: Bakuro faith
+languages:
+  - Kaminoan
+currency:
+international_organizations:
+capital:
+major_cities:
+continent:
+borders_east:
+borders_west:
+borders_north:
+borders_south:
 ---
+
+
+
 **Kamino** (Kaminoan: Yrtezik), officially the **Democratic Republic of Kamino** (Kaminoan: Zejaran Vikrotoi z-Yrtezik) is a country located in the [[Dripstanian Continent]], north of the [[Replid Forest]]. 
 
 ## Geography
