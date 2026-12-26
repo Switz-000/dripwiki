@@ -103,3 +103,4 @@ meta:
   verified: false
   image:
 ---
+**Fata Nisowina Tojenna** was a [[Confia|Confian]] writer, novelist and poet. She is considered to have been one of the individuals who contributed the most to Confian literature, being widely considered Confia's national poet. Tojenna wrote [[The Eternal March of the Wealthiest Dispossessed]], an epic poem that portrays the history of the Confian Nation as a metaphor for the 
