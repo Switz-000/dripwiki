@@ -13,6 +13,8 @@ founded_by:
 founded: 1981
 dissolved: 2013
 merger_of:
+  - "[[Confia Rightwards]]"
+  - "[[Confian Nation Party (1977)]]"
 split_from:
 merged_into:
   - "[[Republican Promise]]"

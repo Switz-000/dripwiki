@@ -30,4 +30,4 @@ international_affiliation:
 national_affiliation:
 regional_affiliation:
 ---
-The **Confian Nation Party** was a [[Wanašer Gerzăn|Gerzănian]] nationalist political party active in the [[General Government of Confia]]. Led by the philosopher [[Wanašer Gerzăn]], the party is considered the first mass party in Confian history, 
+The **Confian Nation Party** was a [[Wanašer Gerzăn|Gerzănian]] nationalist political party active in the [[General Government of Confia]]. Led by the philosopher [[Wanašer Gerzăn]], the party is considered the first mass party in Confian history, peaking at a third of the General Government's Assembly.
