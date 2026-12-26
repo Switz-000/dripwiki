@@ -119,5 +119,5 @@ Towards the end of his life, Karnej took interest in the early [[Modernism|Moder
 >― Laus Karnej (1990)
 >*Note: the quote is a pun. In Confian: "Jaz săm Karnej, nesăm karnejăn."*
 
->I asked [[Boris Serec|Serec]] for an administered exchange rate, he gave me a peg with a backchannel for his cronies. I asked for industrial policy, he gave me a slush fund program. I asked for a developed Confian economy, he handed it to [[Katerina Armoljubca Nožeslawna|KAN]] concentrated, inefficient, and with [[1988 Confian credit crunch|in crisis]].
+>I asked [[Boris Serec|Serec]] for an administered exchange rate, he gave me a peg with a backchannel for his cronies. I asked for industrial policy, he gave me a[[Sturdy Industry|slush fund program]]. I asked for a developed Confian economy, he handed it to [[Katerina Armoljubca Nožeslawna|KAN]] concentrated, inefficient, and with [[1988 Confian credit crunch|in crisis]].
 >― Laus Karnej (1995)
