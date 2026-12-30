@@ -15,6 +15,7 @@ dissolved: 2013
 merger_of:
   - "[[Confia Rightwards]]"
   - "[[Confian Nation Party (1977)]]"
+  - "[[Armotist Defence League"
 split_from:
 merged_into:
   - "[[Republican Promise]]"
