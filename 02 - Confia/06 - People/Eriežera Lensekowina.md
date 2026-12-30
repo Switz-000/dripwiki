@@ -126,9 +126,9 @@ Darmaja Kunsekowina Kasselja was born on 02/08/1900 in [[St Eriogala]], a suburb
 
 ## Electoral history
 
-| Year |                                       Role                                        |               Constituency                |       Votes       |                               Result                               |
-| :--: | :-------------------------------------------------------------------------------: | :---------------------------------------: | :---------------: | :----------------------------------------------------------------: |
-| 1980 | [[Member of the National Assembly of Confian Syndicates\|National Assemblywoman]] | [[Carlotopolis]] I (North and Goretopol') | 39,010<br>(25.9%) | Lost to [[Saserna Kunsekowina]] ([[Progressive Republican Party]]) |
+| Year |                                       Role                                        |       **Party**        |               Constituency                |       Votes       |                               Result                               |
+| :--: | :-------------------------------------------------------------------------------: | :--------------------: | :---------------------------------------: | :---------------: | :----------------------------------------------------------------: |
+| 1980 | [[Member of the National Assembly of Confian Syndicates\|National Assemblywoman]] | [[Syndicalist League]] | [[Carlotopolis]] I (North and Goretopol') | 39,010<br>(25.9%) | Lost to [[Saserna Kunsekowina]] ([[Progressive Republican Party]]) |
 
 
 ## Quotes
