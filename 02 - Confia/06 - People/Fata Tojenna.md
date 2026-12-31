@@ -104,7 +104,7 @@ meta:
   image:
 ---
 **Fata Nisowina Tojenna** was a [[Confia|Confian]] writer, novelist and poet. She is considered to have been one of the individuals who contributed the most to Confian literature, being widely considered Confia's national poet. Tojenna wrote [[The Eternal March of the Wealthiest Dispossessed]], an epic poem that portrays the history and progress of the Confian Nation as a metaphor for the achievement of Karneja, the holy promised land of [[Armotist Church of the Confian Synod|Synodal Armotism]]. 
-Tojenna was a staunch [[Wanašer Gerzăn|Gerzănian]], and a key member of the [[Confian Nation Party (1841)|Confian Nation Party]]. 
+Tojenna was a staunch [[Wanašer Gerzăn|Gerzănian]], and a key member of the [[Confian Nation Party (1841)|Confian Nation Party]]. After the arrest of Gerzăn, Tojenna would join the small paramilitary 
 
 ## Quotes
 
